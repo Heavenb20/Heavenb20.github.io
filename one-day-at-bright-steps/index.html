@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Day at Bright Steps</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, human, specific. A story told from inside a therapy clinic.
+   IDEA: a playable day at an ABA clinic; each hour shows a real screen of the team's own app and a choice someone has to make.
+   PICTURE: the app screens themselves (RBT tablet, BCBA queue, parent phone) beside the story.
+   COLOUR and TYPE: taken from Heaven's ABA app prototype: #F4F5F3 ground, #1C1F24 ink, teal #0F766E, amber #B45309; Inter throughout.
+   LAYOUT: day timeline on top; story left, screen right; one column on phones. */
+:root{color-scheme:light;--bg:#F4F5F3;--card:#FFFFFF;--ink:#1C1F24;--ink2:#4A5560;--ink3:#5B6470;--line:#E3E5E1;--teal:#0F766E;--tealS:#EEF6F5;--coral:#B45309;--coralS:#FFF4E5;--blue:#3B6FD8;--blueS:#EAF0FC;--good:#0F766E;--bad:#B42318}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.01em}
+a{color:var(--teal)}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;gap:10px 24px;flex-wrap:wrap;padding-block:12px}
+.brand{font-weight:800;font-size:18px;text-decoration:none;color:var(--ink);display:flex;gap:10px;align-items:center}
+.brand i{width:26px;height:26px;border-radius:8px;background:var(--teal);display:inline-grid;place-items:center;color:#fff;font-style:normal;font-size:14px}
+nav{margin-left:auto;display:flex;gap:4px}
+nav a{padding:9px 12px;border-radius:8px;color:var(--ink2);text-decoration:none;font-weight:600;font-size:15px}
+nav a[aria-current]{background:var(--tealS);color:var(--teal)}
+.day{display:flex;align-items:center;gap:0;padding-bottom:12px;flex-wrap:nowrap!important}
+@media(max-width:600px){.day b{font-size:11px;padding:0 4px}nav a{padding:8px;font-size:14px}}
+.day span{flex:1;height:4px;background:var(--line);position:relative}
+.day span.on{background:var(--teal)}
+.day b{font-size:12px;font-weight:700;color:var(--ink3);padding:0 8px;white-space:nowrap}
+.day b.on{color:var(--teal)}
+</style>
+<header>
+  <div class="wrap"><a class="brand" href="#play"><i>B</i>One Day at Bright Steps</a>
+  <nav aria-label="Main"><a href="#play" data-v="play">Play</a><a href="#guide" data-v="guide">Facilitator guide</a><a href="#about" data-v="about">About the redesign</a></nav></div>
+  <div class="wrap day" id="day" aria-label="Time of day"></div>
+</header>
+
+<style>
+.view{display:none}.view.on{display:block}
+.stage{padding-block:28px 64px}
+.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:880px){.intro{grid-template-columns:minmax(0,1fr)}}
+.intro h1{font-size:clamp(36px,5.4vw,58px)}
+.intro .lede{font-size:19px;color:var(--ink2);margin:16px 0 22px;max-width:56ch}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:14px;color:var(--ink2)}
+.btn{border:0;border-radius:12px;background:var(--teal);color:#fff;font-weight:700;padding:13px 22px;min-height:48px;cursor:pointer;font-size:16px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.coral{background:var(--coral)}
+.cast{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.person{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
+.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:16px}
+.person b{display:block}
+.person small{color:var(--ink3);font-size:13.5px;line-height:1.4;display:block}
+.person input{margin-top:6px;width:100%;border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:14px;background:var(--bg)}
+</style>
+
+<style>
+.scene{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}
+@media(max-width:880px){.scene{grid-template-columns:minmax(0,1fr)}}
+.who{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.who .av{width:52px;height:52px;font-size:18px}
+.who b{display:block;font-size:18px}
+.who small{color:var(--ink3);font-size:14px}
+.time{font-weight:800;color:var(--coral);font-size:15px;margin-bottom:6px}
+.scene h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:12px}
+.narr{color:var(--ink2);margin:0 0 18px}
+.ask{font-weight:700;font-size:19px;margin:0 0 12px}
+.choices{display:grid;gap:10px}
+.choice{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer;font-weight:600;font-size:16.5px;min-height:56px;transition:border-color .15s}
+.choice:hover{border-color:var(--teal)}
+.choice[aria-pressed=true]{border-color:var(--teal);background:var(--tealS)}
+.choice:disabled{cursor:default}
+.choice:disabled:not([aria-pressed=true]){opacity:.5}
+.pass{font-size:14px;color:var(--ink3);margin-top:14px}
+.out{margin-top:20px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--coral);border-radius:14px;padding:16px 18px;display:grid;gap:12px;animation:rise .3s ease}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.out .what{font-size:17px}
+.felt{display:flex;flex-wrap:wrap;gap:6px}
+.felt span{font-size:13px;font-weight:700;border-radius:99px;padding:3px 10px}
+.felt .up{background:#E5F3EA;color:var(--good)}.felt .down{background:#FBE6E1;color:var(--bad)}
+.dq{background:var(--tealS);border-radius:10px;padding:12px 14px}
+.dq b{display:block;font-size:12.5px;letter-spacing:.04em;color:var(--teal);margin-bottom:2px}
+.real{font-size:14.5px;color:var(--ink2)}
+.real b{color:var(--ink)}
+.tag{font-size:12.5px;color:var(--ink3)}
+.next{display:flex;justify-content:space-between;gap:10px;margin-top:6px;flex-wrap:wrap}
+</style>
+
+<style>
+.screen{position:sticky;top:120px}
+@media(max-width:880px){.screen{position:static}}
+.device{background:#1C1F24;border-radius:22px;padding:10px;box-shadow:0 24px 50px -22px rgba(28,31,36,.5)}
+.device.phone{max-width:340px;margin:0 auto;border-radius:36px;padding:10px}
+.ui{background:#F4F5F3;border-radius:14px;overflow:hidden;font-size:13.5px;color:#1C1F24;line-height:1.45}
+.phone .ui{border-radius:28px}
+.ah{background:#fff;border-bottom:1px solid #E3E5E1;padding:14px 14px 10px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px}
+.ah b{display:block;font-size:16px}
+.demo{display:block;font-size:10px;font-weight:600;color:#5B6470;letter-spacing:.06em;text-transform:uppercase}
+.clk{font-size:12px;color:#5B6470;white-space:nowrap}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;background:#EEF0EC;padding:3px;border-radius:10px;margin:10px 12px 0}
+.tabs span{text-align:center;padding:6px 0;border-radius:8px;font-weight:600;font-size:12.5px;color:#4A5560}
+.tabs span.on{background:#fff;color:#1C1F24;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.am{padding:12px;display:grid;gap:10px}
+.h1{font-size:18px;font-weight:700}
+.h2{font-size:14px;font-weight:700}
+.sm{font-size:12px;color:#5B6470}.sm.b{font-weight:600;color:#4A5560}
+.card{background:#fff;border:1px solid #E3E5E1;border-radius:12px;padding:11px;display:grid;gap:7px}
+.card.prop{border:2px dashed #B45309}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.bh{background:#fff;border:1px solid #D5D9D3;border-radius:10px;padding:8px 10px;display:grid;font-size:11.5px}
+.bh b{font-size:13px}.bh.run{background:#B45309;border-color:#B45309;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:5px}.chips span{border:1px solid #CDD2CC;border-radius:99px;padding:4px 9px;font-size:11.5px;background:#fff}
+.area{font-size:11px;font-weight:600;color:#0F766E}
+.t1,.t2,.t3{border-radius:10px;padding:7px 2px;text-align:center;font-weight:600;font-size:11.5px}
+.t1{background:#0F766E;color:#fff}.t2{background:#FFF4E5;color:#7A3405;border:1px solid #F2C893}.t3{background:#EEF0EC}
+.warn{background:#FFF4E5;color:#7A3405;border:1px solid #F2C893;border-radius:8px;padding:7px 9px;font-size:11.5px;font-weight:600}
+.ai{font-size:10.5px;font-weight:700;color:#6B47C9;background:#F1ECFD;border-radius:99px;padding:2px 8px;white-space:nowrap}
+.np{margin:0;font-size:13px}
+mark{background:#FFE9A8;padding:0 2px;border-radius:3px}
+.btn{border-radius:10px;text-align:center;padding:11px;font-weight:600;color:#fff}.btn.dark{background:#1C1F24}.btn.teal{background:#0F766E}
+.tip{background:#EEF6F5;color:#0B5A54;border-radius:8px;padding:7px 9px;font-size:12px}
+.lap .ui{display:grid;grid-template-columns:120px 1fr;min-height:330px}
+.side{background:#fff;border-right:1px solid #E3E5E1;padding:12px 8px;display:flex;flex-direction:column;gap:6px;font-size:11.5px}
+.logo{display:flex;align-items:center;gap:6px;font-weight:700;margin-bottom:6px}.logo i{width:20px;height:20px;border-radius:6px;background:#0F766E;color:#fff;font-style:normal;display:grid;place-items:center;font-size:11px}
+.nv{padding:5px 7px;border-radius:7px;color:#4A5560;font-weight:600}.nv.on{background:#EEF6F5;color:#0F766E}
+.me{margin-top:auto;border-top:1px solid #E3E5E1;padding-top:8px;font-weight:600;font-size:11px}.me small{display:block;font-weight:400;color:#5B6470}
+.lapmain{padding:12px;display:grid;gap:9px;align-content:start}
+.lc{display:grid;gap:9px}
+.live{display:flex;align-items:center;gap:8px;border:1px solid #E3E5E1;border-radius:10px;padding:7px 9px}
+.live i{width:8px;height:8px;border-radius:50%;background:#B42318;flex:none}.live span{flex:1;display:grid}.live small{color:#5B6470;font-size:11px}
+.live em{font-style:normal;border:1px solid #CDD2CC;border-radius:8px;padding:3px 8px;font-size:11px;font-weight:600}
+.bar{display:grid;grid-template-columns:52px 1fr 24px;gap:6px;align-items:center;font-size:11.5px}
+.bar i{display:block;height:10px;border-radius:3px;background:#9DB0A9}.bar i.red{background:#B42318}.bar em{font-style:normal;font-weight:700}
+.pill{justify-self:start;font-size:11px;font-weight:600;padding:3px 9px;border-radius:99px;background:#FFF4E5;color:#7A3405;border:1px solid #F2C893}
+.bars{display:flex;gap:10px;align-items:flex-end;height:86px;border-bottom:1px solid #D5D9D3;padding-bottom:4px}
+.bars div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;height:100%}
+.bars i{width:100%;max-width:44px;background:#0F766E;border-radius:5px 5px 0 0}.bars em{font-style:normal;font-weight:600;font-size:11px}.bars small{font-size:10px;color:#5B6470}
+.aac{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.aac div{aspect-ratio:1;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:13px;color:#fff}
+.caption{font-size:13px;color:var(--ink3);text-align:center;margin-top:10px}
+</style>
+
+<style>
+.end h1{font-size:clamp(32px,4.6vw,50px);margin-bottom:10px}
+.ripple{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:22px 0 34px}
+.rp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:8px}
+.rp .top{display:flex;gap:10px;align-items:center}
+.rp .av{width:38px;height:38px;font-size:14px}
+.meter{display:flex;gap:4px}.meter i{flex:1;height:8px;border-radius:3px;background:var(--line)}
+.meter i.g{background:var(--good)}.meter i.r{background:var(--bad)}
+.rp p{margin:0;font-size:14.5px;color:var(--ink2)}
+.reqs{display:grid;gap:10px;counter-reset:r;margin:14px 0 30px;padding:0;list-style:none}
+.reqs li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px 12px 52px;position:relative;font-size:16px}
+.reqs li::before{counter-increment:r;content:counter(r);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;display:grid;place-items:center;font-size:13px}
+.reqs small{display:block;color:var(--ink3);font-size:13px;margin-top:3px}
+.reflect{display:grid;gap:14px;margin:14px 0 24px}
+.reflect label{display:grid;gap:6px;font-weight:600}
+.reflect small{font-weight:400;color:var(--ink3)}
+.reflect textarea{border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:64px;background:var(--card);font-size:16px}
+.copied{color:var(--good);font-weight:700;align-self:center}
+</style>
+
+<style>
+.doc{padding-block:30px 70px;max-width:840px}
+.doc h1{font-size:clamp(32px,4.4vw,46px);margin-bottom:14px}
+.doc h2{font-size:24px;margin:34px 0 10px}
+.doc p,.doc li{color:var(--ink2)}
+.doc strong{color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:var(--tealS);color:var(--teal);font-size:13.5px}
+td{color:var(--ink2)}
+.refs li{font-size:14.5px;margin-bottom:6px}
+footer{border-top:1px solid var(--line);color:var(--ink3);font-size:13.5px}
+footer .wrap{padding-block:18px}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding:10px 12px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td::before{content:attr(data-l);display:block;font-size:12px;font-weight:700;color:var(--ink3)}}
+</style>
+
+<main>
+<section class="view" id="v-play"><div class="wrap stage" id="stage"></div></section>
+
+<section class="view" id="v-guide"><div class="wrap doc">
+  <h1>Facilitator guide</h1>
+  <p>One Day at Bright Steps is played by the team building an ABA therapy app, during a design review, before a new AI feature reaches a clinic. It takes about 25 minutes plus a 15-minute debrief.</p>
+  <h2>Before you start</h2>
+  <ul>
+    <li><strong>Who plays:</strong> 2 to 6 people. Everyone on the app team (UX, developer, project manager), plus at least one RBT or BCBA when possible.</li>
+    <li><strong>Roles:</strong> Each person takes one character on the start screen. When a scene belongs to your character, you read it aloud and make the choice, out loud and in first person.</li>
+    <li><strong>Small team?</strong> One person can play two characters, but never play the parent and the clinic owner at the same time.</li>
+    <li><strong>Set up:</strong> Put the site on a shared screen so everyone sees the app screens.</li>
+  </ul>
+  <h2>During the day</h2>
+  <ul>
+    <li>Let the character's player decide alone first, then let the group discuss the "design question."</li>
+    <li>There are no winning choices. Some choices are kind to one person and hard on another. That tension is the point.</li>
+    <li>Open each real case if the group doubts something could happen.</li>
+  </ul>
+  <h2>Debrief</h2>
+  <ul>
+    <li>Look at the ripple map together. Who had the worst day, and why?</li>
+    <li>Answer the four care questions as a team, not individually.</li>
+    <li>Copy the design review notes into the feature's ticket. Each requirement needs an owner before the feature ships.</li>
+  </ul>
+  <h2>When to play again</h2>
+  <ul>
+    <li>Before each new AI feature or portal</li>
+    <li>Before a new clinic starts using the app</li>
+    <li>After any real complaint from a parent, RBT, or BCBA</li>
+  </ul>
+  <p>To keep it honest, rewrite a scene each time using something that really happened at a partner clinic, with details changed so no one is identified.</p>
+</div></section>
+
+<section class="view" id="v-about"><div class="wrap doc">
+  <h1>About the redesign</h1>
+  <p>This is a redesign of <strong>ECCOLA</strong> (Vakkuri et al., 2021), a deck of 21 cards in eight themes that helps software teams build ethically aligned AI systems. Here it becomes a playable story for a small team building an ABA therapy app with RBT, BCBA, and parent portals and an AI feature that drafts session notes.</p>
+  <h2>ECCOLA themes in the story</h2>
+  <table class="stack"><thead><tr><th>Time</th><th>Scene</th><th>ECCOLA theme</th><th>Care phase</th></tr></thead><tbody id="maptable"></tbody></table>
+  <h2>Ethical framework: ethics of care</h2>
+  <p>The story is built on the ethics of care (Ess, 2009; Tronto, 1993). Care ethics starts from relationships and from the people who are most dependent and least powerful. In ABA, that means a child who cannot always speak for himself, a parent who needs services, and a low-paid RBT. Tronto describes four phases of care, and each scene is built around one of them:</p>
+  <ul>
+    <li><strong>Attentiveness:</strong> noticing that someone has a need</li>
+    <li><strong>Responsibility:</strong> taking on the job of meeting it</li>
+    <li><strong>Competence:</strong> actually doing the care well</li>
+    <li><strong>Responsiveness:</strong> checking how the person receiving care experiences it</li>
+  </ul>
+  <h2>Sources</h2>
+  <ul class="refs">
+    <li>Ess, C. (2009). <i>Digital media ethics</i> (Ch. 6). Polity Press.</li>
+    <li>Metcalf, J., Moss, E., &amp; boyd, d. (2019). Owning ethics. <i>Social Research, 86</i>(2), 449–476.</li>
+    <li>Tronto, J. C. (1993). <i>Moral boundaries: A political argument for an ethic of care.</i> Routledge.</li>
+    <li>Vakkuri, V., Kemell, K.-K., Jantunen, M., Halme, E., &amp; Abrahamsson, P. (2021). ECCOLA: A method for implementing ethically aligned AI systems. <i>Journal of Systems and Software, 182</i>, 111067.</li>
+    <li>Widder, D. G., &amp; Nafus, D. (2023). Dislocated accountabilities in the "AI supply chain." <i>Big Data &amp; Society, 10</i>(1).</li>
+    <li>Each scene's real case links to its original reporting.</li>
+  </ul>
+</div></section>
+</main>
+
+<footer><div class="wrap">One Day at Bright Steps · designed by Heaven Brhanu for INST 480: Technology Design Ethics, University of Maryland, Fall 2026 · adapted from ECCOLA (Vakkuri et al., 2021). Bright Steps, its staff, and Aiden are fictional; no real client information is used.</div></footer>
+
+<script>
+{
+const P={
+ J:{n:"Aiden",r:"Client, age 6 (\"Client A\" in the app)",d:"Nonverbal. Uses a talker tablet (AAC). Loves trains.",c:"#B45309",i:"A"},
+ M:{n:"Ms. Grant",r:"Aiden's mom",d:"Works evenings. Reads the parent portal on her phone. English is her second language.",c:"#8A5A2B",i:"G"},
+ R:{n:"Maya",r:"RBT",d:"Two years at Bright Steps. Four clients a day. Paid hourly.",c:"#0F766E",i:"M"},
+ B:{n:"Sam Rivera",r:"BCBA",d:"Supervises 5 clients and 4 RBTs. Signs every session note.",c:"#3B6FD8",i:"S"},
+ C:{n:"Ms. Carter",r:"Clinic owner",d:"Worried about insurance audits and staff turnover.",c:"#6B47C9",i:"C"},
+ T:{n:"The app team",r:"You",d:"The UX lead, developer, and project manager building the app.",c:"#1C1F24",i:"T"}
+};
+const S=[
+ {t:"8:10 AM",who:"R",title:"A hard morning",theme:"Data",care:"Attentiveness",
+  narr:"Aiden is having a hard morning, and he starts hitting his head. Maya starts the behavior timer, but she needs both hands to keep him safe. Your team just added a rule to the RBT screen: trials not logged within 60 seconds are marked missing.",
+  ask:"Maya can't log data and help Aiden at the same time. What does she do?",
+  screen:"rbt",
+  ch:[{t:"Tap quickly from memory so nothing shows as \"missing\"",out:"The log looks complete, but it's partly guessed. One behavior is counted twice. Later, the AI will treat these numbers as facts.",fx:{J:-1,R:-1}},
+      {t:"Focus on Aiden, then log it after with a note",out:"Aiden calms down faster. But the app marks the session \"incomplete\" in red, and Maya worries about how that looks to her boss.",fx:{J:1,R:-1}}],
+  dq:"The app made Maya choose between caring for a child and feeding the data system. Why does it punish data recorded after the moment?",
+  req:"Allow entries marked \"recorded after session\" without penalty, and show who recorded each data point.",
+  real:["A widely used hospital sepsis prediction model missed about two-thirds of real sepsis cases when outside researchers tested it.","https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307"]},
+ {t:"9:05 AM",who:"R",title:"The note writes itself",theme:"Transparency · Agency & Oversight",care:"Competence",
+  narr:"The new AI feature drafts Maya's session note in three seconds. It sounds professional. She has two more sessions before lunch.",
+  ask:"Aiden is nonverbal. He asked for breaks on his tablet, not out loud. Does Maya catch it?",
+  screen:"note",
+  ch:[{t:"Submit it. I'm already behind.",out:"The note now says Aiden spoke two words. That error could change his treatment goals, and nobody will know where it came from.",fx:{J:-1,B:-1},flag:"err"},
+      {t:"Read it line by line and fix it",out:"Maya catches the error, but she's 15 minutes late to her next client. Nothing on the screen showed which sentences the AI wrote.",fx:{J:1,R:-1}}],
+  dq:"Catching the error depended on Maya having extra time. What if the design made the AI's sentences impossible to miss?",
+  req:"Highlight every AI-written sentence, link it to the data behind it, and make the RBT confirm each section before submitting.",
+  real:["An AI transcription tool used in hospitals was found to invent sentences no one said, including made-up medical treatments.","https://abcnews.go.com/US/wireStory/researchers-ai-powered-transcription-tool-hospitals-invents-things-115170291"]},
+ {t:"10:30 AM",who:"C",title:"The pace score",theme:"Wellbeing",care:"Responsibility",
+  narr:"The clinic owner asked your team for an \"RBT pace score\" that uses AI to rate each RBT from note speed, missing trials, and live-view activity. It sits right under \"Live now,\" where anyone with the portal can watch a session. Maya scores lowest.",
+  ask:"What does Ms. Carter do with this score?",
+  screen:"dash",
+  ch:[{t:"Message Maya: \"You need to be faster with notes.\"",out:"Maya learns that reading AI drafts carefully, and stopping to keep a child safe, makes her score drop. Next time, she'll skip both. So will everyone else.",fx:{R:-1,J:-1}},
+      {t:"Look at the context first",out:"Ms. Carter sees Maya has the hardest caseload, including Aiden's safety plan, and spends extra time fixing AI mistakes. The score was measuring the wrong thing.",fx:{R:1,C:1}}],
+  dq:"Should the app score RBTs at all? Who asked for this, who could it hurt, and do RBTs know they're being watched live?",
+  req:"No AI scores or rankings of individual RBTs. Show workload by team, tell RBTs when a session is being watched live, and tell them exactly what is tracked.",
+  real:["A New York Times investigation found eight of the ten largest U.S. private employers track individual workers' productivity, often missing work that doesn't show up on a screen.","https://www.nytimes.com/interactive/2022/08/14/business/worker-productivity-tracking.html"]},
+ {t:"12:15 PM",who:"B",title:"Fourteen skills before lunch",theme:"Accountability",care:"Responsibility",
+  narr:"Your team added AI to the mastery check. It flags 14 skills across Sam's clients as \"Ready for your review,\" and a new button says \"Approve all (14).\" Insurance reports are due at 1:00 PM. Your app used to say: \"You make the final call.\"",
+  ask:"What does Sam do?",
+  screen:"queue",
+  ch:[{t:"Approve all. The AI is usually right.",out:"",fx:{B:-1,J:-1},dyn:true},
+      {t:"Open and check each one",out:"It takes 40 minutes. Sam finds two skills flagged from guessed or missing data and keeps teaching them. Then Sam asks a hard question: when the AI is wrong, who is responsible? Her, the AI company, or your team?",fx:{J:1,B:1}}],
+  dq:"The new button made the risky choice the easy one. When an AI flag is wrong, who is accountable: the vendor, your team, the clinic, or the BCBA who clicked approve?",
+  req:"No \"Approve all\" for AI flags or notes. Show the data behind every flag, record who approved what, and write down what the AI vendor, the clinic, and the BCBA are each responsible for.",
+  real:["Two New York lawyers were sanctioned after filing a brief with court cases ChatGPT made up. They had signed it without checking.","https://en.wikipedia.org/wiki/Mata_v._Avianca,_Inc."]},
+ {t:"2:00 PM",who:"T",title:"Meanwhile, at the app team's standup",theme:"Data · Safety & Security",care:"Responsibility",
+  narr:"Your startup is running low on money. Your AI vendor offers a cheaper plan: no HIPAA agreement, and they may use your data to improve their model.",
+  ask:"Which plan does your team choose?",
+  screen:"plan",
+  ch:[{t:"The cheaper plan. We'll remove names first.",out:"Names are gone, but notes still mention Aiden's school, diagnosis, and family situation. A child could be identified from that.",fx:{J:-1,M:-1,C:-1}},
+      {t:"The HIPAA plan, sending only what each note needs",out:"It costs more, so the team pushes back the parent portal translation feature by a month. Protecting one thing delayed another.",fx:{J:1,M:-1}}],
+  dq:"Protecting children's data cost money. What else should your team give up before giving that up?",
+  req:"Only use AI vendors with a signed HIPAA business associate agreement, send the minimum data, and never let child data train outside models.",
+  real:["An Australian child protection worker entered a child's name and risk details into ChatGPT to draft a court report. The regulator ordered the agency to block AI tools.","https://ovic.vic.gov.au/regulatory-action/investigation-into-the-use-of-chatgpt-by-a-child-protection-worker/"]},
+ {t:"4:30 PM",who:"M",title:"A message on the bus ride home",theme:"Transparency · Wellbeing",care:"Responsiveness",
+  narr:"Ms. Grant opens the parent view on her phone. Your team just added an AI-written \"note from the clinic\" at the top. She doesn't know an AI wrote it, and English is her second language. Your team decides how it's shown.",
+  ask:"How should the parent portal show this summary?",
+  screen:"parent",
+  ch:[{t:"As written. The data is accurate.",out:"She reads \"6 head-hitting behaviors\" three times on the bus. The AI note sits above the strengths-first sections your team designed, so it's all she remembers. Nothing says a person reviewed it or how to ask a question.",fx:{M:-1,J:-1}},
+      {t:"Match the rest of the parent view: strengths first, plain language, her language, and labeled \"Drafted with AI, reviewed by Sam\"",out:"She learns Aiden used his talker to ask for a break nine times, a new skill, and gets a tip to try at home. She replies with a question for Sam.",fx:{M:1,J:1}}],
+  dq:"Does Ms. Grant know AI is involved? Can she say no to it without risking Aiden's services?",
+  req:"Label AI-drafted text, write summaries strengths-first in plain language and the family's language, and let parents ask questions or opt out of AI without losing services.",
+  real:["Koko, a mental health support app, used GPT-3 to help write responses to about 4,000 people. Many felt misled when they found out.","https://www.nbcnews.com/tech/internet/chatgpt-ai-experiment-mental-health-tech-app-koko-rcna65110"]},
+ {t:"6:00 PM",who:"J",title:"The person who never logs in",theme:"Fairness",care:"Responsiveness",
+  narr:"Aiden will never open this app. But every note about him goes into a record that can follow him to his next school and his next provider. The AI note feature was mostly tested on notes about children who speak.",
+  ask:"Before the team launches the AI feature to more clinics, what do they do?",
+  screen:"aac",
+  ch:[{t:"Launch now. It works for most kids.",out:"For nonverbal children, the AI keeps describing communication as \"refusal.\" Their records look worse than they really are.",fx:{J:-1}},
+      {t:"Test it first with nonverbal and multilingual children's BCBAs",out:"Launch slips a month. The team finds and fixes the \"refusal\" pattern before it reaches anyone's record.",fx:{J:1,C:1}}],
+  dq:"Who was the AI built for, and who was it tested on? Whose experience is missing from the test?",
+  req:"Before release, test AI drafts with nonverbal, multilingual, and differently diagnosed children, and check whether any group's notes come out more negative.",
+  real:["Researchers found that major AI chatbots repeated debunked, race-based medical claims when asked clinical questions.","https://www.nature.com/articles/s41746-023-00939-z"]}
+];
+const TIMES=["8 AM","10","12 PM","2","4","6 PM"];
+
+let st={i:-1,pick:[],names:{}};
+try{const d=JSON.parse(localStorage.getItem("bs-day")||"null");if(d)st=d}catch(e){}
+const save=()=>{try{localStorage.setItem("bs-day",JSON.stringify(st))}catch(e){}};
+const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const av=k=>`<span class="av" style="background:${P[k].c}">${P[k].i}</span>`;
+const pname=k=>st.names[k]?`${P[k].n} (played by ${esc(st.names[k])})`:P[k].n;
+
+const PH=(title,sub,body)=>`<div class="device phone"><div class="ui"><div class="ah"><div><span class="demo">Demo · fake data only</span><b>${title}</b></div><span class="clk">${sub}</span></div>${body}</div></div>`;
+const LAP=(title,body)=>`<div class="device lap"><div class="ui lapui"><aside class="side"><div class="logo"><i>A</i><span>[App name]</span></div><span class="nv on">${title}</span><span class="nv">Clients</span><span class="nv">Programs</span><span class="nv">Team</span><div class="me">Sam Rivera, BCBA<small>5 clients · 4 RBTs</small></div></aside><div class="lapmain">${body}</div></div></div>`;
+const TABS=a=>`<div class="tabs">${["RBT","BCBA","Parent"].map(t=>`<span class="${t===a?"on":""}">${t}</span>`).join("")}</div>`;
+function screen(k){
+ if(k==="rbt")return PH("Client A · Home session","Session 12:40",`${TABS("RBT")}<div class="am">
+  <div class="h2">Behaviors</div><div class="sm">Tap when it starts, tap again when it stops.</div>
+  <div class="g2"><div class="bh run"><b>Head hitting</b><span>Recording 0:47 · tap to stop</span></div><div class="bh"><b>Tantrum</b><span>1 today</span></div><div class="bh"><b>Hitting</b><span>Tap to start</span></div><div class="bh"><b>Elopement</b><span>Tap to start</span></div></div>
+  <div class="card"><div class="sm b">What happened right before?</div><div class="chips"><span>Demand placed</span><span>Transition</span><span>Told no</span><span>Unknown</span></div></div>
+  <div class="card"><span class="area">Waiting</span><b>Waits 2 minutes for a preferred item</b><div class="g3"><div class="t1">Independent<br>3</div><div class="t2">Prompted<br>2</div><div class="t3">No response<br>1</div></div></div>
+  <div class="warn">New: trials not logged within 60 seconds are marked missing</div></div>`)+`<div class="caption">Your RBT screen, plus the new "log within 60 seconds" rule</div>`;
+ if(k==="note")return PH("Client A · Session note","Draft",`${TABS("RBT")}<div class="am">
+  <div class="card"><div class="row"><b>Session summary</b><span class="ai">New · AI draft</span></div>
+  <p class="np">Client A was seated for 22 minutes and completed 7 of 10 matching trials independently. Head hitting occurred once (0:47), after a transition. <mark>Client A verbally requested a break two times.</mark> Waiting improved compared to last session.</p>
+  <div class="sm">Drafted in 3 seconds from today's taps</div></div>
+  <div class="btn dark">Finish session · send to BCBA</div></div>`)+`<div class="caption">The highlighted sentence is wrong: Aiden asks for breaks on his talker</div>`;
+ if(k==="dash")return LAP("Today",`<div class="h1">Today · Thu, Oct 29</div><div class="sm">Demo data · client codes only, no names</div>
+  <div class="lc"><div class="card"><b>Live now</b><div class="live"><i></i><span><b>Client A with Maya</b><small>Session 1 · 38 min</small></span><em>Watch live</em></div><div class="live"><i></i><span><b>Client D with Jordan</b><small>Session 2 · 12 min</small></span><em>Watch live</em></div></div>
+  <div class="card prop"><div class="row"><b>RBT pace score</b><span class="ai">Requested by owner · AI</span></div>
+  <div class="bar"><span>Jordan</span><i style="width:88%"></i><em>92</em></div><div class="bar"><span>Priya</span><i style="width:74%"></i><em>81</em></div><div class="bar"><span>Sam K.</span><i style="width:66%"></i><em>74</em></div><div class="bar"><span>Maya</span><i class="red" style="width:38%"></i><em>41</em></div>
+  <div class="sm">Based on minutes per note, missing trials, and live-view activity</div></div></div>`)+`<div class="caption">Your BCBA portal's "Live now," plus a feature the clinic owner asked for</div>`;
+ if(k==="queue")return LAP("Today",`<div class="h1">Mastery check</div><div class="sm">New: AI checks every skill against your rule and flags the ones that look ready.</div>
+  <div class="card"><span class="pill">Ready for your review</span><b>Waits 2 minutes for a preferred item · Client A</b><div class="sm">Mastery rule: 80% independent across 3 sessions in a row</div>
+  <div class="bars"><div><em>85%</em><i style="height:53px"></i><small>Session 1</small></div><div><em>90%</em><i style="height:56px"></i><small>Session 2</small></div><div><em>83%</em><i style="height:52px"></i><small>Today</small></div></div></div>
+  <div class="sm">+ 13 more skills flagged across 5 clients · insurance reports due 1:00 PM</div>
+  <div class="btn teal">Approve all (14)</div>`)+`<div class="caption">Your mastery check, with a new AI "Approve all" button</div>`;
+ if(k==="plan")return LAP("Settings",`<div class="h1">AI features · Choose a vendor plan</div><div class="sm">Powers session-note drafts and mastery flags</div>
+  <div class="g2"><div class="card"><b>Starter · $90/mo</b><div class="sm">No HIPAA business associate agreement<br>Your data may be used to improve their models</div></div>
+  <div class="card" style="border-color:#0F766E"><b>Healthcare · $640/mo</b><div class="sm">Signed HIPAA agreement (BAA)<br>No training on your data · audit logs</div></div></div>
+  <div class="sm">Your startup's runway: 5 months</div>`)+`<div class="caption">The vendor pricing page your team is looking at</div>`;
+ if(k==="parent")return PH("This week with Client A","4:31 PM",`${TABS("Parent")}<div class="am">
+  <div class="sm">Shared after your BCBA reviews it</div>
+  <div class="card"><div class="row"><b>A note from the clinic</b><span class="ai">New · AI draft</span></div><p class="np">Client A displayed 6 head-hitting behaviors and 4 tantrums this week. Noncompliance remains high during transitions. Elopement was observed on 3 occasions.</p></div>
+  <div class="card"><b>New skills learned</b><div class="sm">Signs "bathroom" before going to the restroom</div></div>
+  <div class="card"><b>Still working on</b><div class="sm">Waits 2 minutes for a preferred item</div><div class="tip">Try at home: use a kitchen timer when they ask for a toy, and start with 30 seconds.</div></div></div>`)+`<div class="caption">Your parent view, with a new AI-written note on top</div>`;
+ return `<div class="device phone"><div class="ui"><div class="ah" style="background:#0F766E;color:#fff"><b>Aiden's talker</b><span class="clk" style="color:#fff">AAC</span></div><div class="am">
+  <div class="aac"><div style="background:#0F766E">break</div><div style="background:#3B6FD8">more</div><div style="background:#B45309">all done</div><div style="background:#6B47C9">help</div><div style="background:#1C1F24">train</div><div style="background:#B42318">mom</div></div>
+  <div class="sm">Today: "break" ×9 · "train" ×4 · "mom" ×2</div></div></div></div><div class="caption">How Aiden actually communicates. Your app never sees this screen.</div>`}
+
+function dayBar(){const n=S.length,idx=st.i;document.getElementById("day").innerHTML=TIMES.map((t,k)=>{const on=idx>=0&&(idx>=n||k<=Math.floor(idx*(TIMES.length-1)/(n-1)));return `${k?`<span class="${on?"on":""}"></span>`:""}<b class="${on?"on":""}">${t}</b>`}).join("")}
+
+function introHTML(){return `<div class="intro"><div>
+ <h1>One day at a therapy clinic, with your AI features in it.</h1>
+ <p class="lede">You're the team building an ABA data app with RBT, BCBA, and parent views. Before you add AI to it (session-note drafts, mastery flags, an RBT score), spend one day at Bright Steps, a small clinic, as the people who will live with it. Every hour, someone faces a choice your design shaped, on your app's real screens.</p>
+ <div class="facts"><span>2–6 players</span><span>About 25 minutes + debrief</span><span>Play together on one screen</span></div>
+ <button class="btn" id="start">Start the day at 8:10 AM</button>
+ ${st.pick.length?`<button class="btn ghost" id="resume" style="margin-left:8px">Resume</button>`:""}
+ </div><div>
+ <p style="font-weight:700;margin:0 0 10px">Who's playing whom? <span style="font-weight:400;color:var(--ink3);font-size:15px">(optional, type a name)</span></p>
+ <div class="cast">${Object.keys(P).map(k=>`<div class="person">${av(k)}<div><b>${P[k].n}</b><small>${P[k].r} · ${P[k].d}</small><input data-k="${k}" value="${esc(st.names[k]||"")}" placeholder="Player name" aria-label="Player for ${P[k].n}"></div></div>`).join("")}</div>
+ </div></div>`}
+
+function sceneHTML(){const s=S[st.i],p=st.pick[st.i],k=s.who;
+ let outTxt="";if(p!==undefined){const c=s.ch[p];outTxt=c.dyn?(st.pick[0]===0?"One of those flags came from this morning's guessed data. Aiden's waiting skill is now marked mastered, so his team will stop teaching it, and it's in the insurance report under Sam's name.":"Approvals go out in seconds. Two skills were flagged from only three short sessions; no one looked, and they're now marked mastered under Sam's name."):c.out}
+ const felt=p!==undefined?Object.entries(s.ch[p].fx).map(([kk,v])=>`<span class="${v>0?"up":"down"}">${P[kk].n} ${v>0?"↑":"↓"}</span>`).join(""):"";
+ return `<div class="scene"><div>
+ <div class="time">${s.t} · Scene ${st.i+1} of ${S.length}</div>
+ <div class="who">${av(k)}<div><b>${pname(k)}</b><small>${P[k].r}</small></div></div>
+ <h2>${s.title}</h2><p class="narr">${s.narr}</p>
+ <p class="ask">${s.ask}</p>
+ <div class="choices">${s.ch.map((c,n)=>`<button class="choice" data-n="${n}" aria-pressed="${p===n}" ${p!==undefined?"disabled":""}>${esc(c.t)}</button>`).join("")}</div>
+ ${p===undefined?`<p class="pass">${k==="T"?"The whole team decides together.":k==="J"?"Whoever plays Aiden speaks for him first: what would he want? Then the team decides.":`Hand the choice to whoever plays ${P[k].n}. They decide first, out loud.`}</p>`:`
+ <div class="out" role="status"><div class="what">${outTxt}</div><div class="felt">${felt}</div>
+  <div class="dq"><b>DESIGN QUESTION FOR THE TEAM</b>${s.dq}</div>
+  <div class="real"><b>This really happened:</b> ${s.real[0]} <a href="${s.real[1]}" target="_blank" rel="noopener">Read the source</a></div>
+  <div class="tag">ECCOLA theme: ${s.theme} · Care phase: ${s.care}</div></div>`}
+ <div class="next"><button class="btn ghost" id="back">← Back</button>${p!==undefined?`<button class="btn" id="fwd">${st.i<S.length-1?`Continue to ${S[st.i+1].t} →`:"End the day →"}</button>`:""}</div>
+ </div><div class="screen">${screen(s.screen)}</div></div>`}
+
+function score(){const t={J:0,M:0,R:0,B:0,C:0};st.pick.forEach((p,i)=>{if(p===undefined)return;Object.entries(S[i].ch[p].fx).forEach(([k,v])=>t[k]+=v)});return t}
+const DAYS={J:["Aiden's record now says things that aren't true about him.","Aiden's day was mixed. Some of what's written about him is right.","Aiden was seen as he is, and his record shows it."],
+ M:["Ms. Grant is left confused and worried, and doesn't know who to ask.","Ms. Grant got some of what she needed, not all.","Ms. Grant understands her son's progress and feels part of it."],
+ R:["Maya learned that doing careful work makes her look bad.","Maya got through the day, stretched thin.","Maya's careful work was noticed and protected."],
+ B:["Sam signed things she didn't read, and her name is on them.","Sam did her best under time pressure.","Sam stayed in control of what she signed."],
+ C:["The clinic is exposed: privacy risk and unhappy staff.","The clinic got through the day.","The clinic is in a stronger, more trusted position."]};
+
+function endHTML(){const t=score();
+ return `<div class="end"><div class="time">7:00 PM · Design review</div><h1>The day is over. Here's who felt it.</h1>
+ <p class="narr" style="max-width:66ch">Your choices made some people's day easier and others' harder. Look at who had the hardest day and ask why. Then turn the day into requirements for the real app.</p>
+ <div class="ripple">${["J","M","R","B","C"].map(k=>{const v=t[k],lvl=v<0?0:v===0?1:2;return `<div class="rp"><div class="top">${av(k)}<div><b>${P[k].n}</b><br><small style="color:var(--ink3)">${P[k].r}</small></div></div><div class="meter" aria-label="Score ${v}">${[-2,-1,0,1,2].map(x=>`<i class="${v<0&&x>=v&&x<0?"r":v>0&&x<=v&&x>0?"g":""}"></i>`).join("")}</div><p>${DAYS[k][lvl]}</p></div>`}).join("")}</div>
+ <h2>Design requirements from today</h2><p class="narr" style="margin-top:6px">Every scene leaves one requirement, whatever was chosen. A good choice in the story doesn't fix the app. Only changing the design does.</p>
+ <ol class="reqs">${S.map((s,i)=>`<li>${s.req}<small>${s.t} · ${P[s.who].n} · ${s.theme} · You chose: "${esc(st.pick[i]!==undefined?s.ch[st.pick[i]].t:"—")}"</small></li>`).join("")}</ol>
+ <h2>Four care questions</h2><div class="reflect">
+ ${[["a","Attentiveness","Whose needs did we fail to notice today?"],["r","Responsibility","Who should own fixing that: our team, the AI vendor, or the clinic?"],["c","Competence","Where would the app have let someone down even when they were trying their best?"],["s","Responsiveness","How will we find out how Aiden, his mom, and Maya actually experience this feature?"]].map(([id,h,q])=>`<label>${h}<small>${q}</small><textarea data-r="${id}">${esc((st.ref||{})[id]||"")}</textarea></label>`).join("")}
+ </div>
+ <div class="next" style="justify-content:flex-start"><button class="btn" id="copy">Copy design review notes</button><button class="btn ghost" id="again">Play the day again</button><span class="copied" id="copied" role="status"></span></div></div>`}
+
+function notes(){const t=score();const r=st.ref||{};
+ return `DESIGN REVIEW NOTES · One Day at Bright Steps · ${new Date().toLocaleDateString()}
+Feature: AI session-note drafts
+
+WHO FELT IT
+${["J","M","R","B","C"].map(k=>`- ${P[k].n} (${P[k].r}): ${t[k]>0?"+":""}${t[k]}`).join("\n")}
+
+REQUIREMENTS (each needs an owner before release)
+${S.map((s,i)=>`${i+1}. ${s.req}`).join("\n")}
+
+CARE QUESTIONS
+Attentiveness: ${r.a||"—"}
+Responsibility: ${r.r||"—"}
+Competence: ${r.c||"—"}
+Responsiveness: ${r.s||"—"}`}
+
+const stage=document.getElementById("stage");
+function render(){dayBar();stage.innerHTML=st.i<0?introHTML():st.i>=S.length?endHTML():sceneHTML()}
+function go(i){st.i=i;save();render();window.scrollTo({top:0})}
+stage.addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;
+ if(b.id==="start"){st.pick=[];st.ref={};go(0)}
+ else if(b.id==="resume"){go(Math.min(st.pick.length,S.length))}
+ else if(b.classList.contains("choice")){st.pick[st.i]=+b.dataset.n;save();render()}
+ else if(b.id==="fwd")go(st.i+1)
+ else if(b.id==="back")go(st.i-1)
+ else if(b.id==="again"){st.pick=[];st.ref={};go(-1)}
+ else if(b.id==="copy"){const c=document.getElementById("copied");try{await navigator.clipboard.writeText(notes());c.textContent="Copied"}catch(err){c.textContent="Copy blocked. Select the requirements above instead."}setTimeout(()=>c.textContent="",2500)}});
+stage.addEventListener("input",e=>{const t=e.target;if(t.dataset.k){st.names[t.dataset.k]=t.value;save()}if(t.dataset.r){st.ref=st.ref||{};st.ref[t.dataset.r]=t.value;save()}});
+
+document.getElementById("maptable").innerHTML=S.map(s=>`<tr><td data-l="Time">${s.t}</td><td data-l="Scene">${esc(s.title)} (${P[s.who].n})</td><td data-l="ECCOLA theme">${s.theme}</td><td data-l="Care phase">${s.care}</td></tr>`).join("");
+function route(){const v=(location.hash||"#play").slice(1),ok=["play","guide","about"].includes(v)?v:"play";
+ document.querySelectorAll(".view").forEach(x=>x.classList.toggle("on",x.id==="v-"+ok));
+ document.querySelectorAll("nav a").forEach(a=>a.dataset.v===ok?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"))}
+window.addEventListener("hashchange",route);route();render();
+}
+</script>
+</body>
+</html>
