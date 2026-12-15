@@ -1,0 +1,39 @@
+table fact_revenue
+	lineageTag: 17f3df9e-a71e-573b-a637-1cb6b1979d14
+
+	column month_start
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: 81c658d4-43fb-5372-9216-2e3521f52639
+		summarizeBy: none
+		sourceColumn: month_start
+
+	column channel
+		dataType: string
+		lineageTag: 2e64b211-989f-5925-addc-70ecc8510851
+		summarizeBy: none
+		sourceColumn: channel
+
+	column budget_revenue
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$0
+		lineageTag: 7fc8f134-876a-5ecb-9a7f-11913e7ed0d1
+		summarizeBy: none
+		sourceColumn: budget_revenue
+
+	column actual_revenue
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$0
+		lineageTag: 6ff2373e-1848-5a18-802f-29b5202952cc
+		summarizeBy: none
+		sourceColumn: actual_revenue
+
+	partition fact_revenue = m
+		mode: import
+		source =
+				let
+				    Source = LoadCsv("fact_revenue.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"month_start", type date}, {"channel", type text}, {"budget_revenue", type number}, {"actual_revenue", type number}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,188 @@
+table Metrics
+	lineageTag: 1fa6e210-05a6-5cd2-a09a-4479b5f3ae03
+
+	/// Budget for every month in view, closed or not.
+	measure 'Full-Year Budget' = SUM(fact_budget[budget_amount])
+		formatString: \$#,0;(\$#,0);\$0
+		displayFolder: 1 Budget vs. actual
+		lineageTag: 1758612e-fab4-572c-932e-cada648aeca6
+
+	/// Budget for closed months only, so it can be compared with actuals.
+	measure 'Budget to Date' = CALCULATE([Full-Year Budget], KEEPFILTERS(dim_date[is_closed] = 1))
+		formatString: \$#,0;(\$#,0);\$0
+		displayFolder: 1 Budget vs. actual
+		lineageTag: daa47f6b-c249-51bb-a3b3-9a2bf450fcea
+
+	/// Operating expenses posted to the ledger. Credits are negative and reduce it.
+	measure 'Actual' = SUM(fact_actuals[amount])
+		formatString: \$#,0;(\$#,0);\$0
+		displayFolder: 1 Budget vs. actual
+		lineageTag: 9683d8af-01ba-5a0b-a585-df85f0e12880
+
+	/// Actual minus budget. Positive means over budget.
+	measure 'Variance $' = [Actual] - [Budget to Date]
+		formatString: \$#,0;(\$#,0);\$0
+		displayFolder: 1 Budget vs. actual
+		lineageTag: ef72b70c-f3fb-5fd6-926a-02e2b09026c6
+
+	/// Blank when there was no budget, instead of a divide-by-zero error.
+	measure 'Variance %' = DIVIDE([Variance $], [Budget to Date])
+		formatString: 0.0%;(0.0%);0.0%
+		displayFolder: 1 Budget vs. actual
+		lineageTag: 3419cded-9903-5eaa-94ef-030212b52ce8
+
+	/// Share of the full-year budget already spent.
+	measure 'Budget Used %' = DIVIDE([Actual], [Full-Year Budget])
+		formatString: 0.0%
+		displayFolder: 1 Budget vs. actual
+		lineageTag: da497302-fa64-58c0-b694-469cee269cbc
+
+	/// Last year's actuals for the months that have closed this year.
+	measure 'Same Months Last Year' =
+			CALCULATE(
+				CALCULATE([Actual], SAMEPERIODLASTYEAR(dim_date[date])),
+				KEEPFILTERS(dim_date[is_closed] = 1)
+			)
+		formatString: \$#,0;(\$#,0);\$0
+		displayFolder: 1 Budget vs. actual
+		lineageTag: bfb8138c-445b-5c03-8986-915df7e4af68
+
+	/// Smallest dollar variance worth flagging.
+	measure 'Flag Threshold $' = 25000
+		formatString: \$#,0
+		displayFolder: 2 Flags
+		lineageTag: c5f3dfa3-dcd0-59b4-9eb5-58d7f57e9eb0
+
+	/// Smallest percent variance worth flagging.
+	measure 'Flag Threshold %' = 0.05
+		formatString: 0%
+		displayFolder: 2 Flags
+		lineageTag: ce90dccc-13b8-59b5-bd0a-302770166b21
+
+	/// Over or Under only when a variance passes both thresholds.
+	measure 'Status' =
+			VAR v = [Variance $]
+			VAR b = [Budget to Date]
+			RETURN
+				SWITCH(
+					TRUE(),
+					ISBLANK(v), BLANK(),
+					ABS(v) < [Flag Threshold $], "On track",
+					b = 0, "Over: no budget",
+					ABS(DIVIDE(v, b)) < [Flag Threshold %], "On track",
+					v > 0, "Over",
+					"Under"
+				)
+		displayFolder: 2 Flags
+		lineageTag: 43249272-461f-5047-9a2e-a01ea535d0c0
+
+	/// Text color for variance columns: red over, green under, gray on track.
+	measure 'Status Color' =
+			SWITCH(
+				LEFT([Status], 4),
+				"Over", "#A32020",
+				"Unde", "#17643A",
+				"#4A5263"
+			)
+		displayFolder: 2 Flags
+		lineageTag: 1778758c-5a97-54da-9bb4-6d01a98f3568
+
+	/// How many cost center and category lines are flagged Over.
+	measure 'Lines Over Budget' =
+			COUNTROWS(
+				FILTER(
+					SUMMARIZE(fact_actuals, dim_cost_center[cost_center], dim_account[category]),
+					LEFT([Status], 4) = "Over"
+				)
+			)
+		formatString: 0
+		displayFolder: 2 Flags
+		lineageTag: 469e99f8-318c-5cf1-a7ea-39e234482b44
+
+	/// Forecast for months that haven't closed yet.
+	measure 'Forecast (9+3)' = CALCULATE(SUM(fact_forecast[forecast_amount]), fact_forecast[version] = "9+3")
+		formatString: \$#,0;(\$#,0);\$0
+		displayFolder: 3 Forecast
+		lineageTag: cc6f650c-d55c-58f1-987b-dac9d912fdc3
+
+	/// Actuals so far plus the forecast for the rest of the year.
+	measure 'Full-Year Outlook' = [Actual] + [Forecast (9+3)]
+		formatString: \$#,0;(\$#,0);\$0
+		displayFolder: 3 Forecast
+		lineageTag: 059db060-426d-521f-b038-9e23c8218acb
+
+	/// Full-year outlook minus full-year budget.
+	measure 'Outlook Variance $' = [Full-Year Outlook] - [Full-Year Budget]
+		formatString: \$#,0;(\$#,0);\$0
+		displayFolder: 3 Forecast
+		lineageTag: fbf5bd18-baa1-5ad4-bddc-6deb4f8625b4
+
+	/// Outlook variance as a share of the full-year budget.
+	measure 'Outlook Variance %' = DIVIDE([Outlook Variance $], [Full-Year Budget])
+		formatString: 0.0%;(0.0%);0.0%
+		displayFolder: 3 Forecast
+		lineageTag: 19ca225b-7539-56c6-8c45-f39d303f9476
+
+	/// The 6+6 forecast for July through September 2026.
+	measure 'Q3 Forecast Made in June' =
+			CALCULATE(
+				SUM(fact_forecast[forecast_amount]),
+				fact_forecast[version] = "6+6",
+				KEEPFILTERS(dim_date[is_closed] = 1)
+			)
+		formatString: \$#,0;(\$#,0);\$0
+		displayFolder: 3 Forecast
+		lineageTag: 79f3bbc6-1e5b-56c4-a629-17d04fbf9b40
+
+	/// Actuals for the same three months.
+	measure 'Q3 Actual' = CALCULATE([Actual], KEEPFILTERS(dim_date[date] >= DATE(2026, 7, 1)))
+		formatString: \$#,0;(\$#,0);\$0
+		displayFolder: 3 Forecast
+		lineageTag: 1305e4a6-1f8a-53cc-8d8a-7292e0c97640
+
+	/// Actual minus forecast. Positive means spending came in higher than forecast.
+	measure 'Q3 Forecast Miss $' = [Q3 Actual] - [Q3 Forecast Made in June]
+		formatString: \$#,0;(\$#,0);\$0
+		displayFolder: 3 Forecast
+		lineageTag: 30fb1cfe-e806-54e2-af3d-bf3368728c37
+
+	/// Forecast miss as a share of the forecast.
+	measure 'Q3 Forecast Miss %' = DIVIDE([Q3 Forecast Miss $], [Q3 Forecast Made in June])
+		formatString: 0.0%;(0.0%);0.0%
+		displayFolder: 3 Forecast
+		lineageTag: 9fbb6b83-8502-50ab-ad4a-4d456419ac93
+
+	/// Actual revenue. Not split by department or category.
+	measure 'Revenue' = SUM(fact_revenue[actual_revenue])
+		formatString: \$#,0;(\$#,0);\$0
+		displayFolder: 4 Revenue
+		lineageTag: 23468907-3d9e-5b7d-ba7d-d7b287d1b131
+
+	/// Budgeted revenue for closed months.
+	measure 'Revenue Budget to Date' = CALCULATE(SUM(fact_revenue[budget_revenue]), KEEPFILTERS(dim_date[is_closed] = 1))
+		formatString: \$#,0;(\$#,0);\$0
+		displayFolder: 4 Revenue
+		lineageTag: 0a2d71d3-3dcd-51a5-b541-914b93c151b8
+
+	/// Positive is good here: revenue came in above budget.
+	measure 'Revenue Variance $' = [Revenue] - [Revenue Budget to Date]
+		formatString: \$#,0;(\$#,0);\$0
+		displayFolder: 4 Revenue
+		lineageTag: f9913b2f-4542-5a3e-baac-2ad45183a82e
+
+	/// Operating expenses as a share of revenue.
+	measure 'Expense Ratio' = DIVIDE([Actual], [Revenue])
+		formatString: 0.0%
+		displayFolder: 4 Revenue
+		lineageTag: c84d166a-dec8-56ae-a307-45988509178d
+
+	column x
+		dataType: string
+		isHidden
+		lineageTag: fe169ab9-67d0-589b-aa0e-5c498a959a58
+		summarizeBy: none
+		sourceColumn: x
+
+	partition Metrics = m
+		mode: import
+		source = #table(type table [x = text], {})

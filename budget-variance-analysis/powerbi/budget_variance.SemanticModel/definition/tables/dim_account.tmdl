@@ -1,0 +1,30 @@
+table dim_account
+	lineageTag: c76b551b-5e11-55a6-9f2b-570ccacce308
+
+	column gl_account
+		dataType: int64
+		isKey
+		lineageTag: bee13017-4c47-5bb7-b6f7-6628db4ea868
+		summarizeBy: none
+		sourceColumn: gl_account
+
+	column category
+		dataType: string
+		lineageTag: dd14df99-6e0e-53bb-a2c7-126dc66e4c1f
+		summarizeBy: none
+		sourceColumn: category
+
+	column category_group
+		dataType: string
+		lineageTag: 15e80484-03b7-5b14-995c-36be7e2ea9a8
+		summarizeBy: none
+		sourceColumn: category_group
+
+	partition dim_account = m
+		mode: import
+		source =
+				let
+				    Source = LoadCsv("dim_account.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"gl_account", Int64.Type}, {"category", type text}, {"category_group", type text}}, "en-US")
+				in
+				    Typed

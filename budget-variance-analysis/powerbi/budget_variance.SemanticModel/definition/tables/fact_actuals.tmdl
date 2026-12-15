@@ -1,0 +1,59 @@
+table fact_actuals
+	lineageTag: 76fe2f3b-a0cb-5110-92a4-6969b1a3122c
+
+	column entry_id
+		dataType: string
+		lineageTag: b5c3a669-7a8b-53ba-9f4f-f4b1e7472b48
+		summarizeBy: none
+		sourceColumn: entry_id
+
+	column post_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 0acba6fa-c1bc-5c0e-97a2-ef3b5ac60bd4
+		summarizeBy: none
+		sourceColumn: post_date
+
+	column month_start
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: a36a00a5-8ea0-5e85-956e-38e61df28a70
+		summarizeBy: none
+		sourceColumn: month_start
+
+	column cost_center
+		dataType: int64
+		isHidden
+		lineageTag: 7175a249-527a-56c1-8d33-8b2407761e5e
+		summarizeBy: none
+		sourceColumn: cost_center
+
+	column gl_account
+		dataType: int64
+		isHidden
+		lineageTag: 583f6472-0e70-5683-900c-e70e4b2adaa5
+		summarizeBy: none
+		sourceColumn: gl_account
+
+	column vendor
+		dataType: string
+		lineageTag: 651dac95-3fad-551b-8420-c0617c51da59
+		summarizeBy: none
+		sourceColumn: vendor
+
+	column amount
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$0
+		lineageTag: a31c74e5-355d-503e-9906-c730bd7f7095
+		summarizeBy: none
+		sourceColumn: amount
+
+	partition fact_actuals = m
+		mode: import
+		source =
+				let
+				    Source = LoadCsv("fact_actuals.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"entry_id", type text}, {"post_date", type date}, {"month_start", type date}, {"cost_center", Int64.Type}, {"gl_account", Int64.Type}, {"vendor", type text}, {"amount", type number}}, "en-US")
+				in
+				    Typed

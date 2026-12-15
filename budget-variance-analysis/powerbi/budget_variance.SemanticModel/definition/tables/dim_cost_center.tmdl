@@ -1,0 +1,30 @@
+table dim_cost_center
+	lineageTag: 2a53a218-260c-5b34-a98a-0fd63b5dd10b
+
+	column cost_center
+		dataType: int64
+		isKey
+		lineageTag: ed1a2583-e5b1-51c7-9454-22fd4f2ebbe9
+		summarizeBy: none
+		sourceColumn: cost_center
+
+	column cost_center_name
+		dataType: string
+		lineageTag: f7be7727-2fba-532e-bb24-62eb0cf9f465
+		summarizeBy: none
+		sourceColumn: cost_center_name
+
+	column department
+		dataType: string
+		lineageTag: 98ffdb77-d211-52bc-8324-0ae46153fb38
+		summarizeBy: none
+		sourceColumn: department
+
+	partition dim_cost_center = m
+		mode: import
+		source =
+				let
+				    Source = LoadCsv("dim_cost_center.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"cost_center", Int64.Type}, {"cost_center_name", type text}, {"department", type text}}, "en-US")
+				in
+				    Typed

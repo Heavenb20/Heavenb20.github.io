@@ -1,0 +1,60 @@
+table dim_date
+	lineageTag: 2ada3b53-4b95-547e-847e-c80fee94cfd1
+	dataCategory: Time
+
+	column date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: 457b065c-0f0d-5fd6-b901-9ed5a075d571
+		summarizeBy: none
+		sourceColumn: date
+
+	column month_start
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 8b78189a-aa9b-5045-bc8e-7d47465bc5c9
+		summarizeBy: none
+		sourceColumn: month_start
+
+	column fiscal_year
+		dataType: int64
+		lineageTag: 104e8227-14e1-5166-9f6d-0b106d703d1d
+		summarizeBy: none
+		sourceColumn: fiscal_year
+
+	column quarter
+		dataType: string
+		lineageTag: 90d66aa3-40d0-5b09-b70a-5227c2dd651b
+		summarizeBy: none
+		sourceColumn: quarter
+
+	column month_num
+		dataType: int64
+		isHidden
+		lineageTag: e3057252-8eb2-5091-b96e-57c86d2a5136
+		summarizeBy: none
+		sourceColumn: month_num
+
+	column month_name
+		dataType: string
+		sortByColumn: month_num
+		lineageTag: bd8cce78-f8af-55b0-af5a-e63b8ac9ad21
+		summarizeBy: none
+		sourceColumn: month_name
+
+	column is_closed
+		dataType: int64
+		isHidden
+		lineageTag: c1e71ed8-c79d-5d12-9665-d5e5d2816e8a
+		summarizeBy: none
+		sourceColumn: is_closed
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Source = LoadCsv("dim_date.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"date", type date}, {"month_start", type date}, {"fiscal_year", Int64.Type}, {"quarter", type text}, {"month_num", Int64.Type}, {"month_name", type text}, {"is_closed", Int64.Type}}, "en-US")
+				in
+				    Typed

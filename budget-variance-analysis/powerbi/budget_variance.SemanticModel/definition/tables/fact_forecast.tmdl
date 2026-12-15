@@ -1,0 +1,46 @@
+table fact_forecast
+	lineageTag: 57fdb274-9e9c-5043-8c55-2019f8ff0f21
+
+	column version
+		dataType: string
+		lineageTag: bf40a916-d4df-589f-b9fb-8520a2e47da8
+		summarizeBy: none
+		sourceColumn: version
+
+	column month_start
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: d3c46041-fd0d-5cfa-8af7-e8b099edda74
+		summarizeBy: none
+		sourceColumn: month_start
+
+	column cost_center
+		dataType: int64
+		isHidden
+		lineageTag: 4fd72e9a-4b76-5278-939e-eb9e563db2b4
+		summarizeBy: none
+		sourceColumn: cost_center
+
+	column gl_account
+		dataType: int64
+		isHidden
+		lineageTag: 82675856-f973-585f-a6d3-e9cae8a68cb3
+		summarizeBy: none
+		sourceColumn: gl_account
+
+	column forecast_amount
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$0
+		lineageTag: d6c7eff4-7c42-5133-8f47-14fa6e1cdbd2
+		summarizeBy: none
+		sourceColumn: forecast_amount
+
+	partition fact_forecast = m
+		mode: import
+		source =
+				let
+				    Source = LoadCsv("fact_forecast.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"version", type text}, {"month_start", type date}, {"cost_center", Int64.Type}, {"gl_account", Int64.Type}, {"forecast_amount", type number}}, "en-US")
+				in
+				    Typed

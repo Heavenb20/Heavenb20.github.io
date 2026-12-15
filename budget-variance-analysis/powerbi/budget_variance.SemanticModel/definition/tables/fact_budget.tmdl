@@ -1,0 +1,40 @@
+table fact_budget
+	lineageTag: 64945480-b3c3-5dd7-b172-3c3877c4b294
+
+	column month_start
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: 35364543-b9f7-568f-8456-ea0f1ab9e009
+		summarizeBy: none
+		sourceColumn: month_start
+
+	column cost_center
+		dataType: int64
+		isHidden
+		lineageTag: 72ab19f4-7ac7-52de-9044-3e2e5db166f8
+		summarizeBy: none
+		sourceColumn: cost_center
+
+	column gl_account
+		dataType: int64
+		isHidden
+		lineageTag: 0ed6cef1-d4e0-5ac5-9497-5f9a95aaee2a
+		summarizeBy: none
+		sourceColumn: gl_account
+
+	column budget_amount
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$0
+		lineageTag: e40fa416-fdcf-5c6c-90a3-6229b8fbd4f4
+		summarizeBy: none
+		sourceColumn: budget_amount
+
+	partition fact_budget = m
+		mode: import
+		source =
+				let
+				    Source = LoadCsv("fact_budget.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"month_start", type date}, {"cost_center", Int64.Type}, {"gl_account", Int64.Type}, {"budget_amount", type number}}, "en-US")
+				in
+				    Typed

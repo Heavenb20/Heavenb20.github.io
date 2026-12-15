@@ -1,0 +1,39 @@
+relationship 893cd186-fdb6-548c-8e69-89128b082795
+	fromColumn: fact_actuals.post_date
+	toColumn: dim_date.date
+
+relationship 68b942bc-26fe-59e6-b219-d20936c92d84
+	fromColumn: fact_budget.month_start
+	toColumn: dim_date.date
+
+relationship cb1f8a04-5d06-53d3-9645-c679ed5890d9
+	fromColumn: fact_forecast.month_start
+	toColumn: dim_date.date
+
+relationship 6ba9b82d-8caf-584d-a741-ca5d6de1cec5
+	fromColumn: fact_revenue.month_start
+	toColumn: dim_date.date
+
+relationship 53af22e3-43ad-5c07-ab08-446b5e6dec2e
+	fromColumn: fact_actuals.cost_center
+	toColumn: dim_cost_center.cost_center
+
+relationship 06039a72-86fb-5cf5-989f-99b4b4801e01
+	fromColumn: fact_budget.cost_center
+	toColumn: dim_cost_center.cost_center
+
+relationship 1ca08e2d-f49d-5590-b2e1-1de9acf488a1
+	fromColumn: fact_forecast.cost_center
+	toColumn: dim_cost_center.cost_center
+
+relationship f987ade2-2d4a-5418-aeb6-b13af1d2c89c
+	fromColumn: fact_actuals.gl_account
+	toColumn: dim_account.gl_account
+
+relationship e74e4c67-085d-52c3-806a-101a1ee3ba6d
+	fromColumn: fact_budget.gl_account
+	toColumn: dim_account.gl_account
+
+relationship b9398902-f513-53b6-91fc-5c46c58522aa
+	fromColumn: fact_forecast.gl_account
+	toColumn: dim_account.gl_account

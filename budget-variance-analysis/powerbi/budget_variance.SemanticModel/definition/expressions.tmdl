@@ -1,0 +1,14 @@
+/// Where the CSV files are. A web address, or a local folder path ending in \
+expression DataSource = "https://raw.githubusercontent.com/Heavenb20/heavenb20.github.io/main/budget-variance-analysis/data/clean/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: a34196d1-202a-5de7-87cb-2fe91d67f3a3
+
+/// Reads one CSV from DataSource and uses its first row as column names.
+expression LoadCsv =
+		(file as text) as table =>
+		let
+		    Raw = if Text.StartsWith(DataSource, "http") then Web.Contents(DataSource & file) else File.Contents(DataSource & file),
+		    Csv = Csv.Document(Raw, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		    Promoted = Table.PromoteHeaders(Csv, [PromoteAllScalars = true])
+		in
+		    Promoted
+	lineageTag: f2c1f7de-8403-5620-a342-de4f91a23559
