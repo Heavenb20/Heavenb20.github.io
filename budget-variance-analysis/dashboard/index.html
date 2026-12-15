@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Budget vs. Actual Dashboard | Heaven Brhanu</title>
+<meta name="description" content="Interactive budget vs. actual dashboard for a fictional building-supply company: variance by month, department, and category, plus a full-year forecast.">
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<header class="top wrap">
+  <p class="crumb"><a href="https://github.com/Heavenb20/heavenb20.github.io/tree/main/budget-variance-analysis">Project files</a> &middot; <a href="https://heavenb20.github.io/portfolio.html">Heaven Brhanu</a></p>
+  <h1>Where is the budget slipping?</h1>
+  <p class="sub">Operating expenses at Tidewell Supply Co., a fictional building-materials distributor. The data is simulated. Actuals run through September 2026. Variance is actual minus budget, so positive means over.</p>
+</header>
+
+<main class="wrap">
+  <form class="filters" id="filters" aria-label="Filters">
+    <label>Fiscal year<select id="f-year"><option>2026</option><option>2025</option></select></label>
+    <label>Quarter<select id="f-quarter"><option value="">All</option><option>Q1</option><option>Q2</option><option>Q3</option><option>Q4</option></select></label>
+    <label>Month<select id="f-month"><option value="">All</option></select></label>
+    <label>Department<select id="f-dept"><option value="">All</option></select></label>
+    <label>Category<select id="f-cat"><option value="">All</option></select></label>
+    <button type="reset">Clear filters</button>
+  </form>
+
+  <section class="kpis" aria-label="Key numbers" aria-live="polite">
+    <div class="kpi"><b id="k-budget"></b><span>budget to date</span></div>
+    <div class="kpi"><b id="k-actual"></b><span>actual to date</span></div>
+    <div class="kpi"><b id="k-var"></b><span id="k-var-note"></span></div>
+    <div class="kpi"><b id="k-used"></b><span>of the full budget used</span></div>
+    <div class="kpi"><b id="k-outlook"></b><span id="k-outlook-note"></span></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel wide" aria-labelledby="t-month">
+      <h2 id="t-month">Spending by month</h2>
+      <div class="legend"><span><i class="sw sw-budget"></i>Budget</span><span><i class="sw sw-actual"></i>Actual</span><span><i class="sw sw-forecast"></i>Forecast</span></div>
+      <div class="chart" id="c-month"></div>
+    </section>
+    <section class="panel" aria-labelledby="t-dept">
+      <h2 id="t-dept">Variance by department</h2>
+      <p class="note">Right is over budget. Click a bar to filter.</p>
+      <div class="chart" id="c-dept"></div>
+    </section>
+    <section class="panel" aria-labelledby="t-cat">
+      <h2 id="t-cat">Variance by expense category</h2>
+      <p class="note">Right is over budget. Click a bar to filter.</p>
+      <div class="chart" id="c-cat"></div>
+    </section>
+    <section class="panel wide" aria-labelledby="t-lines">
+      <h2 id="t-lines">Lines to look at</h2>
+      <p class="note">Cost center and category lines that are off by at least $25,000 and at least 5%.</p>
+      <div class="table-wrap"><table id="lines">
+        <thead><tr><th scope="col">Cost center</th><th scope="col">Category</th><th scope="col" class="n">Budget</th><th scope="col" class="n">Actual</th><th scope="col" class="n">Variance ($)</th><th scope="col" class="n">Variance (%)</th><th scope="col">Status</th></tr></thead>
+        <tbody></tbody></table></div>
+    </section>
+    <section class="panel wide" aria-labelledby="t-table">
+      <h2 id="t-table">Department scorecard and full-year outlook</h2>
+      <p class="note">Outlook is actuals so far plus the forecast for months that haven&rsquo;t closed.</p>
+      <div class="table-wrap"><table id="scorecard">
+        <thead><tr><th scope="col">Department</th><th scope="col" class="n">Budget to date</th><th scope="col" class="n">Actual</th><th scope="col" class="n">Variance ($)</th><th scope="col" class="n">Variance (%)</th><th scope="col">Status</th><th scope="col" class="n">Full budget</th><th scope="col" class="n">Outlook</th><th scope="col" class="n">Outlook vs. budget</th></tr></thead>
+        <tbody></tbody><tfoot></tfoot></table></div>
+    </section>
+  </div>
+
+  <section class="about" aria-labelledby="t-about">
+    <h2 id="t-about">About this dashboard</h2>
+    <p>This is the browser version of the project&rsquo;s Power BI report. It reads the same clean data and follows the same rules, so you can try it without installing anything.</p>
+    <p><b>Over or Under</b> shows up only when a variance passes both tests: at least $25,000 and at least 5%. Spending with no budget shows n/a for the percent, because there is nothing to divide by.</p>
+    <p><b>Scope:</b> operating expenses only. Cost of goods sold isn&rsquo;t in the data.</p>
+  </section>
+</main>
+<div class="tip" id="tip" hidden></div>
+<noscript><p class="wrap">This dashboard needs JavaScript. The numbers are also in the Excel workbook in the project folder.</p></noscript>
+<script src="data.js" defer></script>
+<script src="dashboard.js" defer></script>
+</body>
+</html>

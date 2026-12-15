@@ -1,0 +1,67 @@
+@font-face { font-family: "Chivo"; src: url("../../fonts/chivo-var.woff") format("woff"); font-weight: 100 900; font-display: swap; }
+:root {
+  --ground: #F8F7F4; --panel: #FFFFFF; --line: #E6E4DF; --ink: #1D1C24; --muted: #55545E;
+  --actual: #257DE0; --budget: #B8BCC6; --forecast: #9DC8F7; --over: #A32020; --under: #17643A;
+  --face: "Chivo", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--face); font-size: 16px; line-height: 1.5; }
+a { color: inherit; font-weight: 700; text-underline-offset: 0.2em; }
+.wrap { max-width: 1280px; margin-inline: auto; padding-inline: 16px; }
+:focus-visible { outline: 3px solid var(--actual); outline-offset: 2px; }
+
+.top { padding-block: 40px 24px; }
+.crumb { margin: 0 0 20px; font-size: 14px; }
+h1 { margin: 0; font-size: clamp(2rem, 1.2rem + 3.4vw, 3.5rem); line-height: 1; letter-spacing: -0.035em; font-weight: 900; text-wrap: balance; }
+.sub { margin: 16px 0 0; max-width: 68ch; font-size: 1.0625rem; }
+
+.filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; padding: 12px 0; position: sticky; top: 0; z-index: 5; background: var(--ground); border-bottom: 1px solid var(--line); margin-bottom: 12px; }
+.filters label { display: grid; gap: 4px; font-size: 13px; font-weight: 700; flex: 1 1 130px; }
+.filters select, .filters button { font: inherit; font-size: 15px; font-weight: 400; min-height: 44px; padding: 0 10px; border: 1px solid #8A8994; border-radius: 4px; background: #fff; color: inherit; width: 100%; }
+.filters button { flex: 0 0 auto; width: auto; font-weight: 700; cursor: pointer; }
+
+.kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-bottom: 12px; }
+.kpi { background: var(--panel); border: 1px solid var(--line); padding: 18px; display: grid; gap: 6px; align-content: start; }
+.kpi b { font-size: clamp(1.35rem, 1rem + 1.2vw, 2rem); font-weight: 900; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+.kpi span { font-size: 14px; color: var(--muted); }
+.over { color: var(--over); }
+.under { color: var(--under); }
+
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.panel { background: var(--panel); border: 1px solid var(--line); padding: 20px; min-width: 0; }
+.wide { grid-column: 1 / -1; }
+.panel h2 { margin: 0; font-size: 1.125rem; font-weight: 900; letter-spacing: -0.01em; }
+.note { margin: 4px 0 12px; color: var(--muted); font-size: 14px; }
+.legend { display: flex; gap: 16px; font-size: 14px; margin-block: 6px 4px; }
+.sw { display: inline-block; width: 12px; height: 12px; margin-right: 6px; vertical-align: -1px; border-radius: 2px; }
+.sw-budget { background: var(--budget); }
+.sw-actual { background: var(--actual); }
+.sw-forecast { background: var(--forecast); }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart text { font-family: var(--face); font-size: 12px; fill: var(--ink); font-variant-numeric: tabular-nums; }
+.chart .axis { fill: var(--muted); }
+.chart .grid-line { stroke: var(--line); stroke-width: 1; }
+.chart .zero { stroke: #8A8994; stroke-width: 1; }
+.chart .row { cursor: pointer; }
+.chart .row:hover .hit { fill: #F3F2EE; }
+.chart .hit { fill: transparent; }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px; }
+#scorecard { min-width: 900px; }
+th, td { text-align: left; padding: 9px 12px 9px 0; border-bottom: 1px solid var(--line); }
+td { font-variant-numeric: tabular-nums; }
+th.n, td.n { text-align: right; }
+tfoot td { font-weight: 900; border-bottom: 0; }
+td.tag { font-weight: 700; }
+
+.about { padding-block: 32px 56px; max-width: 72ch; }
+.about h2 { font-size: 1.125rem; font-weight: 900; margin: 0 0 8px; }
+.about p { margin: 0 0 10px; }
+.tip { position: fixed; z-index: 10; pointer-events: none; background: var(--ink); color: #fff; padding: 8px 10px; font-size: 13px; line-height: 1.4; max-width: 280px; white-space: pre-line; border-radius: 3px; }
+
+@media (max-width: 900px) {
+  .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .filters { position: static; }
+}
