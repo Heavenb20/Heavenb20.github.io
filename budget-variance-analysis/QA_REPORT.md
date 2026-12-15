@@ -44,6 +44,7 @@ An audit done after the project was built, starting from the raw files and not t
 | Power BI model loaded with Microsoft's Tabular library | 0 errors |
 | 49 report files checked against Microsoft's published schemas | 0 errors |
 | Report template opened in Power BI Desktop, data loaded from a local folder | All three pages display. Filters work and carry across pages |
+| Published template opened in Power BI Desktop, data loaded from GitHub | Loads after choosing Anonymous. Overview totals match |
 | Workbook opened in Microsoft Excel | Opens with no repair message. Charts, colors, and totals display |
 | Web dashboard and portfolio pages at phone and desktop widths | No errors, no sideways scrolling |
 | Search for passwords, keys, and personal file paths | None found |
@@ -65,7 +66,6 @@ A department's outlook can differ by $1 between Excel and the dashboards (Sales 
 ## 4. What wasn't tested
 
 - **Changing settings in Microsoft Excel.** The copy used was view-only, so the recalculation tests ran in LibreOffice.
-- **Loading the Power BI data from GitHub.** Testing used a local folder because the files weren't published yet.
 - **The corrected `.pbip` project in Power BI Desktop.** The `.pbit` template was tested, and it's made from the same files.
 - **Publishing to the Power BI web service.**
 - **Real data.** Everything here is simulated, so real ledgers will have problems this cleaning script hasn't seen.
