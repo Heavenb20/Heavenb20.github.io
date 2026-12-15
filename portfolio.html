@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Heaven Brhanu | Data Portfolio</title>
-<meta name="description" content="Heaven Brhanu, Information Science senior at the University of Maryland. Data projects in SQL, Power BI, Python, and R with real results: 531,108 county service requests analyzed, 0.93 ROC-AUC, 22,628 reviews summarized, 329 NBA games modeled.">
+<meta name="description" content="Heaven Brhanu, Information Science senior at the University of Maryland. Data projects in SQL, Power BI, Excel, Python, and R: 531,108 county service requests analyzed, a full budget vs. actual report, 0.93 ROC-AUC, 22,628 reviews summarized, 329 NBA games modeled.">
 <meta name="theme-color" content="#16181B">
 <meta property="og:title" content="Heaven Brhanu | Data Portfolio">
 <meta property="og:description" content="Data projects with real results, live charts, and an interactive look at 329 OKC Thunder games.">
@@ -51,12 +51,13 @@
     <figure class="chart hero-chart" data-chart="mc311_month" data-type="line" data-min="84" data-max="100" data-unit="%" data-xname="" data-note="DOT low: 85.1%" data-note-at="5" data-aspect="0.62" aria-label="Line chart: in 2025, Montgomery County closed about 97 to 98 percent of 311 requests on time every month, while the Department of Transportation fell from 93.3 percent in January to 85.1 percent in June, then recovered.">
       <p class="fig-title">From my analysis of 531,108 Montgomery County 311 requests</p>
       <div class="plot"></div>
-      <figcaption>Share of 311 requests closed on time, by month opened, 2025. The county stays near 98%. Transportation falls behind every spring and summer. <a class="link" href="#mc311">From my newest project</a></figcaption>
+      <figcaption>Share of 311 requests closed on time, by month opened, 2025. The county stays near 98%. Transportation falls behind every spring and summer. <a class="link" href="#mc311">See the project</a></figcaption>
     </figure>
   </div>
 
   <ul class="index" aria-label="Projects at a glance">
     <li><a href="#mc311"><b class="num">531,108</b><span>county service requests analyzed in SQL and Power BI</span></a></li>
+    <li><a href="#budget"><b class="num">7,819</b><span>ledger entries turned into a budget report and forecast (simulated company)</span></a></li>
     <li><a href="#reviews"><b class="num">22,628</b><span>customer reviews tagged and summarized with Python and a local AI model</span></a></li>
     <li><a href="#purchase"><b class="num">0.93</b><span>ROC-AUC predicting which online shoppers will buy</span></a></li>
     <li><a href="#forecast"><b class="num">45</b><span>Walmart stores forecast one week ahead and sorted into staffing tiers</span></a></li>
@@ -69,7 +70,7 @@
 <section class="projects" id="projects" aria-labelledby="projects-h">
 <div class="wrap section-head">
   <h2 id="projects-h">What I&rsquo;ve built</h2>
-  <p>Every project starts with a real question and real data. Each one also had something go wrong, and that part taught me the most. The charts here are drawn live from each project&rsquo;s actual results. Hover or tap them for the numbers. <a class="link" href="projects.html">Read every case study</a></p>
+  <p>Every project starts with a question worth answering. Five use real data. The budget one uses a made-up company, because real ones don&rsquo;t publish their ledgers. Each one also had something go wrong, and that part taught me the most. The charts here are drawn live from each project&rsquo;s actual results. Hover or tap them for the numbers. <a class="link" href="projects.html">Read every case study</a></p>
 </div>
 
 <article class="file" id="mc311" aria-labelledby="t-mc311">
@@ -101,7 +102,36 @@
   </div>
 </article>
 
-<article class="file file-rev" id="reviews" aria-labelledby="t-reviews">
+<article class="file file-rev" id="budget" aria-labelledby="t-budget">
+  <div class="wrap file-grid">
+    <div class="file-text">
+      <h3 id="t-budget">Budget vs. actual variance dashboard</h3>
+      <p class="q">Spending is only 1% over budget. Is that actually fine?</p>
+      <p>Not really. I built the monthly report a finance team would send: a cleaned ledger, an Excel workbook, a Power BI dashboard, and a full-year forecast. The total is $143,398 over a $13.8M budget through September, but it went from 1.3% under in the first quarter to 2.9% over in the third.</p>
+      <p class="hard"><b>The number that looks worst isn&rsquo;t:</b> one warehouse&rsquo;s overtime is 57.5% over budget. It&rsquo;s also $74,728 under on salaries and benefits, because the overtime is covering open jobs. Put together, its labor is $2,726 over.</p>
+      <p class="sowhat"><b>For a finance team:</b> start with fuel and cloud software, which have run at least 18% over every month since May.</p>
+      <dl class="spec">
+        <div><dt>Data</dt><dd>7,819 ledger entries, simulated for a fictional building-supply company</dd></div>
+        <div><dt>Method</dt><dd>Data cleaning, variance analysis, forecast testing</dd></div>
+        <div><dt>Tools</dt><dd>Excel, Power BI, DAX, Python</dd></div>
+        <div><dt>Result</dt><dd>Forecast of $157,256 over budget for the year, 0.9%</dd></div>
+      </dl>
+      <p class="file-links"><a class="link" href="projects.html#budget">Read the case study</a><a class="link" href="budget-variance-analysis/dashboard/">Try the dashboard</a><a class="link" href="https://github.com/Heavenb20/heavenb20.github.io/tree/main/budget-variance-analysis">View the files</a></p>
+    </div>
+    <div class="file-figs">
+      <figure class="chart" data-chart="bva_month" data-type="line" data-min="-4" data-max="5" data-unit="%" data-note="2.4% under in March" data-note-at="2" data-aspect="0.5" aria-label="Line chart of spending compared with budget by month, January to September. 2025 stays within about 1 percent. 2026 runs 1 to 2 percent under budget through April, then 3 to 4 percent over from May on.">
+        <div class="plot"></div>
+        <figcaption>Spending compared with budget, by month. Zero is right on budget. Last year stayed close; this year crossed over in May.</figcaption>
+      </figure>
+      <figure class="plate">
+        <img src="images/charts/budget-powerbi.webp" alt="My Power BI budget dashboard: $13,832,400 budget to date, $13,975,798 actual, $143,398 or 1.0% over, with charts of spending by month and variance by department and expense category." width="1439" height="810" loading="lazy">
+        <figcaption>The overview page of the Power BI report, with filters for year, quarter, month, department, and category.</figcaption>
+      </figure>
+    </div>
+  </div>
+</article>
+
+<article class="file" id="reviews" aria-labelledby="t-reviews">
   <div class="wrap file-grid">
     <div class="file-text">
       <h3 id="t-reviews">AI review insights tool</h3>
@@ -126,7 +156,7 @@
   </div>
 </article>
 
-<article class="file" id="purchase" aria-labelledby="t-purchase">
+<article class="file file-rev" id="purchase" aria-labelledby="t-purchase">
   <div class="wrap file-grid">
     <div class="file-text">
       <h3 id="t-purchase">Purchase intent classification</h3>

@@ -88,14 +88,14 @@ a{color:inherit}
 @media (max-width:960px){.hero-grid{grid-template-columns:1fr}.hero-chart{margin-top:8px}}
 
 /* project index strip under the hero: each number opens its project */
-.index{list-style:none;margin:clamp(56px,7vw,96px) auto 0;padding:0 var(--margin);max-width:calc(var(--max) + var(--margin) * 2);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line)}
+.index{list-style:none;margin:clamp(56px,7vw,96px) auto 0;padding:0 var(--margin);max-width:calc(var(--max) + var(--margin) * 2);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--line)}
 .index li+li{border-left:1px solid var(--line)}
 .index a{display:block;height:100%;padding:22px 20px 26px;text-decoration:none;transition:background-color var(--t-hover) ease}
 .index li:first-child a{padding-left:0}
 .index b{display:block;font-size:clamp(1.7rem,1.2rem + 1.4vw,2.5rem);font-weight:760;letter-spacing:-0.035em;line-height:1}
 .index span{display:block;margin-top:10px;color:var(--ink-2);font-size:var(--step-small);line-height:1.45;max-width:26ch}
 @media (hover:hover) and (pointer:fine){.index a:hover{background:var(--plate)}.index a:hover b{color:var(--lime)}}
-@media (max-width:960px){.index{grid-template-columns:1fr 1fr}.index li+li{border-left:0}.index li{border-bottom:1px solid var(--line)}.index li:nth-child(even){border-left:1px solid var(--line)}.index li:nth-child(even) a{padding-left:16px}.index a{padding:18px 16px 20px 0}.index li:last-child{grid-column:1/-1;border-bottom:0}}
+@media (max-width:960px){.index{grid-template-columns:1fr 1fr}.index li+li{border-left:0}.index li{border-bottom:1px solid var(--line)}.index li:nth-child(even){border-left:1px solid var(--line)}.index li:nth-child(even) a{padding-left:16px}.index a{padding:18px 16px 20px 0}.index li:nth-last-child(-n+2){border-bottom:0}}
 
 /* ---------- shared section typography ---------- */
 main>section{position:relative}
@@ -328,7 +328,7 @@ main>section{position:relative}
 .page-hero{padding-block:clamp(56px,8vw,112px) clamp(48px,6vw,80px)}
 .page-hero h1{font-size:clamp(3rem,1.6rem + 5.4vw,6.6rem);font-weight:800;letter-spacing:-0.045em;line-height:0.92}
 .page-hero .lede{margin-top:24px;max-width:56ch;color:var(--ink-2)}
-.jump{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
+.jump{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
 .jump a{display:grid;gap:8px;align-content:start;padding:20px 18px 24px;text-decoration:none;border-bottom:1px solid var(--line);transition:background-color var(--t-hover) ease}
 .jump a+a{border-left:1px solid var(--line)}
 .jump a:first-child{padding-left:0}
@@ -336,7 +336,7 @@ main>section{position:relative}
 .jump .j-name{font-weight:700;line-height:1.25}
 .jump .j-tool{color:var(--ink-3);font-size:var(--step-small)}
 @media (hover:hover) and (pointer:fine){.jump a:hover{background:var(--plate)}.jump a:hover .j-num{color:var(--lime)}}
-@media (max-width:960px){.jump{grid-template-columns:1fr 1fr}.jump a+a{border-left:0}.jump a:nth-child(even){border-left:1px solid var(--line);padding-left:16px}.jump a{padding-left:0}.jump a:nth-child(5){grid-column:1/-1}}
+@media (max-width:960px){.jump{grid-template-columns:1fr 1fr}.jump a+a{border-left:0}.jump a:nth-child(even){border-left:1px solid var(--line);padding-left:16px}.jump a{padding-left:0}}
 
 .case{border-top:1px solid var(--line)}
 .case-head{padding-block:clamp(56px,7vw,104px) clamp(32px,4vw,56px)}
