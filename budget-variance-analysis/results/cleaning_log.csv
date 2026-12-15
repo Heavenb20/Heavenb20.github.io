@@ -1,0 +1,10 @@
+step,rows_affected,detail
+Rows in raw export,7877,data/raw/gl_export.csv
+Removed repeated rows,58,"Every column identical, including entry ID"
+Standardized date format,938,MM/DD/YYYY to YYYY-MM-DD
+Converted text amounts to numbers,781,"Removed $ and commas; (1,234) became -1234"
+Filled missing GL account codes,117,Looked up from the account name
+Standardized department names,870,"Extra spaces, ALL CAPS, 'IT', and blanks; looked up from the cost center code"
+Rows in clean ledger,7819,data/clean/fact_actuals.csv
+Credits kept as negative amounts,4,"Refunds and vendor credits, not errors"
+Line-months with spending but no budget,3,Kept; their % variance is shown as n/a

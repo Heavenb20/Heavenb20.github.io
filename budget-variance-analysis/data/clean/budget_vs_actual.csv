@@ -1,0 +1,1729 @@
+month_start,fiscal_year,quarter,month,department,cost_center,cost_center_name,gl_account,category,budget_amount,actual_amount
+2025-01-01,2025,Q1,1,Sales,110,Contractor Sales,6010,Salaries & Wages,123300.0,122126.5
+2025-01-01,2025,Q1,1,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,33700.0,32820.03
+2025-01-01,2025,Q1,1,Sales,110,Contractor Sales,6220,Supplies,1300.0,1290.45
+2025-01-01,2025,Q1,1,Sales,110,Contractor Sales,6310,Software & Cloud,3500.0,3505.81
+2025-01-01,2025,Q1,1,Sales,110,Contractor Sales,6420,Travel & Meals,11000.0,12317.5
+2025-01-01,2025,Q1,1,Sales,120,Retail Counters,6010,Salaries & Wages,93300.0,93352.71
+2025-01-01,2025,Q1,1,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,25600.0,25693.95
+2025-01-01,2025,Q1,1,Sales,120,Retail Counters,6030,Overtime & Temp Labor,2400.0,2565.77
+2025-01-01,2025,Q1,1,Sales,120,Retail Counters,6220,Supplies,3800.0,3565.71
+2025-01-01,2025,Q1,1,Sales,120,Retail Counters,6420,Travel & Meals,1600.0,1361.94
+2025-01-01,2025,Q1,1,Marketing,210,Brand & Advertising,6010,Salaries & Wages,25800.0,25564.83
+2025-01-01,2025,Q1,1,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,7000.0,7054.84
+2025-01-01,2025,Q1,1,Marketing,210,Brand & Advertising,6320,Professional Services,7500.0,7997.74
+2025-01-01,2025,Q1,1,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,17300.0,15593.99
+2025-01-01,2025,Q1,1,Marketing,210,Brand & Advertising,6420,Travel & Meals,2400.0,2962.99
+2025-01-01,2025,Q1,1,Marketing,220,Digital Marketing,6010,Salaries & Wages,23800.0,23807.77
+2025-01-01,2025,Q1,1,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,6500.0,6583.25
+2025-01-01,2025,Q1,1,Marketing,220,Digital Marketing,6310,Software & Cloud,5300.0,5411.88
+2025-01-01,2025,Q1,1,Marketing,220,Digital Marketing,6410,Advertising & Promotion,13000.0,14189.17
+2025-01-01,2025,Q1,1,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,113300.0,114107.44
+2025-01-01,2025,Q1,1,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,32300.0,32491.54
+2025-01-01,2025,Q1,1,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,8800.0,9340.8
+2025-01-01,2025,Q1,1,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,45700.0,45120.93
+2025-01-01,2025,Q1,1,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,10800.0,12300.22
+2025-01-01,2025,Q1,1,Operations,310,Baltimore Warehouse,6220,Supplies,6300.0,5858.93
+2025-01-01,2025,Q1,1,Operations,320,Richmond Warehouse,6010,Salaries & Wages,78300.0,77346.21
+2025-01-01,2025,Q1,1,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,22300.0,22641.13
+2025-01-01,2025,Q1,1,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,5900.0,5588.42
+2025-01-01,2025,Q1,1,Operations,320,Richmond Warehouse,6110,Rent & Utilities,31400.0,31137.03
+2025-01-01,2025,Q1,1,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,7400.0,7224.39
+2025-01-01,2025,Q1,1,Operations,320,Richmond Warehouse,6220,Supplies,4300.0,4648.51
+2025-01-01,2025,Q1,1,Operations,330,Fleet & Delivery,6010,Salaries & Wages,74200.0,73799.5
+2025-01-01,2025,Q1,1,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,21200.0,20824.96
+2025-01-01,2025,Q1,1,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,3900.0,3980.46
+2025-01-01,2025,Q1,1,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,14000.0,15239.4
+2025-01-01,2025,Q1,1,Operations,330,Fleet & Delivery,6210,Fuel & Freight,50700.0,51130.79
+2025-01-01,2025,Q1,1,Customer Service,410,Customer Service,6010,Salaries & Wages,51700.0,52160.56
+2025-01-01,2025,Q1,1,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,14200.0,14108.84
+2025-01-01,2025,Q1,1,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,1700.0,1410.06
+2025-01-01,2025,Q1,1,Customer Service,410,Customer Service,6220,Supplies,900.0,913.92
+2025-01-01,2025,Q1,1,Customer Service,410,Customer Service,6310,Software & Cloud,4000.0,4034.15
+2025-01-01,2025,Q1,1,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,35800.0,36258.23
+2025-01-01,2025,Q1,1,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,9800.0,9494.77
+2025-01-01,2025,Q1,1,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5000.0,4693.91
+2025-01-01,2025,Q1,1,Information Technology,510,IT Infrastructure,6310,Software & Cloud,31000.0,29852.33
+2025-01-01,2025,Q1,1,Information Technology,520,Business Applications,6010,Salaries & Wages,32900.0,32994.11
+2025-01-01,2025,Q1,1,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,9000.0,8677.85
+2025-01-01,2025,Q1,1,Information Technology,520,Business Applications,6310,Software & Cloud,26500.0,25494.39
+2025-01-01,2025,Q1,1,Information Technology,520,Business Applications,6320,Professional Services,13700.0,15055.31
+2025-01-01,2025,Q1,1,Finance,610,Accounting,6010,Salaries & Wages,45000.0,45967.87
+2025-01-01,2025,Q1,1,Finance,610,Accounting,6020,Benefits & Payroll Taxes,12400.0,12554.21
+2025-01-01,2025,Q1,1,Finance,610,Accounting,6220,Supplies,700.0,708.38
+2025-01-01,2025,Q1,1,Finance,610,Accounting,6310,Software & Cloud,3200.0,3213.47
+2025-01-01,2025,Q1,1,Finance,610,Accounting,6320,Professional Services,18100.0,17320.01
+2025-01-01,2025,Q1,1,Finance,620,FP&A,6010,Salaries & Wages,27500.0,27522.04
+2025-01-01,2025,Q1,1,Finance,620,FP&A,6020,Benefits & Payroll Taxes,7500.0,7697.1
+2025-01-01,2025,Q1,1,Finance,620,FP&A,6310,Software & Cloud,2200.0,2146.82
+2025-01-01,2025,Q1,1,Finance,620,FP&A,6420,Travel & Meals,500.0,564.24
+2025-01-01,2025,Q1,1,Human Resources,710,HR Operations,6010,Salaries & Wages,28800.0,28425.63
+2025-01-01,2025,Q1,1,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,7900.0,7748.15
+2025-01-01,2025,Q1,1,Human Resources,710,HR Operations,6310,Software & Cloud,2500.0,2570.15
+2025-01-01,2025,Q1,1,Human Resources,710,HR Operations,6320,Professional Services,5200.0,4235.77
+2025-01-01,2025,Q1,1,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15000.0,14944.9
+2025-01-01,2025,Q1,1,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,4100.0,4096.86
+2025-01-01,2025,Q1,1,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,19600.0,15752.81
+2025-01-01,2025,Q1,1,Human Resources,720,Recruiting & Training,6420,Travel & Meals,900.0,897.03
+2025-01-01,2025,Q1,1,Facilities,810,Facilities,6010,Salaries & Wages,17500.0,17943.77
+2025-01-01,2025,Q1,1,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4800.0,4850.13
+2025-01-01,2025,Q1,1,Facilities,810,Facilities,6110,Rent & Utilities,24200.0,24600.25
+2025-01-01,2025,Q1,1,Facilities,810,Facilities,6120,Equipment & Maintenance,8800.0,10070.7
+2025-01-01,2025,Q1,1,Facilities,810,Facilities,6220,Supplies,2500.0,2500.38
+2025-01-01,2025,Q1,1,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2025-02-01,2025,Q1,2,Sales,110,Contractor Sales,6010,Salaries & Wages,123300.0,122838.44
+2025-02-01,2025,Q1,2,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,32500.0,32182.09
+2025-02-01,2025,Q1,2,Sales,110,Contractor Sales,6220,Supplies,1300.0,1261.18
+2025-02-01,2025,Q1,2,Sales,110,Contractor Sales,6310,Software & Cloud,3500.0,3481.92
+2025-02-01,2025,Q1,2,Sales,110,Contractor Sales,6420,Travel & Meals,15100.0,15733.0
+2025-02-01,2025,Q1,2,Sales,120,Retail Counters,6010,Salaries & Wages,93300.0,94355.24
+2025-02-01,2025,Q1,2,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,24700.0,25078.1
+2025-02-01,2025,Q1,2,Sales,120,Retail Counters,6030,Overtime & Temp Labor,2500.0,2411.77
+2025-02-01,2025,Q1,2,Sales,120,Retail Counters,6220,Supplies,3900.0,3961.22
+2025-02-01,2025,Q1,2,Sales,120,Retail Counters,6420,Travel & Meals,2200.0,1872.28
+2025-02-01,2025,Q1,2,Marketing,210,Brand & Advertising,6010,Salaries & Wages,25800.0,25947.96
+2025-02-01,2025,Q1,2,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,6800.0,6893.99
+2025-02-01,2025,Q1,2,Marketing,210,Brand & Advertising,6320,Professional Services,8000.0,9236.43
+2025-02-01,2025,Q1,2,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,26000.0,28787.6
+2025-02-01,2025,Q1,2,Marketing,210,Brand & Advertising,6420,Travel & Meals,3300.0,3063.23
+2025-02-01,2025,Q1,2,Marketing,220,Digital Marketing,6010,Salaries & Wages,23800.0,24294.69
+2025-02-01,2025,Q1,2,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,6200.0,6381.59
+2025-02-01,2025,Q1,2,Marketing,220,Digital Marketing,6310,Software & Cloud,5300.0,5318.83
+2025-02-01,2025,Q1,2,Marketing,220,Digital Marketing,6410,Advertising & Promotion,19500.0,18786.26
+2025-02-01,2025,Q1,2,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,113300.0,110804.21
+2025-02-01,2025,Q1,2,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,31200.0,30969.43
+2025-02-01,2025,Q1,2,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,9200.0,9281.22
+2025-02-01,2025,Q1,2,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,44800.0,44306.71
+2025-02-01,2025,Q1,2,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,10800.0,9619.18
+2025-02-01,2025,Q1,2,Operations,310,Baltimore Warehouse,6220,Supplies,6400.0,6763.93
+2025-02-01,2025,Q1,2,Operations,320,Richmond Warehouse,6010,Salaries & Wages,78300.0,78427.6
+2025-02-01,2025,Q1,2,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,21500.0,21093.34
+2025-02-01,2025,Q1,2,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,6200.0,7079.8
+2025-02-01,2025,Q1,2,Operations,320,Richmond Warehouse,6110,Rent & Utilities,30800.0,31918.84
+2025-02-01,2025,Q1,2,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,7400.0,8236.45
+2025-02-01,2025,Q1,2,Operations,320,Richmond Warehouse,6220,Supplies,4300.0,4030.36
+2025-02-01,2025,Q1,2,Operations,330,Fleet & Delivery,6010,Salaries & Wages,74200.0,75883.15
+2025-02-01,2025,Q1,2,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,20400.0,20052.37
+2025-02-01,2025,Q1,2,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,4100.0,3920.7
+2025-02-01,2025,Q1,2,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,14000.0,14244.81
+2025-02-01,2025,Q1,2,Operations,330,Fleet & Delivery,6210,Fuel & Freight,52000.0,54745.84
+2025-02-01,2025,Q1,2,Customer Service,410,Customer Service,6010,Salaries & Wages,51700.0,51260.63
+2025-02-01,2025,Q1,2,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,13700.0,13579.33
+2025-02-01,2025,Q1,2,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,1800.0,1696.06
+2025-02-01,2025,Q1,2,Customer Service,410,Customer Service,6220,Supplies,900.0,946.83
+2025-02-01,2025,Q1,2,Customer Service,410,Customer Service,6310,Software & Cloud,4000.0,3952.94
+2025-02-01,2025,Q1,2,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,35800.0,35389.14
+2025-02-01,2025,Q1,2,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,9400.0,9596.69
+2025-02-01,2025,Q1,2,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5000.0,4834.11
+2025-02-01,2025,Q1,2,Information Technology,510,IT Infrastructure,6310,Software & Cloud,31000.0,29321.13
+2025-02-01,2025,Q1,2,Information Technology,520,Business Applications,6010,Salaries & Wages,32900.0,32797.36
+2025-02-01,2025,Q1,2,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,8700.0,8834.63
+2025-02-01,2025,Q1,2,Information Technology,520,Business Applications,6310,Software & Cloud,26500.0,27010.43
+2025-02-01,2025,Q1,2,Information Technology,520,Business Applications,6320,Professional Services,14700.0,17289.19
+2025-02-01,2025,Q1,2,Finance,610,Accounting,6010,Salaries & Wages,45000.0,44450.95
+2025-02-01,2025,Q1,2,Finance,610,Accounting,6020,Benefits & Payroll Taxes,11900.0,11853.92
+2025-02-01,2025,Q1,2,Finance,610,Accounting,6220,Supplies,700.0,692.29
+2025-02-01,2025,Q1,2,Finance,610,Accounting,6310,Software & Cloud,3200.0,3322.38
+2025-02-01,2025,Q1,2,Finance,610,Accounting,6320,Professional Services,19300.0,21750.43
+2025-02-01,2025,Q1,2,Finance,620,FP&A,6010,Salaries & Wages,27500.0,27493.55
+2025-02-01,2025,Q1,2,Finance,620,FP&A,6020,Benefits & Payroll Taxes,7200.0,7102.07
+2025-02-01,2025,Q1,2,Finance,620,FP&A,6310,Software & Cloud,2200.0,2142.31
+2025-02-01,2025,Q1,2,Finance,620,FP&A,6420,Travel & Meals,700.0,613.38
+2025-02-01,2025,Q1,2,Human Resources,710,HR Operations,6010,Salaries & Wages,28800.0,28992.4
+2025-02-01,2025,Q1,2,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,7600.0,7806.61
+2025-02-01,2025,Q1,2,Human Resources,710,HR Operations,6310,Software & Cloud,2500.0,2704.79
+2025-02-01,2025,Q1,2,Human Resources,710,HR Operations,6320,Professional Services,5600.0,5091.05
+2025-02-01,2025,Q1,2,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15000.0,14738.17
+2025-02-01,2025,Q1,2,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3900.0,3933.95
+2025-02-01,2025,Q1,2,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,19600.0,16928.1
+2025-02-01,2025,Q1,2,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1300.0,1238.28
+2025-02-01,2025,Q1,2,Facilities,810,Facilities,6010,Salaries & Wages,17500.0,17222.36
+2025-02-01,2025,Q1,2,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4600.0,4490.38
+2025-02-01,2025,Q1,2,Facilities,810,Facilities,6110,Rent & Utilities,23800.0,22942.71
+2025-02-01,2025,Q1,2,Facilities,810,Facilities,6120,Equipment & Maintenance,8800.0,8718.3
+2025-02-01,2025,Q1,2,Facilities,810,Facilities,6220,Supplies,2500.0,2537.39
+2025-02-01,2025,Q1,2,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2025-03-01,2025,Q1,3,Sales,110,Contractor Sales,6010,Salaries & Wages,123300.0,123205.11
+2025-03-01,2025,Q1,3,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,31400.0,31427.01
+2025-03-01,2025,Q1,3,Sales,110,Contractor Sales,6220,Supplies,1500.0,1524.98
+2025-03-01,2025,Q1,3,Sales,110,Contractor Sales,6310,Software & Cloud,3500.0,3350.54
+2025-03-01,2025,Q1,3,Sales,110,Contractor Sales,6420,Travel & Meals,16500.0,17427.97
+2025-03-01,2025,Q1,3,Sales,120,Retail Counters,6010,Salaries & Wages,93300.0,92151.94
+2025-03-01,2025,Q1,3,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,23800.0,23914.9
+2025-03-01,2025,Q1,3,Sales,120,Retail Counters,6030,Overtime & Temp Labor,3400.0,3498.97
+2025-03-01,2025,Q1,3,Sales,120,Retail Counters,6220,Supplies,4200.0,4090.29
+2025-03-01,2025,Q1,3,Sales,120,Retail Counters,6420,Travel & Meals,2400.0,2589.52
+2025-03-01,2025,Q1,3,Marketing,210,Brand & Advertising,6010,Salaries & Wages,25800.0,26054.58
+2025-03-01,2025,Q1,3,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,6500.0,6457.91
+2025-03-01,2025,Q1,3,Marketing,210,Brand & Advertising,6320,Professional Services,7000.0,7521.47
+2025-03-01,2025,Q1,3,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,65000.0,56939.19
+2025-03-01,2025,Q1,3,Marketing,210,Brand & Advertising,6420,Travel & Meals,3600.0,3840.4
+2025-03-01,2025,Q1,3,Marketing,220,Digital Marketing,6010,Salaries & Wages,23800.0,23892.08
+2025-03-01,2025,Q1,3,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,6000.0,6176.86
+2025-03-01,2025,Q1,3,Marketing,220,Digital Marketing,6310,Software & Cloud,5300.0,5523.34
+2025-03-01,2025,Q1,3,Marketing,220,Digital Marketing,6410,Advertising & Promotion,48800.0,45285.04
+2025-03-01,2025,Q1,3,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,113300.0,114179.99
+2025-03-01,2025,Q1,3,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,30000.0,29988.55
+2025-03-01,2025,Q1,3,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,12600.0,12608.23
+2025-03-01,2025,Q1,3,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,42300.0,41289.0
+2025-03-01,2025,Q1,3,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,13200.0,15088.08
+2025-03-01,2025,Q1,3,Operations,310,Baltimore Warehouse,6220,Supplies,7000.0,7415.22
+2025-03-01,2025,Q1,3,Operations,320,Richmond Warehouse,6010,Salaries & Wages,78300.0,78588.7
+2025-03-01,2025,Q1,3,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,20800.0,20663.24
+2025-03-01,2025,Q1,3,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,8400.0,8057.77
+2025-03-01,2025,Q1,3,Operations,320,Richmond Warehouse,6110,Rent & Utilities,29100.0,27624.85
+2025-03-01,2025,Q1,3,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,9000.0,9809.74
+2025-03-01,2025,Q1,3,Operations,320,Richmond Warehouse,6220,Supplies,4700.0,4905.17
+2025-03-01,2025,Q1,3,Operations,330,Fleet & Delivery,6010,Salaries & Wages,74200.0,75835.34
+2025-03-01,2025,Q1,3,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,19700.0,20199.22
+2025-03-01,2025,Q1,3,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,5500.0,5706.51
+2025-03-01,2025,Q1,3,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,17000.0,18584.17
+2025-03-01,2025,Q1,3,Operations,330,Fleet & Delivery,6210,Fuel & Freight,61800.0,63048.44
+2025-03-01,2025,Q1,3,Customer Service,410,Customer Service,6010,Salaries & Wages,51700.0,51823.1
+2025-03-01,2025,Q1,3,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,13200.0,13474.34
+2025-03-01,2025,Q1,3,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,2400.0,2401.92
+2025-03-01,2025,Q1,3,Customer Service,410,Customer Service,6220,Supplies,1000.0,1022.87
+2025-03-01,2025,Q1,3,Customer Service,410,Customer Service,6310,Software & Cloud,4000.0,3918.69
+2025-03-01,2025,Q1,3,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,35800.0,36171.48
+2025-03-01,2025,Q1,3,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,9100.0,9234.77
+2025-03-01,2025,Q1,3,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,6100.0,5068.24
+2025-03-01,2025,Q1,3,Information Technology,510,IT Infrastructure,6310,Software & Cloud,31000.0,31426.6
+2025-03-01,2025,Q1,3,Information Technology,520,Business Applications,6010,Salaries & Wages,32900.0,32920.6
+2025-03-01,2025,Q1,3,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,8400.0,8318.34
+2025-03-01,2025,Q1,3,Information Technology,520,Business Applications,6310,Software & Cloud,26500.0,27669.19
+2025-03-01,2025,Q1,3,Information Technology,520,Business Applications,6320,Professional Services,12800.0,13550.15
+2025-03-01,2025,Q1,3,Finance,610,Accounting,6010,Salaries & Wages,45000.0,44569.98
+2025-03-01,2025,Q1,3,Finance,610,Accounting,6020,Benefits & Payroll Taxes,11500.0,11760.9
+2025-03-01,2025,Q1,3,Finance,610,Accounting,6220,Supplies,800.0,715.38
+2025-03-01,2025,Q1,3,Finance,610,Accounting,6310,Software & Cloud,3200.0,3217.88
+2025-03-01,2025,Q1,3,Finance,610,Accounting,6320,Professional Services,16900.0,17118.84
+2025-03-01,2025,Q1,3,Finance,620,FP&A,6010,Salaries & Wages,27500.0,27474.31
+2025-03-01,2025,Q1,3,Finance,620,FP&A,6020,Benefits & Payroll Taxes,7000.0,7237.26
+2025-03-01,2025,Q1,3,Finance,620,FP&A,6310,Software & Cloud,2200.0,2191.96
+2025-03-01,2025,Q1,3,Finance,620,FP&A,6420,Travel & Meals,800.0,851.8
+2025-03-01,2025,Q1,3,Human Resources,710,HR Operations,6010,Salaries & Wages,28800.0,28781.19
+2025-03-01,2025,Q1,3,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,7300.0,7543.22
+2025-03-01,2025,Q1,3,Human Resources,710,HR Operations,6310,Software & Cloud,2500.0,2575.99
+2025-03-01,2025,Q1,3,Human Resources,710,HR Operations,6320,Professional Services,4900.0,4826.59
+2025-03-01,2025,Q1,3,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15000.0,15074.61
+2025-03-01,2025,Q1,3,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3800.0,3813.22
+2025-03-01,2025,Q1,3,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,21200.0,25099.36
+2025-03-01,2025,Q1,3,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1400.0,1273.3
+2025-03-01,2025,Q1,3,Facilities,810,Facilities,6010,Salaries & Wages,17500.0,17290.0
+2025-03-01,2025,Q1,3,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4400.0,4366.13
+2025-03-01,2025,Q1,3,Facilities,810,Facilities,6110,Rent & Utilities,22400.0,22172.93
+2025-03-01,2025,Q1,3,Facilities,810,Facilities,6120,Equipment & Maintenance,10800.0,11196.49
+2025-03-01,2025,Q1,3,Facilities,810,Facilities,6220,Supplies,2800.0,2754.44
+2025-03-01,2025,Q1,3,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2025-04-01,2025,Q2,4,Sales,110,Contractor Sales,6010,Salaries & Wages,123300.0,123106.93
+2025-04-01,2025,Q2,4,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,30200.0,30506.83
+2025-04-01,2025,Q2,4,Sales,110,Contractor Sales,6220,Supplies,1500.0,1480.3
+2025-04-01,2025,Q2,4,Sales,110,Contractor Sales,6310,Software & Cloud,3500.0,3403.3
+2025-04-01,2025,Q2,4,Sales,110,Contractor Sales,6420,Travel & Meals,15100.0,14961.24
+2025-04-01,2025,Q2,4,Sales,120,Retail Counters,6010,Salaries & Wages,93300.0,91948.93
+2025-04-01,2025,Q2,4,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,22900.0,23059.58
+2025-04-01,2025,Q2,4,Sales,120,Retail Counters,6030,Overtime & Temp Labor,4200.0,4731.0
+2025-04-01,2025,Q2,4,Sales,120,Retail Counters,6220,Supplies,4500.0,4514.21
+2025-04-01,2025,Q2,4,Sales,120,Retail Counters,6420,Travel & Meals,2200.0,2414.06
+2025-04-01,2025,Q2,4,Marketing,210,Brand & Advertising,6010,Salaries & Wages,25800.0,25521.59
+2025-04-01,2025,Q2,4,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,6300.0,6339.84
+2025-04-01,2025,Q2,4,Marketing,210,Brand & Advertising,6320,Professional Services,4000.0,4036.71
+2025-04-01,2025,Q2,4,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,78000.0,73384.44
+2025-04-01,2025,Q2,4,Marketing,210,Brand & Advertising,6420,Travel & Meals,3300.0,2960.87
+2025-04-01,2025,Q2,4,Marketing,220,Digital Marketing,6010,Salaries & Wages,23800.0,23798.66
+2025-04-01,2025,Q2,4,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5800.0,5738.89
+2025-04-01,2025,Q2,4,Marketing,220,Digital Marketing,6310,Software & Cloud,5300.0,5285.87
+2025-04-01,2025,Q2,4,Marketing,220,Digital Marketing,6410,Advertising & Promotion,58500.0,52540.38
+2025-04-01,2025,Q2,4,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,113300.0,111303.67
+2025-04-01,2025,Q2,4,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,28900.0,28847.99
+2025-04-01,2025,Q2,4,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,15300.0,16715.67
+2025-04-01,2025,Q2,4,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,39800.0,38733.99
+2025-04-01,2025,Q2,4,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,13200.0,14752.62
+2025-04-01,2025,Q2,4,Operations,310,Baltimore Warehouse,6220,Supplies,7400.0,7529.63
+2025-04-01,2025,Q2,4,Operations,320,Richmond Warehouse,6010,Salaries & Wages,78300.0,78787.77
+2025-04-01,2025,Q2,4,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,20000.0,20047.86
+2025-04-01,2025,Q2,4,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,10200.0,10914.67
+2025-04-01,2025,Q2,4,Operations,320,Richmond Warehouse,6110,Rent & Utilities,27400.0,29024.78
+2025-04-01,2025,Q2,4,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,9000.0,9791.91
+2025-04-01,2025,Q2,4,Operations,320,Richmond Warehouse,6220,Supplies,5000.0,4563.91
+2025-04-01,2025,Q2,4,Operations,330,Fleet & Delivery,6010,Salaries & Wages,74200.0,74799.99
+2025-04-01,2025,Q2,4,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,19000.0,19249.81
+2025-04-01,2025,Q2,4,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,6800.0,6734.0
+2025-04-01,2025,Q2,4,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,17000.0,14067.09
+2025-04-01,2025,Q2,4,Operations,330,Fleet & Delivery,6210,Fuel & Freight,68900.0,68238.81
+2025-04-01,2025,Q2,4,Customer Service,410,Customer Service,6010,Salaries & Wages,51700.0,50222.61
+2025-04-01,2025,Q2,4,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,12700.0,12833.25
+2025-04-01,2025,Q2,4,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,2900.0,3013.56
+2025-04-01,2025,Q2,4,Customer Service,410,Customer Service,6220,Supplies,1000.0,1055.57
+2025-04-01,2025,Q2,4,Customer Service,410,Customer Service,6310,Software & Cloud,4000.0,3852.0
+2025-04-01,2025,Q2,4,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,35800.0,36151.03
+2025-04-01,2025,Q2,4,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,8800.0,8751.59
+2025-04-01,2025,Q2,4,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,6100.0,6586.21
+2025-04-01,2025,Q2,4,Information Technology,510,IT Infrastructure,6310,Software & Cloud,31000.0,31513.98
+2025-04-01,2025,Q2,4,Information Technology,520,Business Applications,6010,Salaries & Wages,32900.0,33432.04
+2025-04-01,2025,Q2,4,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,8100.0,7942.61
+2025-04-01,2025,Q2,4,Information Technology,520,Business Applications,6310,Software & Cloud,26500.0,27121.61
+2025-04-01,2025,Q2,4,Information Technology,520,Business Applications,6320,Professional Services,7300.0,8879.01
+2025-04-01,2025,Q2,4,Finance,610,Accounting,6010,Salaries & Wages,45000.0,45289.37
+2025-04-01,2025,Q2,4,Finance,610,Accounting,6020,Benefits & Payroll Taxes,11100.0,11101.06
+2025-04-01,2025,Q2,4,Finance,610,Accounting,6220,Supplies,900.0,878.27
+2025-04-01,2025,Q2,4,Finance,610,Accounting,6310,Software & Cloud,3200.0,3315.69
+2025-04-01,2025,Q2,4,Finance,610,Accounting,6320,Professional Services,9700.0,10663.47
+2025-04-01,2025,Q2,4,Finance,620,FP&A,6010,Salaries & Wages,27500.0,27174.08
+2025-04-01,2025,Q2,4,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6700.0,6598.84
+2025-04-01,2025,Q2,4,Finance,620,FP&A,6310,Software & Cloud,2200.0,2061.46
+2025-04-01,2025,Q2,4,Finance,620,FP&A,6420,Travel & Meals,700.0,825.27
+2025-04-01,2025,Q2,4,Human Resources,710,HR Operations,6010,Salaries & Wages,28800.0,28738.25
+2025-04-01,2025,Q2,4,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,7100.0,7080.26
+2025-04-01,2025,Q2,4,Human Resources,710,HR Operations,6310,Software & Cloud,2500.0,2592.48
+2025-04-01,2025,Q2,4,Human Resources,710,HR Operations,6320,Professional Services,2800.0,2890.64
+2025-04-01,2025,Q2,4,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15000.0,14825.59
+2025-04-01,2025,Q2,4,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3700.0,3610.15
+2025-04-01,2025,Q2,4,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,18000.0,14992.64
+2025-04-01,2025,Q2,4,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1300.0,1343.57
+2025-04-01,2025,Q2,4,Facilities,810,Facilities,6010,Salaries & Wages,17500.0,17409.71
+2025-04-01,2025,Q2,4,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4300.0,4350.99
+2025-04-01,2025,Q2,4,Facilities,810,Facilities,6110,Rent & Utilities,21100.0,22082.28
+2025-04-01,2025,Q2,4,Facilities,810,Facilities,6120,Equipment & Maintenance,10800.0,10402.04
+2025-04-01,2025,Q2,4,Facilities,810,Facilities,6220,Supplies,2900.0,2508.8
+2025-04-01,2025,Q2,4,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2025-05-01,2025,Q2,5,Sales,110,Contractor Sales,6010,Salaries & Wages,123300.0,124249.66
+2025-05-01,2025,Q2,5,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,29600.0,29430.24
+2025-05-01,2025,Q2,5,Sales,110,Contractor Sales,6220,Supplies,1600.0,1569.86
+2025-05-01,2025,Q2,5,Sales,110,Contractor Sales,6310,Software & Cloud,3500.0,3429.34
+2025-05-01,2025,Q2,5,Sales,110,Contractor Sales,6420,Travel & Meals,13800.0,12550.92
+2025-05-01,2025,Q2,5,Sales,120,Retail Counters,6010,Salaries & Wages,93300.0,94465.07
+2025-05-01,2025,Q2,5,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,22400.0,22412.37
+2025-05-01,2025,Q2,5,Sales,120,Retail Counters,6030,Overtime & Temp Labor,4900.0,4951.91
+2025-05-01,2025,Q2,5,Sales,120,Retail Counters,6220,Supplies,4700.0,4609.23
+2025-05-01,2025,Q2,5,Sales,120,Retail Counters,6420,Travel & Meals,2000.0,2158.32
+2025-05-01,2025,Q2,5,Marketing,210,Brand & Advertising,6010,Salaries & Wages,25800.0,25663.53
+2025-05-01,2025,Q2,5,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,6200.0,6127.32
+2025-05-01,2025,Q2,5,Marketing,210,Brand & Advertising,6320,Professional Services,3500.0,3996.09
+2025-05-01,2025,Q2,5,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,69300.0,74095.54
+2025-05-01,2025,Q2,5,Marketing,210,Brand & Advertising,6420,Travel & Meals,3000.0,2886.1
+2025-05-01,2025,Q2,5,Marketing,220,Digital Marketing,6010,Salaries & Wages,23800.0,24028.17
+2025-05-01,2025,Q2,5,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5700.0,5756.71
+2025-05-01,2025,Q2,5,Marketing,220,Digital Marketing,6310,Software & Cloud,5300.0,5301.02
+2025-05-01,2025,Q2,5,Marketing,220,Digital Marketing,6410,Advertising & Promotion,52000.0,47779.68
+2025-05-01,2025,Q2,5,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,113300.0,111960.2
+2025-05-01,2025,Q2,5,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,28300.0,28737.76
+2025-05-01,2025,Q2,5,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,17800.0,19118.52
+2025-05-01,2025,Q2,5,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,39000.0,38642.99
+2025-05-01,2025,Q2,5,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,12000.0,10708.76
+2025-05-01,2025,Q2,5,Operations,310,Baltimore Warehouse,6220,Supplies,7700.0,8221.02
+2025-05-01,2025,Q2,5,Operations,320,Richmond Warehouse,6010,Salaries & Wages,78300.0,79574.96
+2025-05-01,2025,Q2,5,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,19600.0,19737.64
+2025-05-01,2025,Q2,5,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,11800.0,11371.93
+2025-05-01,2025,Q2,5,Operations,320,Richmond Warehouse,6110,Rent & Utilities,26800.0,25947.3
+2025-05-01,2025,Q2,5,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,8200.0,7276.3
+2025-05-01,2025,Q2,5,Operations,320,Richmond Warehouse,6220,Supplies,5200.0,5054.45
+2025-05-01,2025,Q2,5,Operations,330,Fleet & Delivery,6010,Salaries & Wages,74200.0,73380.26
+2025-05-01,2025,Q2,5,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,18600.0,18565.15
+2025-05-01,2025,Q2,5,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,7800.0,7923.46
+2025-05-01,2025,Q2,5,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,15500.0,16664.68
+2025-05-01,2025,Q2,5,Operations,330,Fleet & Delivery,6210,Fuel & Freight,74800.0,75088.08
+2025-05-01,2025,Q2,5,Customer Service,410,Customer Service,6010,Salaries & Wages,51700.0,52578.78
+2025-05-01,2025,Q2,5,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,12400.0,12189.39
+2025-05-01,2025,Q2,5,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,3400.0,3581.54
+2025-05-01,2025,Q2,5,Customer Service,410,Customer Service,6220,Supplies,1100.0,1087.93
+2025-05-01,2025,Q2,5,Customer Service,410,Customer Service,6310,Software & Cloud,4000.0,4120.33
+2025-05-01,2025,Q2,5,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,35800.0,35929.29
+2025-05-01,2025,Q2,5,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,8600.0,8455.12
+2025-05-01,2025,Q2,5,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5500.0,5584.43
+2025-05-01,2025,Q2,5,Information Technology,510,IT Infrastructure,6310,Software & Cloud,31000.0,31866.14
+2025-05-01,2025,Q2,5,Information Technology,520,Business Applications,6010,Salaries & Wages,32900.0,32962.55
+2025-05-01,2025,Q2,5,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,7900.0,7742.33
+2025-05-01,2025,Q2,5,Information Technology,520,Business Applications,6310,Software & Cloud,26500.0,26782.29
+2025-05-01,2025,Q2,5,Information Technology,520,Business Applications,6320,Professional Services,6400.0,5913.27
+2025-05-01,2025,Q2,5,Finance,610,Accounting,6010,Salaries & Wages,45000.0,44615.83
+2025-05-01,2025,Q2,5,Finance,610,Accounting,6020,Benefits & Payroll Taxes,10800.0,10712.21
+2025-05-01,2025,Q2,5,Finance,610,Accounting,6220,Supplies,900.0,848.37
+2025-05-01,2025,Q2,5,Finance,610,Accounting,6310,Software & Cloud,3200.0,3168.05
+2025-05-01,2025,Q2,5,Finance,610,Accounting,6320,Professional Services,8500.0,7711.81
+2025-05-01,2025,Q2,5,Finance,620,FP&A,6010,Salaries & Wages,27500.0,27180.27
+2025-05-01,2025,Q2,5,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6600.0,6497.72
+2025-05-01,2025,Q2,5,Finance,620,FP&A,6310,Software & Cloud,2200.0,2183.77
+2025-05-01,2025,Q2,5,Finance,620,FP&A,6420,Travel & Meals,700.0,770.28
+2025-05-01,2025,Q2,5,Human Resources,710,HR Operations,6010,Salaries & Wages,28800.0,28979.94
+2025-05-01,2025,Q2,5,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,6900.0,6768.49
+2025-05-01,2025,Q2,5,Human Resources,710,HR Operations,6310,Software & Cloud,2500.0,2499.75
+2025-05-01,2025,Q2,5,Human Resources,710,HR Operations,6320,Professional Services,2400.0,2087.93
+2025-05-01,2025,Q2,5,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15000.0,14939.24
+2025-05-01,2025,Q2,5,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3600.0,3585.96
+2025-05-01,2025,Q2,5,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,16300.0,18253.06
+2025-05-01,2025,Q2,5,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1200.0,1149.92
+2025-05-01,2025,Q2,5,Facilities,810,Facilities,6010,Salaries & Wages,17500.0,17633.62
+2025-05-01,2025,Q2,5,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4200.0,4223.07
+2025-05-01,2025,Q2,5,Facilities,810,Facilities,6110,Rent & Utilities,20700.0,20127.15
+2025-05-01,2025,Q2,5,Facilities,810,Facilities,6120,Equipment & Maintenance,9800.0,7569.84
+2025-05-01,2025,Q2,5,Facilities,810,Facilities,6220,Supplies,3000.0,2529.74
+2025-05-01,2025,Q2,5,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2025-06-01,2025,Q2,6,Sales,110,Contractor Sales,6010,Salaries & Wages,123300.0,121569.56
+2025-06-01,2025,Q2,6,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,29300.0,29143.22
+2025-06-01,2025,Q2,6,Sales,110,Contractor Sales,6220,Supplies,1600.0,1707.61
+2025-06-01,2025,Q2,6,Sales,110,Contractor Sales,6310,Software & Cloud,3500.0,3480.89
+2025-06-01,2025,Q2,6,Sales,110,Contractor Sales,6420,Travel & Meals,12400.0,10319.33
+2025-06-01,2025,Q2,6,Sales,120,Retail Counters,6010,Salaries & Wages,93300.0,93693.96
+2025-06-01,2025,Q2,6,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,22200.0,22417.11
+2025-06-01,2025,Q2,6,Sales,120,Retail Counters,6030,Overtime & Temp Labor,5100.0,4977.6
+2025-06-01,2025,Q2,6,Sales,120,Retail Counters,6220,Supplies,4700.0,4722.12
+2025-06-01,2025,Q2,6,Sales,120,Retail Counters,6420,Travel & Meals,1800.0,1187.0
+2025-06-01,2025,Q2,6,Marketing,210,Brand & Advertising,6010,Salaries & Wages,25800.0,25662.33
+2025-06-01,2025,Q2,6,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,6100.0,6000.32
+2025-06-01,2025,Q2,6,Marketing,210,Brand & Advertising,6320,Professional Services,4000.0,4232.45
+2025-06-01,2025,Q2,6,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,47700.0,36548.44
+2025-06-01,2025,Q2,6,Marketing,210,Brand & Advertising,6420,Travel & Meals,2700.0,3053.26
+2025-06-01,2025,Q2,6,Marketing,220,Digital Marketing,6010,Salaries & Wages,23800.0,23573.38
+2025-06-01,2025,Q2,6,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5600.0,5645.78
+2025-06-01,2025,Q2,6,Marketing,220,Digital Marketing,6310,Software & Cloud,5300.0,5182.76
+2025-06-01,2025,Q2,6,Marketing,220,Digital Marketing,6410,Advertising & Promotion,35800.0,33642.66
+2025-06-01,2025,Q2,6,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,113300.0,113721.74
+2025-06-01,2025,Q2,6,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,28100.0,27412.96
+2025-06-01,2025,Q2,6,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,18600.0,20077.89
+2025-06-01,2025,Q2,6,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,40700.0,40746.12
+2025-06-01,2025,Q2,6,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,12000.0,11342.78
+2025-06-01,2025,Q2,6,Operations,310,Baltimore Warehouse,6220,Supplies,7800.0,8675.93
+2025-06-01,2025,Q2,6,Operations,320,Richmond Warehouse,6010,Salaries & Wages,78300.0,78264.48
+2025-06-01,2025,Q2,6,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,19400.0,19253.55
+2025-06-01,2025,Q2,6,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,12400.0,11952.2
+2025-06-01,2025,Q2,6,Operations,320,Richmond Warehouse,6110,Rent & Utilities,27900.0,26825.84
+2025-06-01,2025,Q2,6,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,8200.0,7636.7
+2025-06-01,2025,Q2,6,Operations,320,Richmond Warehouse,6220,Supplies,5300.0,5119.34
+2025-06-01,2025,Q2,6,Operations,330,Fleet & Delivery,6010,Salaries & Wages,74200.0,74023.32
+2025-06-01,2025,Q2,6,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,18400.0,17985.32
+2025-06-01,2025,Q2,6,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,8200.0,8375.68
+2025-06-01,2025,Q2,6,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,15500.0,15314.91
+2025-06-01,2025,Q2,6,Operations,330,Fleet & Delivery,6210,Fuel & Freight,76700.0,87535.52
+2025-06-01,2025,Q2,6,Customer Service,410,Customer Service,6010,Salaries & Wages,51700.0,51630.42
+2025-06-01,2025,Q2,6,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,12300.0,12394.94
+2025-06-01,2025,Q2,6,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,3500.0,3360.32
+2025-06-01,2025,Q2,6,Customer Service,410,Customer Service,6220,Supplies,1100.0,1092.02
+2025-06-01,2025,Q2,6,Customer Service,410,Customer Service,6310,Software & Cloud,4000.0,3971.98
+2025-06-01,2025,Q2,6,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,35800.0,36411.4
+2025-06-01,2025,Q2,6,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,8500.0,8368.14
+2025-06-01,2025,Q2,6,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5500.0,4775.67
+2025-06-01,2025,Q2,6,Information Technology,510,IT Infrastructure,6310,Software & Cloud,31000.0,29460.9
+2025-06-01,2025,Q2,6,Information Technology,520,Business Applications,6010,Salaries & Wages,32900.0,32641.97
+2025-06-01,2025,Q2,6,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,7800.0,7843.97
+2025-06-01,2025,Q2,6,Information Technology,520,Business Applications,6310,Software & Cloud,26500.0,25572.83
+2025-06-01,2025,Q2,6,Information Technology,520,Business Applications,6320,Professional Services,7300.0,5407.24
+2025-06-01,2025,Q2,6,Finance,610,Accounting,6010,Salaries & Wages,45000.0,45402.24
+2025-06-01,2025,Q2,6,Finance,610,Accounting,6020,Benefits & Payroll Taxes,10700.0,10842.07
+2025-06-01,2025,Q2,6,Finance,610,Accounting,6220,Supplies,900.0,949.85
+2025-06-01,2025,Q2,6,Finance,610,Accounting,6310,Software & Cloud,3200.0,3372.62
+2025-06-01,2025,Q2,6,Finance,610,Accounting,6320,Professional Services,9700.0,8656.78
+2025-06-01,2025,Q2,6,Finance,620,FP&A,6010,Salaries & Wages,27500.0,27539.06
+2025-06-01,2025,Q2,6,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6500.0,6548.67
+2025-06-01,2025,Q2,6,Finance,620,FP&A,6310,Software & Cloud,2200.0,2145.89
+2025-06-01,2025,Q2,6,Finance,620,FP&A,6420,Travel & Meals,600.0,591.64
+2025-06-01,2025,Q2,6,Human Resources,710,HR Operations,6010,Salaries & Wages,28800.0,29051.27
+2025-06-01,2025,Q2,6,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,6800.0,6664.26
+2025-06-01,2025,Q2,6,Human Resources,710,HR Operations,6310,Software & Cloud,2500.0,2521.26
+2025-06-01,2025,Q2,6,Human Resources,710,HR Operations,6320,Professional Services,2800.0,3721.07
+2025-06-01,2025,Q2,6,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15000.0,14828.66
+2025-06-01,2025,Q2,6,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3500.0,3498.32
+2025-06-01,2025,Q2,6,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,14700.0,15229.92
+2025-06-01,2025,Q2,6,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1100.0,989.04
+2025-06-01,2025,Q2,6,Facilities,810,Facilities,6010,Salaries & Wages,17500.0,17310.21
+2025-06-01,2025,Q2,6,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4100.0,4122.16
+2025-06-01,2025,Q2,6,Facilities,810,Facilities,6110,Rent & Utilities,21600.0,21704.72
+2025-06-01,2025,Q2,6,Facilities,810,Facilities,6120,Equipment & Maintenance,9800.0,10363.65
+2025-06-01,2025,Q2,6,Facilities,810,Facilities,6220,Supplies,3100.0,3123.85
+2025-06-01,2025,Q2,6,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2025-07-01,2025,Q3,7,Sales,110,Contractor Sales,6010,Salaries & Wages,123300.0,122532.07
+2025-07-01,2025,Q3,7,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,29000.0,28651.15
+2025-07-01,2025,Q3,7,Sales,110,Contractor Sales,6220,Supplies,1600.0,1528.85
+2025-07-01,2025,Q3,7,Sales,110,Contractor Sales,6310,Software & Cloud,3500.0,3596.2
+2025-07-01,2025,Q3,7,Sales,110,Contractor Sales,6420,Travel & Meals,9600.0,8912.39
+2025-07-01,2025,Q3,7,Sales,120,Retail Counters,6010,Salaries & Wages,93300.0,93711.25
+2025-07-01,2025,Q3,7,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,22000.0,22239.57
+2025-07-01,2025,Q3,7,Sales,120,Retail Counters,6030,Overtime & Temp Labor,4800.0,4901.68
+2025-07-01,2025,Q3,7,Sales,120,Retail Counters,6220,Supplies,4600.0,4432.33
+2025-07-01,2025,Q3,7,Sales,120,Retail Counters,6420,Travel & Meals,1400.0,1486.03
+2025-07-01,2025,Q3,7,Marketing,210,Brand & Advertising,6010,Salaries & Wages,25800.0,25957.18
+2025-07-01,2025,Q3,7,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,6000.0,5945.45
+2025-07-01,2025,Q3,7,Marketing,210,Brand & Advertising,6320,Professional Services,3500.0,2935.51
+2025-07-01,2025,Q3,7,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,30300.0,32958.69
+2025-07-01,2025,Q3,7,Marketing,210,Brand & Advertising,6420,Travel & Meals,2100.0,2150.86
+2025-07-01,2025,Q3,7,Marketing,220,Digital Marketing,6010,Salaries & Wages,23800.0,23639.3
+2025-07-01,2025,Q3,7,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5600.0,5504.65
+2025-07-01,2025,Q3,7,Marketing,220,Digital Marketing,6310,Software & Cloud,5300.0,5138.55
+2025-07-01,2025,Q3,7,Marketing,220,Digital Marketing,6410,Advertising & Promotion,22800.0,26301.46
+2025-07-01,2025,Q3,7,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,113300.0,114792.7
+2025-07-01,2025,Q3,7,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,27800.0,27576.4
+2025-07-01,2025,Q3,7,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,17500.0,18132.58
+2025-07-01,2025,Q3,7,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,43200.0,43974.31
+2025-07-01,2025,Q3,7,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,12000.0,13897.68
+2025-07-01,2025,Q3,7,Operations,310,Baltimore Warehouse,6220,Supplies,7700.0,7684.79
+2025-07-01,2025,Q3,7,Operations,320,Richmond Warehouse,6010,Salaries & Wages,78300.0,78179.32
+2025-07-01,2025,Q3,7,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,19200.0,19290.7
+2025-07-01,2025,Q3,7,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,11700.0,11686.92
+2025-07-01,2025,Q3,7,Operations,320,Richmond Warehouse,6110,Rent & Utilities,29600.0,30481.02
+2025-07-01,2025,Q3,7,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,8200.0,7535.8
+2025-07-01,2025,Q3,7,Operations,320,Richmond Warehouse,6220,Supplies,5200.0,5658.11
+2025-07-01,2025,Q3,7,Operations,330,Fleet & Delivery,6010,Salaries & Wages,74200.0,76172.76
+2025-07-01,2025,Q3,7,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,18200.0,18140.74
+2025-07-01,2025,Q3,7,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,7700.0,7785.33
+2025-07-01,2025,Q3,7,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,15500.0,18434.07
+2025-07-01,2025,Q3,7,Operations,330,Fleet & Delivery,6210,Fuel & Freight,74100.0,78213.97
+2025-07-01,2025,Q3,7,Customer Service,410,Customer Service,6010,Salaries & Wages,51700.0,51543.67
+2025-07-01,2025,Q3,7,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,12200.0,12114.28
+2025-07-01,2025,Q3,7,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,3300.0,2965.83
+2025-07-01,2025,Q3,7,Customer Service,410,Customer Service,6220,Supplies,1100.0,1114.32
+2025-07-01,2025,Q3,7,Customer Service,410,Customer Service,6310,Software & Cloud,4000.0,4041.34
+2025-07-01,2025,Q3,7,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,35800.0,34771.73
+2025-07-01,2025,Q3,7,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,8400.0,8487.48
+2025-07-01,2025,Q3,7,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5500.0,5930.29
+2025-07-01,2025,Q3,7,Information Technology,510,IT Infrastructure,6310,Software & Cloud,31000.0,32258.39
+2025-07-01,2025,Q3,7,Information Technology,520,Business Applications,6010,Salaries & Wages,32900.0,33075.99
+2025-07-01,2025,Q3,7,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,7800.0,7842.11
+2025-07-01,2025,Q3,7,Information Technology,520,Business Applications,6310,Software & Cloud,26500.0,24192.65
+2025-07-01,2025,Q3,7,Information Technology,520,Business Applications,6320,Professional Services,6400.0,8009.37
+2025-07-01,2025,Q3,7,Finance,610,Accounting,6010,Salaries & Wages,45000.0,45292.32
+2025-07-01,2025,Q3,7,Finance,610,Accounting,6020,Benefits & Payroll Taxes,10600.0,10643.59
+2025-07-01,2025,Q3,7,Finance,610,Accounting,6220,Supplies,900.0,758.78
+2025-07-01,2025,Q3,7,Finance,610,Accounting,6310,Software & Cloud,3200.0,3303.89
+2025-07-01,2025,Q3,7,Finance,610,Accounting,6320,Professional Services,8500.0,8090.69
+2025-07-01,2025,Q3,7,Finance,620,FP&A,6010,Salaries & Wages,27500.0,27262.6
+2025-07-01,2025,Q3,7,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6500.0,6470.92
+2025-07-01,2025,Q3,7,Finance,620,FP&A,6310,Software & Cloud,2200.0,2179.2
+2025-07-01,2025,Q3,7,Finance,620,FP&A,6420,Travel & Meals,500.0,572.53
+2025-07-01,2025,Q3,7,Human Resources,710,HR Operations,6010,Salaries & Wages,28800.0,28434.21
+2025-07-01,2025,Q3,7,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,6800.0,6861.36
+2025-07-01,2025,Q3,7,Human Resources,710,HR Operations,6310,Software & Cloud,2500.0,2611.34
+2025-07-01,2025,Q3,7,Human Resources,710,HR Operations,6320,Professional Services,2400.0,1862.8
+2025-07-01,2025,Q3,7,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15000.0,14962.46
+2025-07-01,2025,Q3,7,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3500.0,3479.82
+2025-07-01,2025,Q3,7,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,11400.0,10657.55
+2025-07-01,2025,Q3,7,Human Resources,720,Recruiting & Training,6420,Travel & Meals,800.0,950.26
+2025-07-01,2025,Q3,7,Facilities,810,Facilities,6010,Salaries & Wages,17500.0,17615.82
+2025-07-01,2025,Q3,7,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4100.0,4136.7
+2025-07-01,2025,Q3,7,Facilities,810,Facilities,6110,Rent & Utilities,22900.0,23202.66
+2025-07-01,2025,Q3,7,Facilities,810,Facilities,6120,Equipment & Maintenance,9800.0,10717.24
+2025-07-01,2025,Q3,7,Facilities,810,Facilities,6220,Supplies,3000.0,3243.64
+2025-07-01,2025,Q3,7,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2025-08-01,2025,Q3,8,Sales,110,Contractor Sales,6010,Salaries & Wages,123300.0,122078.13
+2025-08-01,2025,Q3,8,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,28700.0,29029.25
+2025-08-01,2025,Q3,8,Sales,110,Contractor Sales,6220,Supplies,1600.0,1574.1
+2025-08-01,2025,Q3,8,Sales,110,Contractor Sales,6310,Software & Cloud,3500.0,3379.48
+2025-08-01,2025,Q3,8,Sales,110,Contractor Sales,6420,Travel & Meals,11000.0,10065.29
+2025-08-01,2025,Q3,8,Sales,120,Retail Counters,6010,Salaries & Wages,93300.0,95370.14
+2025-08-01,2025,Q3,8,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,21700.0,21851.09
+2025-08-01,2025,Q3,8,Sales,120,Retail Counters,6030,Overtime & Temp Labor,4600.0,4900.61
+2025-08-01,2025,Q3,8,Sales,120,Retail Counters,6220,Supplies,4600.0,4034.71
+2025-08-01,2025,Q3,8,Sales,120,Retail Counters,6420,Travel & Meals,1600.0,1961.33
+2025-08-01,2025,Q3,8,Marketing,210,Brand & Advertising,6010,Salaries & Wages,25800.0,25563.55
+2025-08-01,2025,Q3,8,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,6000.0,5801.35
+2025-08-01,2025,Q3,8,Marketing,210,Brand & Advertising,6320,Professional Services,3500.0,3311.95
+2025-08-01,2025,Q3,8,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,30300.0,31358.41
+2025-08-01,2025,Q3,8,Marketing,210,Brand & Advertising,6420,Travel & Meals,2400.0,2605.46
+2025-08-01,2025,Q3,8,Marketing,220,Digital Marketing,6010,Salaries & Wages,23800.0,23685.79
+2025-08-01,2025,Q3,8,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5500.0,5410.46
+2025-08-01,2025,Q3,8,Marketing,220,Digital Marketing,6310,Software & Cloud,5300.0,5342.45
+2025-08-01,2025,Q3,8,Marketing,220,Digital Marketing,6410,Advertising & Promotion,22800.0,25668.03
+2025-08-01,2025,Q3,8,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,113300.0,114068.75
+2025-08-01,2025,Q3,8,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,27500.0,27494.66
+2025-08-01,2025,Q3,8,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,16900.0,17534.34
+2025-08-01,2025,Q3,8,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,43200.0,41022.69
+2025-08-01,2025,Q3,8,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,12000.0,12398.61
+2025-08-01,2025,Q3,8,Operations,310,Baltimore Warehouse,6220,Supplies,7600.0,7667.64
+2025-08-01,2025,Q3,8,Operations,320,Richmond Warehouse,6010,Salaries & Wages,78300.0,77401.37
+2025-08-01,2025,Q3,8,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,19000.0,18826.55
+2025-08-01,2025,Q3,8,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,11300.0,11113.68
+2025-08-01,2025,Q3,8,Operations,320,Richmond Warehouse,6110,Rent & Utilities,29600.0,30815.38
+2025-08-01,2025,Q3,8,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,8200.0,7484.57
+2025-08-01,2025,Q3,8,Operations,320,Richmond Warehouse,6220,Supplies,5100.0,5707.01
+2025-08-01,2025,Q3,8,Operations,330,Fleet & Delivery,6010,Salaries & Wages,74200.0,74240.89
+2025-08-01,2025,Q3,8,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,18000.0,18134.53
+2025-08-01,2025,Q3,8,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,7500.0,7075.13
+2025-08-01,2025,Q3,8,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,15500.0,14589.29
+2025-08-01,2025,Q3,8,Operations,330,Fleet & Delivery,6210,Fuel & Freight,72800.0,78469.32
+2025-08-01,2025,Q3,8,Customer Service,410,Customer Service,6010,Salaries & Wages,51700.0,51389.24
+2025-08-01,2025,Q3,8,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,12000.0,12001.19
+2025-08-01,2025,Q3,8,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,3200.0,3040.23
+2025-08-01,2025,Q3,8,Customer Service,410,Customer Service,6220,Supplies,1100.0,1046.21
+2025-08-01,2025,Q3,8,Customer Service,410,Customer Service,6310,Software & Cloud,4000.0,3877.22
+2025-08-01,2025,Q3,8,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,35800.0,35997.2
+2025-08-01,2025,Q3,8,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,8300.0,8328.28
+2025-08-01,2025,Q3,8,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5500.0,6267.57
+2025-08-01,2025,Q3,8,Information Technology,510,IT Infrastructure,6310,Software & Cloud,31000.0,30287.83
+2025-08-01,2025,Q3,8,Information Technology,520,Business Applications,6010,Salaries & Wages,32900.0,33072.31
+2025-08-01,2025,Q3,8,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,7700.0,7669.82
+2025-08-01,2025,Q3,8,Information Technology,520,Business Applications,6310,Software & Cloud,26500.0,25565.13
+2025-08-01,2025,Q3,8,Information Technology,520,Business Applications,6320,Professional Services,6400.0,5983.68
+2025-08-01,2025,Q3,8,Finance,610,Accounting,6010,Salaries & Wages,45000.0,45206.03
+2025-08-01,2025,Q3,8,Finance,610,Accounting,6020,Benefits & Payroll Taxes,10500.0,10470.52
+2025-08-01,2025,Q3,8,Finance,610,Accounting,6220,Supplies,900.0,930.61
+2025-08-01,2025,Q3,8,Finance,610,Accounting,6310,Software & Cloud,3200.0,3166.81
+2025-08-01,2025,Q3,8,Finance,610,Accounting,6320,Professional Services,8500.0,8585.33
+2025-08-01,2025,Q3,8,Finance,620,FP&A,6010,Salaries & Wages,27500.0,27769.88
+2025-08-01,2025,Q3,8,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6400.0,6392.3
+2025-08-01,2025,Q3,8,Finance,620,FP&A,6310,Software & Cloud,2200.0,2276.34
+2025-08-01,2025,Q3,8,Finance,620,FP&A,6420,Travel & Meals,500.0,469.72
+2025-08-01,2025,Q3,8,Human Resources,710,HR Operations,6010,Salaries & Wages,28800.0,28966.26
+2025-08-01,2025,Q3,8,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,6700.0,6729.46
+2025-08-01,2025,Q3,8,Human Resources,710,HR Operations,6310,Software & Cloud,2500.0,2560.28
+2025-08-01,2025,Q3,8,Human Resources,710,HR Operations,6320,Professional Services,2400.0,2311.71
+2025-08-01,2025,Q3,8,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15000.0,14976.42
+2025-08-01,2025,Q3,8,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3500.0,3535.75
+2025-08-01,2025,Q3,8,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,11400.0,11285.0
+2025-08-01,2025,Q3,8,Human Resources,720,Recruiting & Training,6420,Travel & Meals,900.0,855.98
+2025-08-01,2025,Q3,8,Facilities,810,Facilities,6010,Salaries & Wages,17500.0,17871.92
+2025-08-01,2025,Q3,8,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4000.0,4012.2
+2025-08-01,2025,Q3,8,Facilities,810,Facilities,6110,Rent & Utilities,22900.0,21580.47
+2025-08-01,2025,Q3,8,Facilities,810,Facilities,6120,Equipment & Maintenance,9800.0,9740.65
+2025-08-01,2025,Q3,8,Facilities,810,Facilities,6220,Supplies,3000.0,2687.87
+2025-08-01,2025,Q3,8,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2025-09-01,2025,Q3,9,Sales,110,Contractor Sales,6010,Salaries & Wages,123300.0,127086.98
+2025-09-01,2025,Q3,9,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,28400.0,28706.85
+2025-09-01,2025,Q3,9,Sales,110,Contractor Sales,6220,Supplies,1500.0,1386.85
+2025-09-01,2025,Q3,9,Sales,110,Contractor Sales,6310,Software & Cloud,3500.0,3512.64
+2025-09-01,2025,Q3,9,Sales,110,Contractor Sales,6420,Travel & Meals,16500.0,16433.95
+2025-09-01,2025,Q3,9,Sales,120,Retail Counters,6010,Salaries & Wages,93300.0,93865.58
+2025-09-01,2025,Q3,9,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,21500.0,21184.79
+2025-09-01,2025,Q3,9,Sales,120,Retail Counters,6030,Overtime & Temp Labor,4200.0,4078.92
+2025-09-01,2025,Q3,9,Sales,120,Retail Counters,6220,Supplies,4500.0,3830.01
+2025-09-01,2025,Q3,9,Sales,120,Retail Counters,6420,Travel & Meals,2400.0,2035.03
+2025-09-01,2025,Q3,9,Marketing,210,Brand & Advertising,6010,Salaries & Wages,25800.0,25699.49
+2025-09-01,2025,Q3,9,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,5900.0,5813.35
+2025-09-01,2025,Q3,9,Marketing,210,Brand & Advertising,6320,Professional Services,4000.0,4065.91
+2025-09-01,2025,Q3,9,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,52000.0,52763.5
+2025-09-01,2025,Q3,9,Marketing,210,Brand & Advertising,6420,Travel & Meals,3600.0,3572.1
+2025-09-01,2025,Q3,9,Marketing,220,Digital Marketing,6010,Salaries & Wages,23800.0,24168.98
+2025-09-01,2025,Q3,9,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5400.0,5462.12
+2025-09-01,2025,Q3,9,Marketing,220,Digital Marketing,6310,Software & Cloud,5300.0,5439.37
+2025-09-01,2025,Q3,9,Marketing,220,Digital Marketing,6410,Advertising & Promotion,39000.0,34261.85
+2025-09-01,2025,Q3,9,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,113300.0,113080.13
+2025-09-01,2025,Q3,9,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,27200.0,26770.18
+2025-09-01,2025,Q3,9,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,15300.0,15929.8
+2025-09-01,2025,Q3,9,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,40700.0,41799.3
+2025-09-01,2025,Q3,9,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,12000.0,13707.48
+2025-09-01,2025,Q3,9,Operations,310,Baltimore Warehouse,6220,Supplies,7400.0,7528.66
+2025-09-01,2025,Q3,9,Operations,320,Richmond Warehouse,6010,Salaries & Wages,78300.0,78674.0
+2025-09-01,2025,Q3,9,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,18800.0,18787.98
+2025-09-01,2025,Q3,9,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,10200.0,10341.74
+2025-09-01,2025,Q3,9,Operations,320,Richmond Warehouse,6110,Rent & Utilities,27900.0,27815.61
+2025-09-01,2025,Q3,9,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,8200.0,8805.33
+2025-09-01,2025,Q3,9,Operations,320,Richmond Warehouse,6220,Supplies,5000.0,5056.3
+2025-09-01,2025,Q3,9,Operations,330,Fleet & Delivery,6010,Salaries & Wages,74200.0,74340.76
+2025-09-01,2025,Q3,9,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,17800.0,17995.74
+2025-09-01,2025,Q3,9,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,6800.0,5436.37
+2025-09-01,2025,Q3,9,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,15500.0,17569.25
+2025-09-01,2025,Q3,9,Operations,330,Fleet & Delivery,6210,Fuel & Freight,68900.0,69892.04
+2025-09-01,2025,Q3,9,Customer Service,410,Customer Service,6010,Salaries & Wages,51700.0,51707.47
+2025-09-01,2025,Q3,9,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,11900.0,11823.79
+2025-09-01,2025,Q3,9,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,2900.0,3070.56
+2025-09-01,2025,Q3,9,Customer Service,410,Customer Service,6220,Supplies,1000.0,1021.4
+2025-09-01,2025,Q3,9,Customer Service,410,Customer Service,6310,Software & Cloud,4000.0,4067.45
+2025-09-01,2025,Q3,9,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,35800.0,35546.06
+2025-09-01,2025,Q3,9,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,8200.0,8087.26
+2025-09-01,2025,Q3,9,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5500.0,4721.86
+2025-09-01,2025,Q3,9,Information Technology,510,IT Infrastructure,6310,Software & Cloud,31000.0,33234.04
+2025-09-01,2025,Q3,9,Information Technology,520,Business Applications,6010,Salaries & Wages,32900.0,33009.21
+2025-09-01,2025,Q3,9,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,7600.0,7510.97
+2025-09-01,2025,Q3,9,Information Technology,520,Business Applications,6310,Software & Cloud,26500.0,25220.32
+2025-09-01,2025,Q3,9,Information Technology,520,Business Applications,6320,Professional Services,7300.0,6997.74
+2025-09-01,2025,Q3,9,Finance,610,Accounting,6010,Salaries & Wages,45000.0,45554.88
+2025-09-01,2025,Q3,9,Finance,610,Accounting,6020,Benefits & Payroll Taxes,10400.0,10624.37
+2025-09-01,2025,Q3,9,Finance,610,Accounting,6220,Supplies,900.0,909.55
+2025-09-01,2025,Q3,9,Finance,610,Accounting,6310,Software & Cloud,3200.0,3184.78
+2025-09-01,2025,Q3,9,Finance,610,Accounting,6320,Professional Services,9700.0,9761.1
+2025-09-01,2025,Q3,9,Finance,620,FP&A,6010,Salaries & Wages,27500.0,27436.04
+2025-09-01,2025,Q3,9,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6300.0,6183.3
+2025-09-01,2025,Q3,9,Finance,620,FP&A,6310,Software & Cloud,2200.0,2208.45
+2025-09-01,2025,Q3,9,Finance,620,FP&A,6420,Travel & Meals,800.0,902.28
+2025-09-01,2025,Q3,9,Human Resources,710,HR Operations,6010,Salaries & Wages,28800.0,28870.03
+2025-09-01,2025,Q3,9,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,6600.0,6599.27
+2025-09-01,2025,Q3,9,Human Resources,710,HR Operations,6310,Software & Cloud,2500.0,2484.87
+2025-09-01,2025,Q3,9,Human Resources,710,HR Operations,6320,Professional Services,2800.0,2227.44
+2025-09-01,2025,Q3,9,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15000.0,14853.49
+2025-09-01,2025,Q3,9,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3400.0,3452.34
+2025-09-01,2025,Q3,9,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,18000.0,18507.92
+2025-09-01,2025,Q3,9,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1400.0,1222.8
+2025-09-01,2025,Q3,9,Facilities,810,Facilities,6010,Salaries & Wages,17500.0,17656.46
+2025-09-01,2025,Q3,9,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4000.0,3984.47
+2025-09-01,2025,Q3,9,Facilities,810,Facilities,6110,Rent & Utilities,21600.0,20810.3
+2025-09-01,2025,Q3,9,Facilities,810,Facilities,6120,Equipment & Maintenance,9800.0,9791.23
+2025-09-01,2025,Q3,9,Facilities,810,Facilities,6220,Supplies,2900.0,2998.87
+2025-09-01,2025,Q3,9,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2025-10-01,2025,Q4,10,Sales,110,Contractor Sales,6010,Salaries & Wages,123300.0,122645.0
+2025-10-01,2025,Q4,10,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,28100.0,27635.76
+2025-10-01,2025,Q4,10,Sales,110,Contractor Sales,6220,Supplies,1500.0,1502.35
+2025-10-01,2025,Q4,10,Sales,110,Contractor Sales,6310,Software & Cloud,3500.0,3426.22
+2025-10-01,2025,Q4,10,Sales,110,Contractor Sales,6420,Travel & Meals,16500.0,15433.64
+2025-10-01,2025,Q4,10,Sales,120,Retail Counters,6010,Salaries & Wages,93300.0,93997.97
+2025-10-01,2025,Q4,10,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,21300.0,21027.87
+2025-10-01,2025,Q4,10,Sales,120,Retail Counters,6030,Overtime & Temp Labor,3900.0,4253.13
+2025-10-01,2025,Q4,10,Sales,120,Retail Counters,6220,Supplies,4400.0,4478.93
+2025-10-01,2025,Q4,10,Sales,120,Retail Counters,6420,Travel & Meals,2400.0,1944.05
+2025-10-01,2025,Q4,10,Marketing,210,Brand & Advertising,6010,Salaries & Wages,25800.0,26090.69
+2025-10-01,2025,Q4,10,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,5900.0,5982.14
+2025-10-01,2025,Q4,10,Marketing,210,Brand & Advertising,6320,Professional Services,4500.0,4833.02
+2025-10-01,2025,Q4,10,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,47700.0,46309.74
+2025-10-01,2025,Q4,10,Marketing,210,Brand & Advertising,6420,Travel & Meals,3600.0,3143.06
+2025-10-01,2025,Q4,10,Marketing,220,Digital Marketing,6010,Salaries & Wages,23800.0,23457.08
+2025-10-01,2025,Q4,10,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5400.0,5404.18
+2025-10-01,2025,Q4,10,Marketing,220,Digital Marketing,6310,Software & Cloud,5300.0,5329.32
+2025-10-01,2025,Q4,10,Marketing,220,Digital Marketing,6410,Advertising & Promotion,35800.0,35899.88
+2025-10-01,2025,Q4,10,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,113300.0,114569.03
+2025-10-01,2025,Q4,10,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,26900.0,27100.73
+2025-10-01,2025,Q4,10,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,14300.0,17859.13
+2025-10-01,2025,Q4,10,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,39000.0,40288.71
+2025-10-01,2025,Q4,10,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,13200.0,12325.95
+2025-10-01,2025,Q4,10,Operations,310,Baltimore Warehouse,6220,Supplies,7300.0,7223.61
+2025-10-01,2025,Q4,10,Operations,320,Richmond Warehouse,6010,Salaries & Wages,78300.0,78328.22
+2025-10-01,2025,Q4,10,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,18600.0,18489.83
+2025-10-01,2025,Q4,10,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,9500.0,10746.76
+2025-10-01,2025,Q4,10,Operations,320,Richmond Warehouse,6110,Rent & Utilities,26800.0,25578.71
+2025-10-01,2025,Q4,10,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,9000.0,8393.37
+2025-10-01,2025,Q4,10,Operations,320,Richmond Warehouse,6220,Supplies,4900.0,5333.69
+2025-10-01,2025,Q4,10,Operations,330,Fleet & Delivery,6010,Salaries & Wages,74200.0,72698.64
+2025-10-01,2025,Q4,10,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,17700.0,17718.5
+2025-10-01,2025,Q4,10,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,6300.0,6134.35
+2025-10-01,2025,Q4,10,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,17000.0,19511.19
+2025-10-01,2025,Q4,10,Operations,330,Fleet & Delivery,6210,Fuel & Freight,66300.0,67979.54
+2025-10-01,2025,Q4,10,Customer Service,410,Customer Service,6010,Salaries & Wages,51700.0,52204.49
+2025-10-01,2025,Q4,10,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,11800.0,12259.48
+2025-10-01,2025,Q4,10,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,2700.0,2648.69
+2025-10-01,2025,Q4,10,Customer Service,410,Customer Service,6220,Supplies,1000.0,966.79
+2025-10-01,2025,Q4,10,Customer Service,410,Customer Service,6310,Software & Cloud,4000.0,4101.3
+2025-10-01,2025,Q4,10,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,35800.0,36044.71
+2025-10-01,2025,Q4,10,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,8200.0,8496.81
+2025-10-01,2025,Q4,10,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,6100.0,5164.25
+2025-10-01,2025,Q4,10,Information Technology,510,IT Infrastructure,6310,Software & Cloud,31000.0,33520.92
+2025-10-01,2025,Q4,10,Information Technology,520,Business Applications,6010,Salaries & Wages,32900.0,32981.19
+2025-10-01,2025,Q4,10,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,7500.0,7301.64
+2025-10-01,2025,Q4,10,Information Technology,520,Business Applications,6310,Software & Cloud,26500.0,25983.89
+2025-10-01,2025,Q4,10,Information Technology,520,Business Applications,6320,Professional Services,8200.0,7962.92
+2025-10-01,2025,Q4,10,Finance,610,Accounting,6010,Salaries & Wages,45000.0,45418.56
+2025-10-01,2025,Q4,10,Finance,610,Accounting,6020,Benefits & Payroll Taxes,10300.0,10171.76
+2025-10-01,2025,Q4,10,Finance,610,Accounting,6220,Supplies,800.0,768.69
+2025-10-01,2025,Q4,10,Finance,610,Accounting,6310,Software & Cloud,3200.0,3290.91
+2025-10-01,2025,Q4,10,Finance,610,Accounting,6320,Professional Services,10900.0,2938.09
+2025-10-01,2025,Q4,10,Finance,620,FP&A,6010,Salaries & Wages,27500.0,27332.34
+2025-10-01,2025,Q4,10,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6300.0,6269.26
+2025-10-01,2025,Q4,10,Finance,620,FP&A,6310,Software & Cloud,2200.0,2271.54
+2025-10-01,2025,Q4,10,Finance,620,FP&A,6420,Travel & Meals,800.0,713.76
+2025-10-01,2025,Q4,10,Human Resources,710,HR Operations,6010,Salaries & Wages,28800.0,28500.37
+2025-10-01,2025,Q4,10,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,6600.0,6723.01
+2025-10-01,2025,Q4,10,Human Resources,710,HR Operations,6310,Software & Cloud,2500.0,2509.07
+2025-10-01,2025,Q4,10,Human Resources,710,HR Operations,6320,Professional Services,3200.0,3153.28
+2025-10-01,2025,Q4,10,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15000.0,14889.71
+2025-10-01,2025,Q4,10,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3400.0,3330.61
+2025-10-01,2025,Q4,10,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,18000.0,17103.06
+2025-10-01,2025,Q4,10,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1400.0,1311.99
+2025-10-01,2025,Q4,10,Facilities,810,Facilities,6010,Salaries & Wages,17500.0,17657.2
+2025-10-01,2025,Q4,10,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4000.0,3994.61
+2025-10-01,2025,Q4,10,Facilities,810,Facilities,6110,Rent & Utilities,20700.0,20853.68
+2025-10-01,2025,Q4,10,Facilities,810,Facilities,6120,Equipment & Maintenance,10800.0,10318.21
+2025-10-01,2025,Q4,10,Facilities,810,Facilities,6220,Supplies,2900.0,2777.83
+2025-10-01,2025,Q4,10,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2025-11-01,2025,Q4,11,Sales,110,Contractor Sales,6010,Salaries & Wages,123300.0,125480.44
+2025-11-01,2025,Q4,11,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,27200.0,26795.45
+2025-11-01,2025,Q4,11,Sales,110,Contractor Sales,6220,Supplies,1400.0,1250.04
+2025-11-01,2025,Q4,11,Sales,110,Contractor Sales,6310,Software & Cloud,3500.0,3526.43
+2025-11-01,2025,Q4,11,Sales,110,Contractor Sales,6420,Travel & Meals,15100.0,16115.85
+2025-11-01,2025,Q4,11,Sales,120,Retail Counters,6010,Salaries & Wages,93300.0,90275.11
+2025-11-01,2025,Q4,11,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,20600.0,20663.38
+2025-11-01,2025,Q4,11,Sales,120,Retail Counters,6030,Overtime & Temp Labor,3100.0,2607.04
+2025-11-01,2025,Q4,11,Sales,120,Retail Counters,6220,Supplies,4100.0,4231.83
+2025-11-01,2025,Q4,11,Sales,120,Retail Counters,6420,Travel & Meals,2200.0,2245.95
+2025-11-01,2025,Q4,11,Marketing,210,Brand & Advertising,6010,Salaries & Wages,25800.0,25666.78
+2025-11-01,2025,Q4,11,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,5700.0,5750.02
+2025-11-01,2025,Q4,11,Marketing,210,Brand & Advertising,6320,Professional Services,4500.0,4471.13
+2025-11-01,2025,Q4,11,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,34700.0,32771.75
+2025-11-01,2025,Q4,11,Marketing,210,Brand & Advertising,6420,Travel & Meals,3300.0,3909.95
+2025-11-01,2025,Q4,11,Marketing,220,Digital Marketing,6010,Salaries & Wages,23800.0,23785.69
+2025-11-01,2025,Q4,11,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5200.0,5233.67
+2025-11-01,2025,Q4,11,Marketing,220,Digital Marketing,6310,Software & Cloud,5300.0,5060.25
+2025-11-01,2025,Q4,11,Marketing,220,Digital Marketing,6410,Advertising & Promotion,26000.0,26435.79
+2025-11-01,2025,Q4,11,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,113300.0,114160.46
+2025-11-01,2025,Q4,11,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,26100.0,25784.25
+2025-11-01,2025,Q4,11,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,11400.0,11572.48
+2025-11-01,2025,Q4,11,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,39000.0,39289.55
+2025-11-01,2025,Q4,11,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,12000.0,14440.26
+2025-11-01,2025,Q4,11,Operations,310,Baltimore Warehouse,6220,Supplies,6800.0,6535.96
+2025-11-01,2025,Q4,11,Operations,320,Richmond Warehouse,6010,Salaries & Wages,78300.0,77697.98
+2025-11-01,2025,Q4,11,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,18000.0,18264.35
+2025-11-01,2025,Q4,11,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,7600.0,7792.51
+2025-11-01,2025,Q4,11,Operations,320,Richmond Warehouse,6110,Rent & Utilities,26800.0,26505.0
+2025-11-01,2025,Q4,11,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,8200.0,8135.47
+2025-11-01,2025,Q4,11,Operations,320,Richmond Warehouse,6220,Supplies,4600.0,4756.49
+2025-11-01,2025,Q4,11,Operations,330,Fleet & Delivery,6010,Salaries & Wages,74200.0,73119.82
+2025-11-01,2025,Q4,11,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,17100.0,17278.67
+2025-11-01,2025,Q4,11,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,5000.0,4064.92
+2025-11-01,2025,Q4,11,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,15500.0,14859.68
+2025-11-01,2025,Q4,11,Operations,330,Fleet & Delivery,6210,Fuel & Freight,58500.0,63704.05
+2025-11-01,2025,Q4,11,Customer Service,410,Customer Service,6010,Salaries & Wages,51700.0,50818.21
+2025-11-01,2025,Q4,11,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,11400.0,11518.57
+2025-11-01,2025,Q4,11,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,2200.0,2232.43
+2025-11-01,2025,Q4,11,Customer Service,410,Customer Service,6220,Supplies,1000.0,1029.96
+2025-11-01,2025,Q4,11,Customer Service,410,Customer Service,6310,Software & Cloud,4000.0,4210.71
+2025-11-01,2025,Q4,11,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,35800.0,35955.51
+2025-11-01,2025,Q4,11,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,7900.0,7934.87
+2025-11-01,2025,Q4,11,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5500.0,5552.87
+2025-11-01,2025,Q4,11,Information Technology,510,IT Infrastructure,6310,Software & Cloud,31000.0,31854.62
+2025-11-01,2025,Q4,11,Information Technology,520,Business Applications,6010,Salaries & Wages,32900.0,33020.55
+2025-11-01,2025,Q4,11,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,7300.0,7319.02
+2025-11-01,2025,Q4,11,Information Technology,520,Business Applications,6310,Software & Cloud,26500.0,27498.83
+2025-11-01,2025,Q4,11,Information Technology,520,Business Applications,6320,Professional Services,8200.0,7467.36
+2025-11-01,2025,Q4,11,Finance,610,Accounting,6010,Salaries & Wages,45000.0,44252.3
+2025-11-01,2025,Q4,11,Finance,610,Accounting,6020,Benefits & Payroll Taxes,10000.0,10217.63
+2025-11-01,2025,Q4,11,Finance,610,Accounting,6220,Supplies,800.0,818.72
+2025-11-01,2025,Q4,11,Finance,610,Accounting,6310,Software & Cloud,3200.0,3243.84
+2025-11-01,2025,Q4,11,Finance,610,Accounting,6320,Professional Services,10900.0,10608.47
+2025-11-01,2025,Q4,11,Finance,620,FP&A,6010,Salaries & Wages,27500.0,28102.34
+2025-11-01,2025,Q4,11,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6100.0,6189.8
+2025-11-01,2025,Q4,11,Finance,620,FP&A,6310,Software & Cloud,2200.0,2243.86
+2025-11-01,2025,Q4,11,Finance,620,FP&A,6420,Travel & Meals,700.0,735.14
+2025-11-01,2025,Q4,11,Human Resources,710,HR Operations,6010,Salaries & Wages,28800.0,29246.11
+2025-11-01,2025,Q4,11,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,6400.0,6533.93
+2025-11-01,2025,Q4,11,Human Resources,710,HR Operations,6310,Software & Cloud,2500.0,2549.36
+2025-11-01,2025,Q4,11,Human Resources,710,HR Operations,6320,Professional Services,3200.0,3168.05
+2025-11-01,2025,Q4,11,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15000.0,14885.39
+2025-11-01,2025,Q4,11,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3300.0,3384.23
+2025-11-01,2025,Q4,11,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,14700.0,14523.86
+2025-11-01,2025,Q4,11,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1300.0,1626.28
+2025-11-01,2025,Q4,11,Facilities,810,Facilities,6010,Salaries & Wages,17500.0,17863.95
+2025-11-01,2025,Q4,11,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,3800.0,3825.06
+2025-11-01,2025,Q4,11,Facilities,810,Facilities,6110,Rent & Utilities,20700.0,21259.17
+2025-11-01,2025,Q4,11,Facilities,810,Facilities,6120,Equipment & Maintenance,9800.0,9017.48
+2025-11-01,2025,Q4,11,Facilities,810,Facilities,6220,Supplies,2700.0,2765.71
+2025-11-01,2025,Q4,11,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2025-12-01,2025,Q4,12,Sales,110,Contractor Sales,6010,Salaries & Wages,123300.0,121949.22
+2025-12-01,2025,Q4,12,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,26900.0,27526.49
+2025-12-01,2025,Q4,12,Sales,110,Contractor Sales,6220,Supplies,1400.0,1331.21
+2025-12-01,2025,Q4,12,Sales,110,Contractor Sales,6310,Software & Cloud,3500.0,3480.93
+2025-12-01,2025,Q4,12,Sales,110,Contractor Sales,6420,Travel & Meals,12400.0,12287.09
+2025-12-01,2025,Q4,12,Sales,120,Retail Counters,6010,Salaries & Wages,93300.0,92965.8
+2025-12-01,2025,Q4,12,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,20400.0,20344.14
+2025-12-01,2025,Q4,12,Sales,120,Retail Counters,6030,Overtime & Temp Labor,2800.0,3078.51
+2025-12-01,2025,Q4,12,Sales,120,Retail Counters,6220,Supplies,4000.0,3830.37
+2025-12-01,2025,Q4,12,Sales,120,Retail Counters,6420,Travel & Meals,1800.0,1621.91
+2025-12-01,2025,Q4,12,Marketing,210,Brand & Advertising,6010,Salaries & Wages,25800.0,25494.42
+2025-12-01,2025,Q4,12,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,5600.0,5723.54
+2025-12-01,2025,Q4,12,Marketing,210,Brand & Advertising,6320,Professional Services,6000.0,5843.04
+2025-12-01,2025,Q4,12,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,21700.0,23019.47
+2025-12-01,2025,Q4,12,Marketing,210,Brand & Advertising,6420,Travel & Meals,2700.0,3009.33
+2025-12-01,2025,Q4,12,Marketing,220,Digital Marketing,6010,Salaries & Wages,23800.0,23702.22
+2025-12-01,2025,Q4,12,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5200.0,5183.3
+2025-12-01,2025,Q4,12,Marketing,220,Digital Marketing,6310,Software & Cloud,5300.0,5321.28
+2025-12-01,2025,Q4,12,Marketing,220,Digital Marketing,6410,Advertising & Promotion,16300.0,18093.35
+2025-12-01,2025,Q4,12,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,113300.0,113776.46
+2025-12-01,2025,Q4,12,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,25800.0,26221.47
+2025-12-01,2025,Q4,12,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,10100.0,11254.48
+2025-12-01,2025,Q4,12,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,40700.0,42133.83
+2025-12-01,2025,Q4,12,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,10800.0,13050.35
+2025-12-01,2025,Q4,12,Operations,310,Baltimore Warehouse,6220,Supplies,6600.0,6060.54
+2025-12-01,2025,Q4,12,Operations,320,Richmond Warehouse,6010,Salaries & Wages,78300.0,77886.66
+2025-12-01,2025,Q4,12,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,17800.0,18127.57
+2025-12-01,2025,Q4,12,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,6700.0,6250.0
+2025-12-01,2025,Q4,12,Operations,320,Richmond Warehouse,6110,Rent & Utilities,27900.0,27872.39
+2025-12-01,2025,Q4,12,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,7400.0,7678.24
+2025-12-01,2025,Q4,12,Operations,320,Richmond Warehouse,6220,Supplies,4400.0,4040.95
+2025-12-01,2025,Q4,12,Operations,330,Fleet & Delivery,6010,Salaries & Wages,74200.0,73375.75
+2025-12-01,2025,Q4,12,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,16900.0,17159.19
+2025-12-01,2025,Q4,12,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,4400.0,4653.05
+2025-12-01,2025,Q4,12,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,14000.0,14134.14
+2025-12-01,2025,Q4,12,Operations,330,Fleet & Delivery,6210,Fuel & Freight,54600.0,56306.19
+2025-12-01,2025,Q4,12,Customer Service,410,Customer Service,6010,Salaries & Wages,51700.0,52997.52
+2025-12-01,2025,Q4,12,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,11300.0,11154.08
+2025-12-01,2025,Q4,12,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,1900.0,1945.57
+2025-12-01,2025,Q4,12,Customer Service,410,Customer Service,6220,Supplies,900.0,839.47
+2025-12-01,2025,Q4,12,Customer Service,410,Customer Service,6310,Software & Cloud,4000.0,4131.24
+2025-12-01,2025,Q4,12,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,35800.0,35377.02
+2025-12-01,2025,Q4,12,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,7800.0,7777.53
+2025-12-01,2025,Q4,12,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5000.0,4296.72
+2025-12-01,2025,Q4,12,Information Technology,510,IT Infrastructure,6310,Software & Cloud,31000.0,33688.41
+2025-12-01,2025,Q4,12,Information Technology,520,Business Applications,6010,Salaries & Wages,32900.0,32944.78
+2025-12-01,2025,Q4,12,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,7200.0,7230.16
+2025-12-01,2025,Q4,12,Information Technology,520,Business Applications,6310,Software & Cloud,26500.0,27051.92
+2025-12-01,2025,Q4,12,Information Technology,520,Business Applications,6320,Professional Services,11000.0,12124.12
+2025-12-01,2025,Q4,12,Finance,610,Accounting,6010,Salaries & Wages,45000.0,44805.1
+2025-12-01,2025,Q4,12,Finance,610,Accounting,6020,Benefits & Payroll Taxes,9900.0,9766.9
+2025-12-01,2025,Q4,12,Finance,610,Accounting,6220,Supplies,800.0,890.15
+2025-12-01,2025,Q4,12,Finance,610,Accounting,6310,Software & Cloud,3200.0,3264.8
+2025-12-01,2025,Q4,12,Finance,610,Accounting,6320,Professional Services,14500.0,15828.97
+2025-12-01,2025,Q4,12,Finance,620,FP&A,6010,Salaries & Wages,27500.0,27541.31
+2025-12-01,2025,Q4,12,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6000.0,5934.59
+2025-12-01,2025,Q4,12,Finance,620,FP&A,6310,Software & Cloud,2200.0,2154.54
+2025-12-01,2025,Q4,12,Finance,620,FP&A,6420,Travel & Meals,600.0,558.31
+2025-12-01,2025,Q4,12,Human Resources,710,HR Operations,6010,Salaries & Wages,28800.0,28954.82
+2025-12-01,2025,Q4,12,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,6300.0,6454.4
+2025-12-01,2025,Q4,12,Human Resources,710,HR Operations,6310,Software & Cloud,2500.0,2491.06
+2025-12-01,2025,Q4,12,Human Resources,710,HR Operations,6320,Professional Services,4200.0,3820.98
+2025-12-01,2025,Q4,12,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15000.0,15217.24
+2025-12-01,2025,Q4,12,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3300.0,3324.45
+2025-12-01,2025,Q4,12,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,13100.0,11170.99
+2025-12-01,2025,Q4,12,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1100.0,1143.07
+2025-12-01,2025,Q4,12,Facilities,810,Facilities,6010,Salaries & Wages,17500.0,17500.8
+2025-12-01,2025,Q4,12,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,3800.0,3787.77
+2025-12-01,2025,Q4,12,Facilities,810,Facilities,6110,Rent & Utilities,21600.0,21013.12
+2025-12-01,2025,Q4,12,Facilities,810,Facilities,6120,Equipment & Maintenance,8800.0,11006.49
+2025-12-01,2025,Q4,12,Facilities,810,Facilities,6220,Supplies,2600.0,2358.22
+2025-12-01,2025,Q4,12,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2026-01-01,2026,Q1,1,Sales,110,Contractor Sales,6010,Salaries & Wages,127600.0,125692.28
+2026-01-01,2026,Q1,1,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,35200.0,34838.05
+2026-01-01,2026,Q1,1,Sales,110,Contractor Sales,6220,Supplies,1400.0,1296.16
+2026-01-01,2026,Q1,1,Sales,110,Contractor Sales,6310,Software & Cloud,3800.0,3816.88
+2026-01-01,2026,Q1,1,Sales,110,Contractor Sales,6420,Travel & Meals,11200.0,14317.94
+2026-01-01,2026,Q1,1,Sales,120,Retail Counters,6010,Salaries & Wages,96600.0,96798.47
+2026-01-01,2026,Q1,1,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,26700.0,26930.47
+2026-01-01,2026,Q1,1,Sales,120,Retail Counters,6030,Overtime & Temp Labor,2500.0,2680.75
+2026-01-01,2026,Q1,1,Sales,120,Retail Counters,6220,Supplies,3900.0,4132.89
+2026-01-01,2026,Q1,1,Sales,120,Retail Counters,6420,Travel & Meals,1600.0,1465.38
+2026-01-01,2026,Q1,1,Marketing,210,Brand & Advertising,6010,Salaries & Wages,26700.0,26546.11
+2026-01-01,2026,Q1,1,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,7300.0,7299.84
+2026-01-01,2026,Q1,1,Marketing,210,Brand & Advertising,6320,Professional Services,7700.0,8805.8
+2026-01-01,2026,Q1,1,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,18400.0,18186.53
+2026-01-01,2026,Q1,1,Marketing,210,Brand & Advertising,6420,Travel & Meals,2400.0,2164.03
+2026-01-01,2026,Q1,1,Marketing,220,Digital Marketing,6010,Salaries & Wages,24600.0,24487.86
+2026-01-01,2026,Q1,1,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,6800.0,6829.87
+2026-01-01,2026,Q1,1,Marketing,220,Digital Marketing,6310,Software & Cloud,5800.0,5746.3
+2026-01-01,2026,Q1,1,Marketing,220,Digital Marketing,6410,Advertising & Promotion,13800.0,13756.36
+2026-01-01,2026,Q1,1,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,117300.0,117843.01
+2026-01-01,2026,Q1,1,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,33800.0,33554.83
+2026-01-01,2026,Q1,1,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,9000.0,10025.48
+2026-01-01,2026,Q1,1,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,47000.0,47116.95
+2026-01-01,2026,Q1,1,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,11100.0,9154.65
+2026-01-01,2026,Q1,1,Operations,310,Baltimore Warehouse,6220,Supplies,6500.0,6061.88
+2026-01-01,2026,Q1,1,Operations,320,Richmond Warehouse,6010,Salaries & Wages,81100.0,82182.92
+2026-01-01,2026,Q1,1,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,23300.0,23587.37
+2026-01-01,2026,Q1,1,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,6000.0,5867.36
+2026-01-01,2026,Q1,1,Operations,320,Richmond Warehouse,6110,Rent & Utilities,32300.0,31099.35
+2026-01-01,2026,Q1,1,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,7600.0,6771.96
+2026-01-01,2026,Q1,1,Operations,320,Richmond Warehouse,6220,Supplies,4400.0,4071.66
+2026-01-01,2026,Q1,1,Operations,330,Fleet & Delivery,6010,Salaries & Wages,76800.0,76348.47
+2026-01-01,2026,Q1,1,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,22100.0,22315.48
+2026-01-01,2026,Q1,1,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,4000.0,4674.99
+2026-01-01,2026,Q1,1,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,14400.0,18419.19
+2026-01-01,2026,Q1,1,Operations,330,Fleet & Delivery,6210,Fuel & Freight,52200.0,53100.96
+2026-01-01,2026,Q1,1,Customer Service,410,Customer Service,6010,Salaries & Wages,53500.0,52442.82
+2026-01-01,2026,Q1,1,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,14800.0,14826.74
+2026-01-01,2026,Q1,1,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,1700.0,1775.28
+2026-01-01,2026,Q1,1,Customer Service,410,Customer Service,6220,Supplies,900.0,907.59
+2026-01-01,2026,Q1,1,Customer Service,410,Customer Service,6310,Software & Cloud,4300.0,4146.43
+2026-01-01,2026,Q1,1,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,37100.0,36406.68
+2026-01-01,2026,Q1,1,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,10200.0,10181.24
+2026-01-01,2026,Q1,1,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5100.0,5346.65
+2026-01-01,2026,Q1,1,Information Technology,510,IT Infrastructure,6310,Software & Cloud,33500.0,34845.2
+2026-01-01,2026,Q1,1,Information Technology,520,Business Applications,6010,Salaries & Wages,34100.0,34095.48
+2026-01-01,2026,Q1,1,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,9400.0,9448.47
+2026-01-01,2026,Q1,1,Information Technology,520,Business Applications,6310,Software & Cloud,28600.0,29268.59
+2026-01-01,2026,Q1,1,Information Technology,520,Business Applications,6320,Professional Services,14200.0,14593.48
+2026-01-01,2026,Q1,1,Finance,610,Accounting,6010,Salaries & Wages,46600.0,47465.28
+2026-01-01,2026,Q1,1,Finance,610,Accounting,6020,Benefits & Payroll Taxes,12900.0,12966.93
+2026-01-01,2026,Q1,1,Finance,610,Accounting,6220,Supplies,800.0,831.59
+2026-01-01,2026,Q1,1,Finance,610,Accounting,6310,Software & Cloud,3400.0,3489.6
+2026-01-01,2026,Q1,1,Finance,610,Accounting,6320,Professional Services,18700.0,18625.89
+2026-01-01,2026,Q1,1,Finance,620,FP&A,6010,Salaries & Wages,28500.0,28432.51
+2026-01-01,2026,Q1,1,Finance,620,FP&A,6020,Benefits & Payroll Taxes,7800.0,7894.45
+2026-01-01,2026,Q1,1,Finance,620,FP&A,6310,Software & Cloud,2300.0,2322.0
+2026-01-01,2026,Q1,1,Finance,620,FP&A,6420,Travel & Meals,500.0,523.74
+2026-01-01,2026,Q1,1,Human Resources,710,HR Operations,6010,Salaries & Wages,29800.0,29271.59
+2026-01-01,2026,Q1,1,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,8200.0,8088.15
+2026-01-01,2026,Q1,1,Human Resources,710,HR Operations,6310,Software & Cloud,2700.0,2733.58
+2026-01-01,2026,Q1,1,Human Resources,710,HR Operations,6320,Professional Services,5400.0,5380.11
+2026-01-01,2026,Q1,1,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15500.0,15647.61
+2026-01-01,2026,Q1,1,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,4300.0,4234.15
+2026-01-01,2026,Q1,1,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,20600.0,15908.4
+2026-01-01,2026,Q1,1,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1000.0,1224.6
+2026-01-01,2026,Q1,1,Facilities,810,Facilities,6010,Salaries & Wages,18100.0,18217.94
+2026-01-01,2026,Q1,1,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,5000.0,4977.98
+2026-01-01,2026,Q1,1,Facilities,810,Facilities,6110,Rent & Utilities,24900.0,24056.73
+2026-01-01,2026,Q1,1,Facilities,810,Facilities,6120,Equipment & Maintenance,9100.0,7900.52
+2026-01-01,2026,Q1,1,Facilities,810,Facilities,6220,Supplies,2600.0,2401.35
+2026-01-01,2026,Q1,1,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2026-02-01,2026,Q1,2,Sales,110,Contractor Sales,6010,Salaries & Wages,127600.0,129959.58
+2026-02-01,2026,Q1,2,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,34000.0,33335.5
+2026-02-01,2026,Q1,2,Sales,110,Contractor Sales,6220,Supplies,1400.0,1396.42
+2026-02-01,2026,Q1,2,Sales,110,Contractor Sales,6310,Software & Cloud,3800.0,3708.62
+2026-02-01,2026,Q1,2,Sales,110,Contractor Sales,6420,Travel & Meals,15400.0,13763.7
+2026-02-01,2026,Q1,2,Sales,120,Retail Counters,6010,Salaries & Wages,96600.0,96057.69
+2026-02-01,2026,Q1,2,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,25800.0,25574.25
+2026-02-01,2026,Q1,2,Sales,120,Retail Counters,6030,Overtime & Temp Labor,2600.0,3058.62
+2026-02-01,2026,Q1,2,Sales,120,Retail Counters,6220,Supplies,4000.0,3750.57
+2026-02-01,2026,Q1,2,Sales,120,Retail Counters,6420,Travel & Meals,2200.0,2621.33
+2026-02-01,2026,Q1,2,Marketing,210,Brand & Advertising,6010,Salaries & Wages,26700.0,27030.65
+2026-02-01,2026,Q1,2,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,7100.0,6979.83
+2026-02-01,2026,Q1,2,Marketing,210,Brand & Advertising,6320,Professional Services,8200.0,9361.04
+2026-02-01,2026,Q1,2,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,27600.0,26883.35
+2026-02-01,2026,Q1,2,Marketing,210,Brand & Advertising,6420,Travel & Meals,3400.0,3124.64
+2026-02-01,2026,Q1,2,Marketing,220,Digital Marketing,6010,Salaries & Wages,24600.0,24158.06
+2026-02-01,2026,Q1,2,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,6500.0,6563.94
+2026-02-01,2026,Q1,2,Marketing,220,Digital Marketing,6310,Software & Cloud,5800.0,5745.07
+2026-02-01,2026,Q1,2,Marketing,220,Digital Marketing,6410,Advertising & Promotion,20700.0,9290.22
+2026-02-01,2026,Q1,2,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,117300.0,109003.53
+2026-02-01,2026,Q1,2,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,32600.0,30647.55
+2026-02-01,2026,Q1,2,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,9400.0,14936.12
+2026-02-01,2026,Q1,2,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,46200.0,45893.44
+2026-02-01,2026,Q1,2,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,11100.0,10850.1
+2026-02-01,2026,Q1,2,Operations,310,Baltimore Warehouse,6220,Supplies,6600.0,6474.12
+2026-02-01,2026,Q1,2,Operations,320,Richmond Warehouse,6010,Salaries & Wages,81100.0,82400.79
+2026-02-01,2026,Q1,2,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,22500.0,22968.75
+2026-02-01,2026,Q1,2,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,6300.0,5235.76
+2026-02-01,2026,Q1,2,Operations,320,Richmond Warehouse,6110,Rent & Utilities,31700.0,31216.37
+2026-02-01,2026,Q1,2,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,7600.0,8224.03
+2026-02-01,2026,Q1,2,Operations,320,Richmond Warehouse,6220,Supplies,4400.0,4829.1
+2026-02-01,2026,Q1,2,Operations,330,Fleet & Delivery,6010,Salaries & Wages,76800.0,75362.66
+2026-02-01,2026,Q1,2,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,21400.0,21136.88
+2026-02-01,2026,Q1,2,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,4200.0,4542.88
+2026-02-01,2026,Q1,2,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,14400.0,15607.39
+2026-02-01,2026,Q1,2,Operations,330,Fleet & Delivery,6210,Fuel & Freight,53600.0,55983.82
+2026-02-01,2026,Q1,2,Customer Service,410,Customer Service,6010,Salaries & Wages,53500.0,53993.61
+2026-02-01,2026,Q1,2,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,14300.0,14291.96
+2026-02-01,2026,Q1,2,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,1800.0,1835.09
+2026-02-01,2026,Q1,2,Customer Service,410,Customer Service,6220,Supplies,900.0,886.35
+2026-02-01,2026,Q1,2,Customer Service,410,Customer Service,6310,Software & Cloud,4300.0,4188.8
+2026-02-01,2026,Q1,2,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,37100.0,37117.59
+2026-02-01,2026,Q1,2,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,9900.0,9937.76
+2026-02-01,2026,Q1,2,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5100.0,6242.44
+2026-02-01,2026,Q1,2,Information Technology,510,IT Infrastructure,6310,Software & Cloud,33500.0,32848.46
+2026-02-01,2026,Q1,2,Information Technology,520,Business Applications,6010,Salaries & Wages,34100.0,33878.01
+2026-02-01,2026,Q1,2,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,9100.0,9082.05
+2026-02-01,2026,Q1,2,Information Technology,520,Business Applications,6310,Software & Cloud,28600.0,28122.95
+2026-02-01,2026,Q1,2,Information Technology,520,Business Applications,6320,Professional Services,15100.0,15077.17
+2026-02-01,2026,Q1,2,Finance,610,Accounting,6010,Salaries & Wages,46600.0,46118.93
+2026-02-01,2026,Q1,2,Finance,610,Accounting,6020,Benefits & Payroll Taxes,12500.0,12039.09
+2026-02-01,2026,Q1,2,Finance,610,Accounting,6220,Supplies,800.0,754.12
+2026-02-01,2026,Q1,2,Finance,610,Accounting,6310,Software & Cloud,3400.0,3398.04
+2026-02-01,2026,Q1,2,Finance,610,Accounting,6320,Professional Services,19900.0,19390.51
+2026-02-01,2026,Q1,2,Finance,620,FP&A,6010,Salaries & Wages,28500.0,28430.43
+2026-02-01,2026,Q1,2,Finance,620,FP&A,6020,Benefits & Payroll Taxes,7600.0,7578.85
+2026-02-01,2026,Q1,2,Finance,620,FP&A,6310,Software & Cloud,2300.0,2213.18
+2026-02-01,2026,Q1,2,Finance,620,FP&A,6420,Travel & Meals,700.0,785.09
+2026-02-01,2026,Q1,2,Human Resources,710,HR Operations,6010,Salaries & Wages,29800.0,29799.01
+2026-02-01,2026,Q1,2,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,8000.0,7996.09
+2026-02-01,2026,Q1,2,Human Resources,710,HR Operations,6310,Software & Cloud,2700.0,2570.83
+2026-02-01,2026,Q1,2,Human Resources,710,HR Operations,6320,Professional Services,5800.0,5639.05
+2026-02-01,2026,Q1,2,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15500.0,15173.19
+2026-02-01,2026,Q1,2,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,4100.0,4039.0
+2026-02-01,2026,Q1,2,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,20600.0,17464.23
+2026-02-01,2026,Q1,2,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1300.0,1123.2
+2026-02-01,2026,Q1,2,Facilities,810,Facilities,6010,Salaries & Wages,18100.0,17822.62
+2026-02-01,2026,Q1,2,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4800.0,4828.97
+2026-02-01,2026,Q1,2,Facilities,810,Facilities,6110,Rent & Utilities,24500.0,23812.85
+2026-02-01,2026,Q1,2,Facilities,810,Facilities,6120,Equipment & Maintenance,9100.0,7977.12
+2026-02-01,2026,Q1,2,Facilities,810,Facilities,6220,Supplies,2600.0,2461.67
+2026-02-01,2026,Q1,2,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2026-03-01,2026,Q1,3,Sales,110,Contractor Sales,6010,Salaries & Wages,127600.0,127865.22
+2026-03-01,2026,Q1,3,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,32800.0,33605.82
+2026-03-01,2026,Q1,3,Sales,110,Contractor Sales,6220,Supplies,1500.0,1636.69
+2026-03-01,2026,Q1,3,Sales,110,Contractor Sales,6310,Software & Cloud,3800.0,3655.48
+2026-03-01,2026,Q1,3,Sales,110,Contractor Sales,6420,Travel & Meals,16800.0,15205.34
+2026-03-01,2026,Q1,3,Sales,120,Retail Counters,6010,Salaries & Wages,96600.0,97218.36
+2026-03-01,2026,Q1,3,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,24800.0,25100.64
+2026-03-01,2026,Q1,3,Sales,120,Retail Counters,6030,Overtime & Temp Labor,3500.0,3588.06
+2026-03-01,2026,Q1,3,Sales,120,Retail Counters,6220,Supplies,4300.0,3757.92
+2026-03-01,2026,Q1,3,Sales,120,Retail Counters,6420,Travel & Meals,2400.0,2422.48
+2026-03-01,2026,Q1,3,Marketing,210,Brand & Advertising,6010,Salaries & Wages,26700.0,26291.24
+2026-03-01,2026,Q1,3,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,6800.0,6895.46
+2026-03-01,2026,Q1,3,Marketing,210,Brand & Advertising,6320,Professional Services,7200.0,7951.99
+2026-03-01,2026,Q1,3,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,68900.0,44395.16
+2026-03-01,2026,Q1,3,Marketing,210,Brand & Advertising,6420,Travel & Meals,3700.0,4276.95
+2026-03-01,2026,Q1,3,Marketing,220,Digital Marketing,6010,Salaries & Wages,24600.0,24507.01
+2026-03-01,2026,Q1,3,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,6300.0,6433.21
+2026-03-01,2026,Q1,3,Marketing,220,Digital Marketing,6310,Software & Cloud,5800.0,5757.29
+2026-03-01,2026,Q1,3,Marketing,220,Digital Marketing,6410,Advertising & Promotion,51700.0,48742.89
+2026-03-01,2026,Q1,3,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,117300.0,110619.36
+2026-03-01,2026,Q1,3,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,31400.0,29308.71
+2026-03-01,2026,Q1,3,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,12800.0,18508.34
+2026-03-01,2026,Q1,3,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,43600.0,41981.89
+2026-03-01,2026,Q1,3,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,13600.0,12825.53
+2026-03-01,2026,Q1,3,Operations,310,Baltimore Warehouse,6220,Supplies,7100.0,6442.04
+2026-03-01,2026,Q1,3,Operations,320,Richmond Warehouse,6010,Salaries & Wages,81100.0,80855.78
+2026-03-01,2026,Q1,3,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,21700.0,21433.96
+2026-03-01,2026,Q1,3,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,8600.0,6101.22
+2026-03-01,2026,Q1,3,Operations,320,Richmond Warehouse,6110,Rent & Utilities,29900.0,28792.09
+2026-03-01,2026,Q1,3,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,9300.0,9075.57
+2026-03-01,2026,Q1,3,Operations,320,Richmond Warehouse,6220,Supplies,4800.0,4918.92
+2026-03-01,2026,Q1,3,Operations,330,Fleet & Delivery,6010,Salaries & Wages,76800.0,76151.65
+2026-03-01,2026,Q1,3,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,20600.0,20465.97
+2026-03-01,2026,Q1,3,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,5700.0,5178.32
+2026-03-01,2026,Q1,3,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,17600.0,20363.67
+2026-03-01,2026,Q1,3,Operations,330,Fleet & Delivery,6210,Fuel & Freight,63600.0,61411.71
+2026-03-01,2026,Q1,3,Customer Service,410,Customer Service,6010,Salaries & Wages,53500.0,52755.65
+2026-03-01,2026,Q1,3,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,13800.0,13969.03
+2026-03-01,2026,Q1,3,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,2400.0,2236.52
+2026-03-01,2026,Q1,3,Customer Service,410,Customer Service,6220,Supplies,1000.0,908.65
+2026-03-01,2026,Q1,3,Customer Service,410,Customer Service,6310,Software & Cloud,4300.0,4467.86
+2026-03-01,2026,Q1,3,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,37100.0,37825.98
+2026-03-01,2026,Q1,3,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,9500.0,9398.04
+2026-03-01,2026,Q1,3,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,6200.0,6739.81
+2026-03-01,2026,Q1,3,Information Technology,510,IT Infrastructure,6310,Software & Cloud,33500.0,33478.34
+2026-03-01,2026,Q1,3,Information Technology,520,Business Applications,6010,Salaries & Wages,34100.0,33966.41
+2026-03-01,2026,Q1,3,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,8800.0,8797.89
+2026-03-01,2026,Q1,3,Information Technology,520,Business Applications,6310,Software & Cloud,28600.0,28390.09
+2026-03-01,2026,Q1,3,Information Technology,520,Business Applications,6320,Professional Services,13200.0,15370.01
+2026-03-01,2026,Q1,3,Finance,610,Accounting,6010,Salaries & Wages,46600.0,47930.15
+2026-03-01,2026,Q1,3,Finance,610,Accounting,6020,Benefits & Payroll Taxes,12000.0,11920.08
+2026-03-01,2026,Q1,3,Finance,610,Accounting,6220,Supplies,800.0,761.19
+2026-03-01,2026,Q1,3,Finance,610,Accounting,6310,Software & Cloud,3400.0,3530.53
+2026-03-01,2026,Q1,3,Finance,610,Accounting,6320,Professional Services,17400.0,18276.0
+2026-03-01,2026,Q1,3,Finance,620,FP&A,6010,Salaries & Wages,28500.0,28534.16
+2026-03-01,2026,Q1,3,Finance,620,FP&A,6020,Benefits & Payroll Taxes,7300.0,7378.15
+2026-03-01,2026,Q1,3,Finance,620,FP&A,6310,Software & Cloud,2300.0,2280.19
+2026-03-01,2026,Q1,3,Finance,620,FP&A,6420,Travel & Meals,800.0,917.86
+2026-03-01,2026,Q1,3,Human Resources,710,HR Operations,6010,Salaries & Wages,29800.0,29433.77
+2026-03-01,2026,Q1,3,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,7700.0,7788.43
+2026-03-01,2026,Q1,3,Human Resources,710,HR Operations,6310,Software & Cloud,2700.0,2661.81
+2026-03-01,2026,Q1,3,Human Resources,710,HR Operations,6320,Professional Services,5000.0,5316.0
+2026-03-01,2026,Q1,3,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15500.0,15461.1
+2026-03-01,2026,Q1,3,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,4000.0,4009.24
+2026-03-01,2026,Q1,3,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,22300.0,16550.27
+2026-03-01,2026,Q1,3,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1400.0,1507.07
+2026-03-01,2026,Q1,3,Facilities,810,Facilities,6010,Salaries & Wages,18100.0,18374.93
+2026-03-01,2026,Q1,3,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4600.0,4559.07
+2026-03-01,2026,Q1,3,Facilities,810,Facilities,6110,Rent & Utilities,23100.0,23484.68
+2026-03-01,2026,Q1,3,Facilities,810,Facilities,6120,Equipment & Maintenance,11100.0,11631.39
+2026-03-01,2026,Q1,3,Facilities,810,Facilities,6220,Supplies,2800.0,2565.68
+2026-03-01,2026,Q1,3,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2026-04-01,2026,Q2,4,Sales,110,Contractor Sales,6010,Salaries & Wages,127600.0,129932.74
+2026-04-01,2026,Q2,4,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,31500.0,31360.52
+2026-04-01,2026,Q2,4,Sales,110,Contractor Sales,6220,Supplies,1600.0,1463.26
+2026-04-01,2026,Q2,4,Sales,110,Contractor Sales,6310,Software & Cloud,3800.0,3792.9
+2026-04-01,2026,Q2,4,Sales,110,Contractor Sales,6420,Travel & Meals,15400.0,13581.21
+2026-04-01,2026,Q2,4,Sales,120,Retail Counters,6010,Salaries & Wages,96600.0,97912.04
+2026-04-01,2026,Q2,4,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,23900.0,24129.72
+2026-04-01,2026,Q2,4,Sales,120,Retail Counters,6030,Overtime & Temp Labor,4300.0,4529.98
+2026-04-01,2026,Q2,4,Sales,120,Retail Counters,6220,Supplies,4600.0,4392.09
+2026-04-01,2026,Q2,4,Sales,120,Retail Counters,6420,Travel & Meals,2200.0,2131.7
+2026-04-01,2026,Q2,4,Marketing,210,Brand & Advertising,6010,Salaries & Wages,26700.0,26457.39
+2026-04-01,2026,Q2,4,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,6600.0,6553.69
+2026-04-01,2026,Q2,4,Marketing,210,Brand & Advertising,6320,Professional Services,4100.0,4432.24
+2026-04-01,2026,Q2,4,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,82700.0,56294.84
+2026-04-01,2026,Q2,4,Marketing,210,Brand & Advertising,6420,Travel & Meals,3400.0,3208.57
+2026-04-01,2026,Q2,4,Marketing,220,Digital Marketing,6010,Salaries & Wages,24600.0,24702.08
+2026-04-01,2026,Q2,4,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,6000.0,6004.53
+2026-04-01,2026,Q2,4,Marketing,220,Digital Marketing,6310,Software & Cloud,5800.0,6098.54
+2026-04-01,2026,Q2,4,Marketing,220,Digital Marketing,6410,Advertising & Promotion,62000.0,52774.33
+2026-04-01,2026,Q2,4,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,117300.0,110002.04
+2026-04-01,2026,Q2,4,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,30200.0,29188.22
+2026-04-01,2026,Q2,4,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,15600.0,22179.59
+2026-04-01,2026,Q2,4,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,41000.0,39723.15
+2026-04-01,2026,Q2,4,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,13600.0,12835.92
+2026-04-01,2026,Q2,4,Operations,310,Baltimore Warehouse,6220,Supplies,7500.0,7814.69
+2026-04-01,2026,Q2,4,Operations,320,Richmond Warehouse,6010,Salaries & Wages,81100.0,81295.01
+2026-04-01,2026,Q2,4,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,20900.0,20802.66
+2026-04-01,2026,Q2,4,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,10400.0,13918.82
+2026-04-01,2026,Q2,4,Operations,320,Richmond Warehouse,6110,Rent & Utilities,28200.0,26779.56
+2026-04-01,2026,Q2,4,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,9300.0,9781.32
+2026-04-01,2026,Q2,4,Operations,320,Richmond Warehouse,6220,Supplies,5100.0,4847.83
+2026-04-01,2026,Q2,4,Operations,330,Fleet & Delivery,6010,Salaries & Wages,76800.0,76921.64
+2026-04-01,2026,Q2,4,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,19800.0,19801.95
+2026-04-01,2026,Q2,4,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,6900.0,7249.3
+2026-04-01,2026,Q2,4,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,17600.0,17406.54
+2026-04-01,2026,Q2,4,Operations,330,Fleet & Delivery,6210,Fuel & Freight,71000.0,77996.91
+2026-04-01,2026,Q2,4,Customer Service,410,Customer Service,6010,Salaries & Wages,53500.0,53901.93
+2026-04-01,2026,Q2,4,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,13200.0,13305.89
+2026-04-01,2026,Q2,4,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,3000.0,3088.0
+2026-04-01,2026,Q2,4,Customer Service,410,Customer Service,6220,Supplies,1100.0,1143.74
+2026-04-01,2026,Q2,4,Customer Service,410,Customer Service,6310,Software & Cloud,4300.0,4363.24
+2026-04-01,2026,Q2,4,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,37100.0,37091.13
+2026-04-01,2026,Q2,4,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,9100.0,9070.2
+2026-04-01,2026,Q2,4,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,6200.0,7030.19
+2026-04-01,2026,Q2,4,Information Technology,510,IT Infrastructure,6310,Software & Cloud,33500.0,40358.57
+2026-04-01,2026,Q2,4,Information Technology,520,Business Applications,6010,Salaries & Wages,34100.0,34572.69
+2026-04-01,2026,Q2,4,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,8400.0,8291.94
+2026-04-01,2026,Q2,4,Information Technology,520,Business Applications,6310,Software & Cloud,28600.0,28997.11
+2026-04-01,2026,Q2,4,Information Technology,520,Business Applications,6320,Professional Services,7600.0,-6907.54
+2026-04-01,2026,Q2,4,Finance,610,Accounting,6010,Salaries & Wages,46600.0,46789.54
+2026-04-01,2026,Q2,4,Finance,610,Accounting,6020,Benefits & Payroll Taxes,11500.0,11522.72
+2026-04-01,2026,Q2,4,Finance,610,Accounting,6220,Supplies,900.0,864.03
+2026-04-01,2026,Q2,4,Finance,610,Accounting,6310,Software & Cloud,3400.0,3447.91
+2026-04-01,2026,Q2,4,Finance,610,Accounting,6320,Professional Services,10000.0,8947.65
+2026-04-01,2026,Q2,4,Finance,620,FP&A,6010,Salaries & Wages,28500.0,28565.26
+2026-04-01,2026,Q2,4,Finance,620,FP&A,6020,Benefits & Payroll Taxes,7000.0,7279.19
+2026-04-01,2026,Q2,4,Finance,620,FP&A,6310,Software & Cloud,2300.0,2314.0
+2026-04-01,2026,Q2,4,Finance,620,FP&A,6420,Travel & Meals,700.0,622.29
+2026-04-01,2026,Q2,4,Human Resources,710,HR Operations,6010,Salaries & Wages,29800.0,29887.83
+2026-04-01,2026,Q2,4,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,7400.0,7294.84
+2026-04-01,2026,Q2,4,Human Resources,710,HR Operations,6310,Software & Cloud,2700.0,2670.06
+2026-04-01,2026,Q2,4,Human Resources,710,HR Operations,6320,Professional Services,2900.0,3475.01
+2026-04-01,2026,Q2,4,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15500.0,15313.27
+2026-04-01,2026,Q2,4,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3800.0,3757.83
+2026-04-01,2026,Q2,4,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,18900.0,14163.36
+2026-04-01,2026,Q2,4,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1300.0,1101.52
+2026-04-01,2026,Q2,4,Facilities,810,Facilities,6010,Salaries & Wages,18100.0,18402.19
+2026-04-01,2026,Q2,4,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4400.0,4443.71
+2026-04-01,2026,Q2,4,Facilities,810,Facilities,6110,Rent & Utilities,21800.0,21513.55
+2026-04-01,2026,Q2,4,Facilities,810,Facilities,6120,Equipment & Maintenance,11100.0,11378.79
+2026-04-01,2026,Q2,4,Facilities,810,Facilities,6220,Supplies,3000.0,3172.57
+2026-04-01,2026,Q2,4,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2026-05-01,2026,Q2,5,Sales,110,Contractor Sales,6010,Salaries & Wages,127600.0,128966.8
+2026-05-01,2026,Q2,5,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,30900.0,30537.54
+2026-05-01,2026,Q2,5,Sales,110,Contractor Sales,6220,Supplies,1600.0,1582.79
+2026-05-01,2026,Q2,5,Sales,110,Contractor Sales,6310,Software & Cloud,3800.0,3614.8
+2026-05-01,2026,Q2,5,Sales,110,Contractor Sales,6420,Travel & Meals,14000.0,11196.68
+2026-05-01,2026,Q2,5,Sales,120,Retail Counters,6010,Salaries & Wages,96600.0,96531.84
+2026-05-01,2026,Q2,5,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,23400.0,23498.76
+2026-05-01,2026,Q2,5,Sales,120,Retail Counters,6030,Overtime & Temp Labor,5000.0,5107.25
+2026-05-01,2026,Q2,5,Sales,120,Retail Counters,6220,Supplies,4800.0,5182.42
+2026-05-01,2026,Q2,5,Sales,120,Retail Counters,6420,Travel & Meals,2000.0,2094.6
+2026-05-01,2026,Q2,5,Marketing,210,Brand & Advertising,6010,Salaries & Wages,26700.0,27242.99
+2026-05-01,2026,Q2,5,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,6400.0,6522.85
+2026-05-01,2026,Q2,5,Marketing,210,Brand & Advertising,6320,Professional Services,3600.0,3373.55
+2026-05-01,2026,Q2,5,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,73500.0,48986.1
+2026-05-01,2026,Q2,5,Marketing,210,Brand & Advertising,6420,Travel & Meals,3100.0,3130.29
+2026-05-01,2026,Q2,5,Marketing,220,Digital Marketing,6010,Salaries & Wages,24600.0,24255.76
+2026-05-01,2026,Q2,5,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5900.0,5870.43
+2026-05-01,2026,Q2,5,Marketing,220,Digital Marketing,6310,Software & Cloud,5800.0,5883.82
+2026-05-01,2026,Q2,5,Marketing,220,Digital Marketing,6410,Advertising & Promotion,55100.0,55302.68
+2026-05-01,2026,Q2,5,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,117300.0,109543.34
+2026-05-01,2026,Q2,5,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,29600.0,27557.72
+2026-05-01,2026,Q2,5,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,18100.0,32951.47
+2026-05-01,2026,Q2,5,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,40200.0,40594.68
+2026-05-01,2026,Q2,5,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,12400.0,11619.8
+2026-05-01,2026,Q2,5,Operations,310,Baltimore Warehouse,6220,Supplies,7900.0,7755.63
+2026-05-01,2026,Q2,5,Operations,320,Richmond Warehouse,6010,Salaries & Wages,81100.0,80281.19
+2026-05-01,2026,Q2,5,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,20500.0,20898.84
+2026-05-01,2026,Q2,5,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,12100.0,14216.99
+2026-05-01,2026,Q2,5,Operations,320,Richmond Warehouse,6110,Rent & Utilities,27600.0,27297.52
+2026-05-01,2026,Q2,5,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,8400.0,6254.17
+2026-05-01,2026,Q2,5,Operations,320,Richmond Warehouse,6220,Supplies,5300.0,4817.43
+2026-05-01,2026,Q2,5,Operations,330,Fleet & Delivery,6010,Salaries & Wages,76800.0,78243.96
+2026-05-01,2026,Q2,5,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,19400.0,19076.29
+2026-05-01,2026,Q2,5,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,8000.0,8785.03
+2026-05-01,2026,Q2,5,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,16000.0,17231.07
+2026-05-01,2026,Q2,5,Operations,330,Fleet & Delivery,6210,Fuel & Freight,77000.0,95216.93
+2026-05-01,2026,Q2,5,Customer Service,410,Customer Service,6010,Salaries & Wages,53500.0,49928.98
+2026-05-01,2026,Q2,5,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,13000.0,12771.4
+2026-05-01,2026,Q2,5,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,3500.0,2806.93
+2026-05-01,2026,Q2,5,Customer Service,410,Customer Service,6220,Supplies,1100.0,988.4
+2026-05-01,2026,Q2,5,Customer Service,410,Customer Service,6310,Software & Cloud,4300.0,4194.76
+2026-05-01,2026,Q2,5,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,37100.0,36501.83
+2026-05-01,2026,Q2,5,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,9000.0,8862.43
+2026-05-01,2026,Q2,5,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5700.0,5121.34
+2026-05-01,2026,Q2,5,Information Technology,510,IT Infrastructure,6310,Software & Cloud,33500.0,43035.02
+2026-05-01,2026,Q2,5,Information Technology,520,Business Applications,6010,Salaries & Wages,34100.0,34715.78
+2026-05-01,2026,Q2,5,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,8300.0,8305.26
+2026-05-01,2026,Q2,5,Information Technology,520,Business Applications,6310,Software & Cloud,28600.0,28533.76
+2026-05-01,2026,Q2,5,Information Technology,520,Business Applications,6320,Professional Services,6600.0,7574.73
+2026-05-01,2026,Q2,5,Finance,610,Accounting,6010,Salaries & Wages,46600.0,45897.92
+2026-05-01,2026,Q2,5,Finance,610,Accounting,6020,Benefits & Payroll Taxes,11300.0,11505.58
+2026-05-01,2026,Q2,5,Finance,610,Accounting,6220,Supplies,900.0,817.07
+2026-05-01,2026,Q2,5,Finance,610,Accounting,6310,Software & Cloud,3400.0,3372.66
+2026-05-01,2026,Q2,5,Finance,610,Accounting,6320,Professional Services,8700.0,8900.58
+2026-05-01,2026,Q2,5,Finance,620,FP&A,6010,Salaries & Wages,28500.0,29088.35
+2026-05-01,2026,Q2,5,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6900.0,7021.14
+2026-05-01,2026,Q2,5,Finance,620,FP&A,6310,Software & Cloud,2300.0,2134.58
+2026-05-01,2026,Q2,5,Finance,620,FP&A,6420,Travel & Meals,700.0,687.28
+2026-05-01,2026,Q2,5,Human Resources,710,HR Operations,6010,Salaries & Wages,29800.0,29719.79
+2026-05-01,2026,Q2,5,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,7200.0,7216.38
+2026-05-01,2026,Q2,5,Human Resources,710,HR Operations,6310,Software & Cloud,2700.0,2693.89
+2026-05-01,2026,Q2,5,Human Resources,710,HR Operations,6320,Professional Services,2500.0,2434.06
+2026-05-01,2026,Q2,5,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15500.0,15624.46
+2026-05-01,2026,Q2,5,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3700.0,3705.0
+2026-05-01,2026,Q2,5,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,17100.0,13488.96
+2026-05-01,2026,Q2,5,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1200.0,1280.96
+2026-05-01,2026,Q2,5,Facilities,810,Facilities,6010,Salaries & Wages,18100.0,18053.85
+2026-05-01,2026,Q2,5,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4400.0,4461.43
+2026-05-01,2026,Q2,5,Facilities,810,Facilities,6110,Rent & Utilities,21300.0,21442.16
+2026-05-01,2026,Q2,5,Facilities,810,Facilities,6120,Equipment & Maintenance,10100.0,9803.91
+2026-05-01,2026,Q2,5,Facilities,810,Facilities,6220,Supplies,3100.0,2921.65
+2026-05-01,2026,Q2,5,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,48600.0
+2026-06-01,2026,Q2,6,Sales,110,Contractor Sales,6010,Salaries & Wages,127600.0,127983.5
+2026-06-01,2026,Q2,6,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,30600.0,29769.02
+2026-06-01,2026,Q2,6,Sales,110,Contractor Sales,6220,Supplies,1700.0,1741.77
+2026-06-01,2026,Q2,6,Sales,110,Contractor Sales,6310,Software & Cloud,3800.0,3861.64
+2026-06-01,2026,Q2,6,Sales,110,Contractor Sales,6420,Travel & Meals,12600.0,13395.57
+2026-06-01,2026,Q2,6,Sales,120,Retail Counters,6010,Salaries & Wages,96600.0,94950.62
+2026-06-01,2026,Q2,6,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,23200.0,23131.36
+2026-06-01,2026,Q2,6,Sales,120,Retail Counters,6030,Overtime & Temp Labor,5200.0,5693.79
+2026-06-01,2026,Q2,6,Sales,120,Retail Counters,6220,Supplies,4800.0,4629.29
+2026-06-01,2026,Q2,6,Sales,120,Retail Counters,6420,Travel & Meals,1800.0,1671.74
+2026-06-01,2026,Q2,6,Marketing,210,Brand & Advertising,6010,Salaries & Wages,26700.0,27286.13
+2026-06-01,2026,Q2,6,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,6400.0,6380.42
+2026-06-01,2026,Q2,6,Marketing,210,Brand & Advertising,6320,Professional Services,4100.0,4881.46
+2026-06-01,2026,Q2,6,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,50500.0,49794.13
+2026-06-01,2026,Q2,6,Marketing,210,Brand & Advertising,6420,Travel & Meals,2800.0,2628.78
+2026-06-01,2026,Q2,6,Marketing,220,Digital Marketing,6010,Salaries & Wages,24600.0,24298.84
+2026-06-01,2026,Q2,6,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5900.0,6038.5
+2026-06-01,2026,Q2,6,Marketing,220,Digital Marketing,6310,Software & Cloud,5800.0,5723.61
+2026-06-01,2026,Q2,6,Marketing,220,Digital Marketing,6410,Advertising & Promotion,37900.0,36227.59
+2026-06-01,2026,Q2,6,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,117300.0,109668.12
+2026-06-01,2026,Q2,6,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,29300.0,28033.06
+2026-06-01,2026,Q2,6,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,19000.0,30512.4
+2026-06-01,2026,Q2,6,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,41900.0,41028.41
+2026-06-01,2026,Q2,6,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,12400.0,12780.8
+2026-06-01,2026,Q2,6,Operations,310,Baltimore Warehouse,6220,Supplies,8000.0,7784.76
+2026-06-01,2026,Q2,6,Operations,320,Richmond Warehouse,6010,Salaries & Wages,81100.0,83200.83
+2026-06-01,2026,Q2,6,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,20300.0,20570.03
+2026-06-01,2026,Q2,6,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,12700.0,13677.95
+2026-06-01,2026,Q2,6,Operations,320,Richmond Warehouse,6110,Rent & Utilities,28800.0,28637.06
+2026-06-01,2026,Q2,6,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,8400.0,8501.22
+2026-06-01,2026,Q2,6,Operations,320,Richmond Warehouse,6220,Supplies,5400.0,5664.19
+2026-06-01,2026,Q2,6,Operations,330,Fleet & Delivery,6010,Salaries & Wages,76800.0,75713.58
+2026-06-01,2026,Q2,6,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,19200.0,19322.4
+2026-06-01,2026,Q2,6,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,8400.0,8170.46
+2026-06-01,2026,Q2,6,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,16000.0,13226.14
+2026-06-01,2026,Q2,6,Operations,330,Fleet & Delivery,6210,Fuel & Freight,79000.0,100383.06
+2026-06-01,2026,Q2,6,Customer Service,410,Customer Service,6010,Salaries & Wages,53500.0,51118.37
+2026-06-01,2026,Q2,6,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,12800.0,12859.7
+2026-06-01,2026,Q2,6,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,3600.0,3699.81
+2026-06-01,2026,Q2,6,Customer Service,410,Customer Service,6220,Supplies,1100.0,1083.27
+2026-06-01,2026,Q2,6,Customer Service,410,Customer Service,6310,Software & Cloud,4300.0,4369.45
+2026-06-01,2026,Q2,6,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,37100.0,37885.66
+2026-06-01,2026,Q2,6,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,8900.0,8717.72
+2026-06-01,2026,Q2,6,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5700.0,5886.97
+2026-06-01,2026,Q2,6,Information Technology,510,IT Infrastructure,6310,Software & Cloud,33500.0,41009.95
+2026-06-01,2026,Q2,6,Information Technology,520,Business Applications,6010,Salaries & Wages,34100.0,34655.07
+2026-06-01,2026,Q2,6,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,8200.0,8171.79
+2026-06-01,2026,Q2,6,Information Technology,520,Business Applications,6310,Software & Cloud,28600.0,27444.09
+2026-06-01,2026,Q2,6,Information Technology,520,Business Applications,6320,Professional Services,7600.0,8406.07
+2026-06-01,2026,Q2,6,Finance,610,Accounting,6010,Salaries & Wages,46600.0,46383.78
+2026-06-01,2026,Q2,6,Finance,610,Accounting,6020,Benefits & Payroll Taxes,11200.0,11184.31
+2026-06-01,2026,Q2,6,Finance,610,Accounting,6220,Supplies,900.0,914.06
+2026-06-01,2026,Q2,6,Finance,610,Accounting,6310,Software & Cloud,3400.0,3444.05
+2026-06-01,2026,Q2,6,Finance,610,Accounting,6320,Professional Services,10000.0,8748.8
+2026-06-01,2026,Q2,6,Finance,620,FP&A,6010,Salaries & Wages,28500.0,28451.53
+2026-06-01,2026,Q2,6,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6800.0,6777.13
+2026-06-01,2026,Q2,6,Finance,620,FP&A,6310,Software & Cloud,2300.0,2155.28
+2026-06-01,2026,Q2,6,Finance,620,FP&A,6420,Travel & Meals,600.0,515.96
+2026-06-01,2026,Q2,6,Human Resources,710,HR Operations,6010,Salaries & Wages,29800.0,30013.83
+2026-06-01,2026,Q2,6,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,7200.0,7316.54
+2026-06-01,2026,Q2,6,Human Resources,710,HR Operations,6310,Software & Cloud,2700.0,2819.62
+2026-06-01,2026,Q2,6,Human Resources,710,HR Operations,6320,Professional Services,2900.0,2355.92
+2026-06-01,2026,Q2,6,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15500.0,15452.82
+2026-06-01,2026,Q2,6,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3700.0,3797.67
+2026-06-01,2026,Q2,6,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,15400.0,11006.58
+2026-06-01,2026,Q2,6,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1100.0,1099.03
+2026-06-01,2026,Q2,6,Facilities,810,Facilities,6010,Salaries & Wages,18100.0,18009.26
+2026-06-01,2026,Q2,6,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4300.0,4333.15
+2026-06-01,2026,Q2,6,Facilities,810,Facilities,6110,Rent & Utilities,22200.0,21336.54
+2026-06-01,2026,Q2,6,Facilities,810,Facilities,6120,Equipment & Maintenance,10100.0,12438.74
+2026-06-01,2026,Q2,6,Facilities,810,Facilities,6220,Supplies,3100.0,3220.01
+2026-06-01,2026,Q2,6,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,37250.0
+2026-07-01,2026,Q3,7,Sales,110,Contractor Sales,6010,Salaries & Wages,127600.0,128786.64
+2026-07-01,2026,Q3,7,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,30300.0,29728.94
+2026-07-01,2026,Q3,7,Sales,110,Contractor Sales,6220,Supplies,1600.0,1662.61
+2026-07-01,2026,Q3,7,Sales,110,Contractor Sales,6310,Software & Cloud,3800.0,3643.82
+2026-07-01,2026,Q3,7,Sales,110,Contractor Sales,6420,Travel & Meals,9800.0,10366.85
+2026-07-01,2026,Q3,7,Sales,120,Retail Counters,6010,Salaries & Wages,96600.0,94104.3
+2026-07-01,2026,Q3,7,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,23000.0,22954.06
+2026-07-01,2026,Q3,7,Sales,120,Retail Counters,6030,Overtime & Temp Labor,4900.0,4225.01
+2026-07-01,2026,Q3,7,Sales,120,Retail Counters,6220,Supplies,4700.0,4908.19
+2026-07-01,2026,Q3,7,Sales,120,Retail Counters,6420,Travel & Meals,1400.0,1391.69
+2026-07-01,2026,Q3,7,Marketing,210,Brand & Advertising,6010,Salaries & Wages,26700.0,26267.33
+2026-07-01,2026,Q3,7,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,6300.0,6463.69
+2026-07-01,2026,Q3,7,Marketing,210,Brand & Advertising,6320,Professional Services,3600.0,4065.3
+2026-07-01,2026,Q3,7,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,32200.0,33321.91
+2026-07-01,2026,Q3,7,Marketing,210,Brand & Advertising,6420,Travel & Meals,2100.0,2259.87
+2026-07-01,2026,Q3,7,Marketing,220,Digital Marketing,6010,Salaries & Wages,24600.0,24654.09
+2026-07-01,2026,Q3,7,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5800.0,5754.74
+2026-07-01,2026,Q3,7,Marketing,220,Digital Marketing,6310,Software & Cloud,5800.0,5742.47
+2026-07-01,2026,Q3,7,Marketing,220,Digital Marketing,6410,Advertising & Promotion,24100.0,23336.3
+2026-07-01,2026,Q3,7,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,117300.0,109834.51
+2026-07-01,2026,Q3,7,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,29000.0,27491.63
+2026-07-01,2026,Q3,7,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,17800.0,28293.68
+2026-07-01,2026,Q3,7,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,44500.0,44748.18
+2026-07-01,2026,Q3,7,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,12400.0,11404.23
+2026-07-01,2026,Q3,7,Operations,310,Baltimore Warehouse,6220,Supplies,7800.0,8492.19
+2026-07-01,2026,Q3,7,Operations,320,Richmond Warehouse,6010,Salaries & Wages,81100.0,81921.26
+2026-07-01,2026,Q3,7,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,20100.0,20626.42
+2026-07-01,2026,Q3,7,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,11900.0,14996.3
+2026-07-01,2026,Q3,7,Operations,320,Richmond Warehouse,6110,Rent & Utilities,30500.0,30225.75
+2026-07-01,2026,Q3,7,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,8400.0,10375.02
+2026-07-01,2026,Q3,7,Operations,320,Richmond Warehouse,6220,Supplies,5300.0,5655.58
+2026-07-01,2026,Q3,7,Operations,330,Fleet & Delivery,6010,Salaries & Wages,76800.0,77761.23
+2026-07-01,2026,Q3,7,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,19000.0,18791.98
+2026-07-01,2026,Q3,7,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,7900.0,7800.54
+2026-07-01,2026,Q3,7,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,16000.0,17003.35
+2026-07-01,2026,Q3,7,Operations,330,Fleet & Delivery,6210,Fuel & Freight,76300.0,94889.87
+2026-07-01,2026,Q3,7,Customer Service,410,Customer Service,6010,Salaries & Wages,53500.0,51484.81
+2026-07-01,2026,Q3,7,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,12700.0,12539.03
+2026-07-01,2026,Q3,7,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,3400.0,3158.39
+2026-07-01,2026,Q3,7,Customer Service,410,Customer Service,6220,Supplies,1100.0,1252.92
+2026-07-01,2026,Q3,7,Customer Service,410,Customer Service,6310,Software & Cloud,4300.0,4404.98
+2026-07-01,2026,Q3,7,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,37100.0,37695.44
+2026-07-01,2026,Q3,7,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,8800.0,8538.63
+2026-07-01,2026,Q3,7,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5700.0,6244.97
+2026-07-01,2026,Q3,7,Information Technology,510,IT Infrastructure,6310,Software & Cloud,33500.0,42134.49
+2026-07-01,2026,Q3,7,Information Technology,520,Business Applications,6010,Salaries & Wages,34100.0,33765.6
+2026-07-01,2026,Q3,7,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,8100.0,8066.26
+2026-07-01,2026,Q3,7,Information Technology,520,Business Applications,6310,Software & Cloud,28600.0,28577.84
+2026-07-01,2026,Q3,7,Information Technology,520,Business Applications,6320,Professional Services,6600.0,7370.63
+2026-07-01,2026,Q3,7,Finance,610,Accounting,6010,Salaries & Wages,46600.0,45555.95
+2026-07-01,2026,Q3,7,Finance,610,Accounting,6020,Benefits & Payroll Taxes,11100.0,10964.84
+2026-07-01,2026,Q3,7,Finance,610,Accounting,6220,Supplies,900.0,888.08
+2026-07-01,2026,Q3,7,Finance,610,Accounting,6310,Software & Cloud,3400.0,3367.75
+2026-07-01,2026,Q3,7,Finance,610,Accounting,6320,Professional Services,8700.0,9131.07
+2026-07-01,2026,Q3,7,Finance,620,FP&A,6010,Salaries & Wages,28500.0,28314.89
+2026-07-01,2026,Q3,7,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6700.0,6875.91
+2026-07-01,2026,Q3,7,Finance,620,FP&A,6310,Software & Cloud,2300.0,2316.91
+2026-07-01,2026,Q3,7,Finance,620,FP&A,6420,Travel & Meals,500.0,491.11
+2026-07-01,2026,Q3,7,Human Resources,710,HR Operations,6010,Salaries & Wages,29800.0,29738.94
+2026-07-01,2026,Q3,7,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,7100.0,7141.31
+2026-07-01,2026,Q3,7,Human Resources,710,HR Operations,6310,Software & Cloud,2700.0,2658.96
+2026-07-01,2026,Q3,7,Human Resources,710,HR Operations,6320,Professional Services,2500.0,2316.55
+2026-07-01,2026,Q3,7,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15500.0,15320.12
+2026-07-01,2026,Q3,7,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3700.0,3661.11
+2026-07-01,2026,Q3,7,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,12000.0,9263.76
+2026-07-01,2026,Q3,7,Human Resources,720,Recruiting & Training,6420,Travel & Meals,800.0,921.16
+2026-07-01,2026,Q3,7,Facilities,810,Facilities,6010,Salaries & Wages,18100.0,18194.57
+2026-07-01,2026,Q3,7,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4300.0,4336.47
+2026-07-01,2026,Q3,7,Facilities,810,Facilities,6110,Rent & Utilities,23600.0,24036.53
+2026-07-01,2026,Q3,7,Facilities,810,Facilities,6120,Equipment & Maintenance,10100.0,16834.63
+2026-07-01,2026,Q3,7,Facilities,810,Facilities,6220,Supplies,3100.0,3317.99
+2026-07-01,2026,Q3,7,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,11900.0
+2026-08-01,2026,Q3,8,Sales,110,Contractor Sales,6010,Salaries & Wages,127600.0,129059.07
+2026-08-01,2026,Q3,8,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,30000.0,30342.33
+2026-08-01,2026,Q3,8,Sales,110,Contractor Sales,6220,Supplies,1600.0,1562.88
+2026-08-01,2026,Q3,8,Sales,110,Contractor Sales,6310,Software & Cloud,3800.0,3849.39
+2026-08-01,2026,Q3,8,Sales,110,Contractor Sales,6420,Travel & Meals,11200.0,9426.16
+2026-08-01,2026,Q3,8,Sales,120,Retail Counters,6010,Salaries & Wages,96600.0,96560.52
+2026-08-01,2026,Q3,8,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,22700.0,22536.18
+2026-08-01,2026,Q3,8,Sales,120,Retail Counters,6030,Overtime & Temp Labor,4700.0,4654.26
+2026-08-01,2026,Q3,8,Sales,120,Retail Counters,6220,Supplies,4700.0,5488.07
+2026-08-01,2026,Q3,8,Sales,120,Retail Counters,6420,Travel & Meals,1600.0,1316.76
+2026-08-01,2026,Q3,8,Marketing,210,Brand & Advertising,6010,Salaries & Wages,26700.0,27195.52
+2026-08-01,2026,Q3,8,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,6300.0,6363.01
+2026-08-01,2026,Q3,8,Marketing,210,Brand & Advertising,6320,Professional Services,3600.0,4109.42
+2026-08-01,2026,Q3,8,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,32200.0,40563.2
+2026-08-01,2026,Q3,8,Marketing,210,Brand & Advertising,6420,Travel & Meals,2400.0,2670.33
+2026-08-01,2026,Q3,8,Marketing,220,Digital Marketing,6010,Salaries & Wages,24600.0,24618.35
+2026-08-01,2026,Q3,8,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5700.0,5724.97
+2026-08-01,2026,Q3,8,Marketing,220,Digital Marketing,6310,Software & Cloud,5800.0,6048.93
+2026-08-01,2026,Q3,8,Marketing,220,Digital Marketing,6410,Advertising & Promotion,24100.0,22928.53
+2026-08-01,2026,Q3,8,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,117300.0,108489.24
+2026-08-01,2026,Q3,8,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,28700.0,26983.99
+2026-08-01,2026,Q3,8,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,17300.0,26993.2
+2026-08-01,2026,Q3,8,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,44500.0,44040.74
+2026-08-01,2026,Q3,8,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,12400.0,7512.14
+2026-08-01,2026,Q3,8,Operations,310,Baltimore Warehouse,6220,Supplies,7800.0,8118.28
+2026-08-01,2026,Q3,8,Operations,320,Richmond Warehouse,6010,Salaries & Wages,81100.0,81371.7
+2026-08-01,2026,Q3,8,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,19900.0,19937.38
+2026-08-01,2026,Q3,8,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,11500.0,12981.33
+2026-08-01,2026,Q3,8,Operations,320,Richmond Warehouse,6110,Rent & Utilities,30500.0,31036.1
+2026-08-01,2026,Q3,8,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,8400.0,10689.56
+2026-08-01,2026,Q3,8,Operations,320,Richmond Warehouse,6220,Supplies,5200.0,5291.45
+2026-08-01,2026,Q3,8,Operations,330,Fleet & Delivery,6010,Salaries & Wages,76800.0,77286.42
+2026-08-01,2026,Q3,8,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,18800.0,18667.13
+2026-08-01,2026,Q3,8,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,7600.0,8129.69
+2026-08-01,2026,Q3,8,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,16000.0,15675.84
+2026-08-01,2026,Q3,8,Operations,330,Fleet & Delivery,6210,Fuel & Freight,75000.0,88896.85
+2026-08-01,2026,Q3,8,Customer Service,410,Customer Service,6010,Salaries & Wages,53500.0,51663.29
+2026-08-01,2026,Q3,8,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,12600.0,12930.67
+2026-08-01,2026,Q3,8,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,3300.0,3230.6
+2026-08-01,2026,Q3,8,Customer Service,410,Customer Service,6220,Supplies,1100.0,1019.64
+2026-08-01,2026,Q3,8,Customer Service,410,Customer Service,6310,Software & Cloud,4300.0,4401.02
+2026-08-01,2026,Q3,8,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,37100.0,37648.18
+2026-08-01,2026,Q3,8,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,8700.0,8778.81
+2026-08-01,2026,Q3,8,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5700.0,5962.55
+2026-08-01,2026,Q3,8,Information Technology,510,IT Infrastructure,6310,Software & Cloud,33500.0,39827.07
+2026-08-01,2026,Q3,8,Information Technology,520,Business Applications,6010,Salaries & Wages,34100.0,34419.76
+2026-08-01,2026,Q3,8,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,8000.0,7860.88
+2026-08-01,2026,Q3,8,Information Technology,520,Business Applications,6310,Software & Cloud,28600.0,29065.4
+2026-08-01,2026,Q3,8,Information Technology,520,Business Applications,6320,Professional Services,6600.0,7844.93
+2026-08-01,2026,Q3,8,Finance,610,Accounting,6010,Salaries & Wages,46600.0,45842.34
+2026-08-01,2026,Q3,8,Finance,610,Accounting,6020,Benefits & Payroll Taxes,11000.0,11059.05
+2026-08-01,2026,Q3,8,Finance,610,Accounting,6220,Supplies,900.0,987.27
+2026-08-01,2026,Q3,8,Finance,610,Accounting,6310,Software & Cloud,3400.0,3503.22
+2026-08-01,2026,Q3,8,Finance,610,Accounting,6320,Professional Services,8700.0,9801.86
+2026-08-01,2026,Q3,8,Finance,620,FP&A,6010,Salaries & Wages,28500.0,28351.48
+2026-08-01,2026,Q3,8,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6700.0,6680.85
+2026-08-01,2026,Q3,8,Finance,620,FP&A,6310,Software & Cloud,2300.0,2334.79
+2026-08-01,2026,Q3,8,Finance,620,FP&A,6420,Travel & Meals,500.0,469.4
+2026-08-01,2026,Q3,8,Human Resources,710,HR Operations,6010,Salaries & Wages,29800.0,30398.51
+2026-08-01,2026,Q3,8,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,7000.0,6911.01
+2026-08-01,2026,Q3,8,Human Resources,710,HR Operations,6310,Software & Cloud,2700.0,2637.15
+2026-08-01,2026,Q3,8,Human Resources,710,HR Operations,6320,Professional Services,2500.0,2419.46
+2026-08-01,2026,Q3,8,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15500.0,15602.08
+2026-08-01,2026,Q3,8,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3600.0,3530.65
+2026-08-01,2026,Q3,8,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,12000.0,8712.38
+2026-08-01,2026,Q3,8,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1000.0,1089.47
+2026-08-01,2026,Q3,8,Facilities,810,Facilities,6010,Salaries & Wages,18100.0,17931.82
+2026-08-01,2026,Q3,8,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4200.0,4153.06
+2026-08-01,2026,Q3,8,Facilities,810,Facilities,6110,Rent & Utilities,23600.0,23854.57
+2026-08-01,2026,Q3,8,Facilities,810,Facilities,6120,Equipment & Maintenance,10100.0,19727.32
+2026-08-01,2026,Q3,8,Facilities,810,Facilities,6220,Supplies,3100.0,2815.48
+2026-08-01,2026,Q3,8,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2026-09-01,2026,Q3,9,Sales,110,Contractor Sales,6010,Salaries & Wages,127600.0,128971.73
+2026-09-01,2026,Q3,9,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,29700.0,30077.8
+2026-09-01,2026,Q3,9,Sales,110,Contractor Sales,6220,Supplies,1600.0,1292.76
+2026-09-01,2026,Q3,9,Sales,110,Contractor Sales,6310,Software & Cloud,3800.0,3564.58
+2026-09-01,2026,Q3,9,Sales,110,Contractor Sales,6420,Travel & Meals,16800.0,17639.66
+2026-09-01,2026,Q3,9,Sales,120,Retail Counters,6010,Salaries & Wages,96600.0,97817.36
+2026-09-01,2026,Q3,9,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,22500.0,22503.61
+2026-09-01,2026,Q3,9,Sales,120,Retail Counters,6030,Overtime & Temp Labor,4300.0,4210.22
+2026-09-01,2026,Q3,9,Sales,120,Retail Counters,6220,Supplies,4600.0,4721.21
+2026-09-01,2026,Q3,9,Sales,120,Retail Counters,6420,Travel & Meals,2400.0,2014.02
+2026-09-01,2026,Q3,9,Marketing,210,Brand & Advertising,6010,Salaries & Wages,26700.0,27163.16
+2026-09-01,2026,Q3,9,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,6200.0,6364.99
+2026-09-01,2026,Q3,9,Marketing,210,Brand & Advertising,6320,Professional Services,4100.0,5043.88
+2026-09-01,2026,Q3,9,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,55100.0,83343.69
+2026-09-01,2026,Q3,9,Marketing,210,Brand & Advertising,6420,Travel & Meals,3700.0,3818.94
+2026-09-01,2026,Q3,9,Marketing,220,Digital Marketing,6010,Salaries & Wages,24600.0,24648.61
+2026-09-01,2026,Q3,9,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5700.0,5716.33
+2026-09-01,2026,Q3,9,Marketing,220,Digital Marketing,6310,Software & Cloud,5800.0,6079.41
+2026-09-01,2026,Q3,9,Marketing,220,Digital Marketing,6410,Advertising & Promotion,41300.0,38431.98
+2026-09-01,2026,Q3,9,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,117300.0,109899.75
+2026-09-01,2026,Q3,9,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,28400.0,26303.42
+2026-09-01,2026,Q3,9,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,15600.0,27654.12
+2026-09-01,2026,Q3,9,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,41900.0,41771.45
+2026-09-01,2026,Q3,9,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,12400.0,14001.71
+2026-09-01,2026,Q3,9,Operations,310,Baltimore Warehouse,6220,Supplies,7500.0,6460.44
+2026-09-01,2026,Q3,9,Operations,320,Richmond Warehouse,6010,Salaries & Wages,81100.0,81045.28
+2026-09-01,2026,Q3,9,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,19600.0,19045.06
+2026-09-01,2026,Q3,9,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,10400.0,12631.85
+2026-09-01,2026,Q3,9,Operations,320,Richmond Warehouse,6110,Rent & Utilities,28800.0,28905.15
+2026-09-01,2026,Q3,9,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,8400.0,8247.64
+2026-09-01,2026,Q3,9,Operations,320,Richmond Warehouse,6220,Supplies,5100.0,4778.8
+2026-09-01,2026,Q3,9,Operations,330,Fleet & Delivery,6010,Salaries & Wages,76800.0,77474.91
+2026-09-01,2026,Q3,9,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,18600.0,18137.18
+2026-09-01,2026,Q3,9,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,6900.0,7096.42
+2026-09-01,2026,Q3,9,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,16000.0,11983.77
+2026-09-01,2026,Q3,9,Operations,330,Fleet & Delivery,6210,Fuel & Freight,71000.0,85843.62
+2026-09-01,2026,Q3,9,Customer Service,410,Customer Service,6010,Salaries & Wages,53500.0,51196.97
+2026-09-01,2026,Q3,9,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,12500.0,12293.52
+2026-09-01,2026,Q3,9,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,3000.0,3031.58
+2026-09-01,2026,Q3,9,Customer Service,410,Customer Service,6220,Supplies,1100.0,1166.89
+2026-09-01,2026,Q3,9,Customer Service,410,Customer Service,6310,Software & Cloud,4300.0,4439.89
+2026-09-01,2026,Q3,9,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,37100.0,36572.72
+2026-09-01,2026,Q3,9,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,8600.0,8721.38
+2026-09-01,2026,Q3,9,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5700.0,5680.85
+2026-09-01,2026,Q3,9,Information Technology,510,IT Infrastructure,6310,Software & Cloud,33500.0,41402.74
+2026-09-01,2026,Q3,9,Information Technology,520,Business Applications,6010,Salaries & Wages,34100.0,33865.57
+2026-09-01,2026,Q3,9,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,7900.0,7994.05
+2026-09-01,2026,Q3,9,Information Technology,520,Business Applications,6310,Software & Cloud,28600.0,26419.24
+2026-09-01,2026,Q3,9,Information Technology,520,Business Applications,6320,Professional Services,7600.0,9360.02
+2026-09-01,2026,Q3,9,Finance,610,Accounting,6010,Salaries & Wages,46600.0,45829.36
+2026-09-01,2026,Q3,9,Finance,610,Accounting,6020,Benefits & Payroll Taxes,10900.0,10907.89
+2026-09-01,2026,Q3,9,Finance,610,Accounting,6220,Supplies,900.0,895.11
+2026-09-01,2026,Q3,9,Finance,610,Accounting,6310,Software & Cloud,3400.0,3409.12
+2026-09-01,2026,Q3,9,Finance,610,Accounting,6320,Professional Services,10000.0,11191.45
+2026-09-01,2026,Q3,9,Finance,620,FP&A,6010,Salaries & Wages,28500.0,28152.67
+2026-09-01,2026,Q3,9,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6600.0,6687.01
+2026-09-01,2026,Q3,9,Finance,620,FP&A,6310,Software & Cloud,2300.0,2384.17
+2026-09-01,2026,Q3,9,Finance,620,FP&A,6420,Travel & Meals,800.0,876.13
+2026-09-01,2026,Q3,9,Human Resources,710,HR Operations,6010,Salaries & Wages,29800.0,29222.53
+2026-09-01,2026,Q3,9,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,6900.0,6888.44
+2026-09-01,2026,Q3,9,Human Resources,710,HR Operations,6310,Software & Cloud,2700.0,2615.64
+2026-09-01,2026,Q3,9,Human Resources,710,HR Operations,6320,Professional Services,2900.0,2744.2
+2026-09-01,2026,Q3,9,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15500.0,15545.0
+2026-09-01,2026,Q3,9,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3600.0,3611.37
+2026-09-01,2026,Q3,9,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,18900.0,15139.29
+2026-09-01,2026,Q3,9,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1400.0,1117.91
+2026-09-01,2026,Q3,9,Facilities,810,Facilities,6010,Salaries & Wages,18100.0,17829.2
+2026-09-01,2026,Q3,9,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4200.0,4216.8
+2026-09-01,2026,Q3,9,Facilities,810,Facilities,6110,Rent & Utilities,22200.0,21021.56
+2026-09-01,2026,Q3,9,Facilities,810,Facilities,6120,Equipment & Maintenance,10100.0,9590.38
+2026-09-01,2026,Q3,9,Facilities,810,Facilities,6220,Supplies,3000.0,3112.81
+2026-09-01,2026,Q3,9,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,0.0
+2026-10-01,2026,Q4,10,Sales,110,Contractor Sales,6010,Salaries & Wages,127600.0,
+2026-10-01,2026,Q4,10,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,29400.0,
+2026-10-01,2026,Q4,10,Sales,110,Contractor Sales,6220,Supplies,1500.0,
+2026-10-01,2026,Q4,10,Sales,110,Contractor Sales,6310,Software & Cloud,3800.0,
+2026-10-01,2026,Q4,10,Sales,110,Contractor Sales,6420,Travel & Meals,16800.0,
+2026-10-01,2026,Q4,10,Sales,120,Retail Counters,6010,Salaries & Wages,96600.0,
+2026-10-01,2026,Q4,10,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,22300.0,
+2026-10-01,2026,Q4,10,Sales,120,Retail Counters,6030,Overtime & Temp Labor,4000.0,
+2026-10-01,2026,Q4,10,Sales,120,Retail Counters,6220,Supplies,4500.0,
+2026-10-01,2026,Q4,10,Sales,120,Retail Counters,6420,Travel & Meals,2400.0,
+2026-10-01,2026,Q4,10,Marketing,210,Brand & Advertising,6010,Salaries & Wages,26700.0,
+2026-10-01,2026,Q4,10,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,6100.0,
+2026-10-01,2026,Q4,10,Marketing,210,Brand & Advertising,6320,Professional Services,4600.0,
+2026-10-01,2026,Q4,10,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,50500.0,
+2026-10-01,2026,Q4,10,Marketing,210,Brand & Advertising,6420,Travel & Meals,3700.0,
+2026-10-01,2026,Q4,10,Marketing,220,Digital Marketing,6010,Salaries & Wages,24600.0,
+2026-10-01,2026,Q4,10,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5600.0,
+2026-10-01,2026,Q4,10,Marketing,220,Digital Marketing,6310,Software & Cloud,5800.0,
+2026-10-01,2026,Q4,10,Marketing,220,Digital Marketing,6410,Advertising & Promotion,37900.0,
+2026-10-01,2026,Q4,10,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,117300.0,
+2026-10-01,2026,Q4,10,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,28100.0,
+2026-10-01,2026,Q4,10,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,14600.0,
+2026-10-01,2026,Q4,10,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,40200.0,
+2026-10-01,2026,Q4,10,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,13600.0,
+2026-10-01,2026,Q4,10,Operations,310,Baltimore Warehouse,6220,Supplies,7400.0,
+2026-10-01,2026,Q4,10,Operations,320,Richmond Warehouse,6010,Salaries & Wages,81100.0,
+2026-10-01,2026,Q4,10,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,19400.0,
+2026-10-01,2026,Q4,10,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,9700.0,
+2026-10-01,2026,Q4,10,Operations,320,Richmond Warehouse,6110,Rent & Utilities,27600.0,
+2026-10-01,2026,Q4,10,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,9300.0,
+2026-10-01,2026,Q4,10,Operations,320,Richmond Warehouse,6220,Supplies,5000.0,
+2026-10-01,2026,Q4,10,Operations,330,Fleet & Delivery,6010,Salaries & Wages,76800.0,
+2026-10-01,2026,Q4,10,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,18400.0,
+2026-10-01,2026,Q4,10,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,6400.0,
+2026-10-01,2026,Q4,10,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,17600.0,
+2026-10-01,2026,Q4,10,Operations,330,Fleet & Delivery,6210,Fuel & Freight,68300.0,
+2026-10-01,2026,Q4,10,Customer Service,410,Customer Service,6010,Salaries & Wages,53500.0,
+2026-10-01,2026,Q4,10,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,12300.0,
+2026-10-01,2026,Q4,10,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,2800.0,
+2026-10-01,2026,Q4,10,Customer Service,410,Customer Service,6220,Supplies,1000.0,
+2026-10-01,2026,Q4,10,Customer Service,410,Customer Service,6310,Software & Cloud,4300.0,
+2026-10-01,2026,Q4,10,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,37100.0,
+2026-10-01,2026,Q4,10,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,8500.0,
+2026-10-01,2026,Q4,10,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,6200.0,
+2026-10-01,2026,Q4,10,Information Technology,510,IT Infrastructure,6310,Software & Cloud,33500.0,
+2026-10-01,2026,Q4,10,Information Technology,520,Business Applications,6010,Salaries & Wages,34100.0,
+2026-10-01,2026,Q4,10,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,7900.0,
+2026-10-01,2026,Q4,10,Information Technology,520,Business Applications,6310,Software & Cloud,28600.0,
+2026-10-01,2026,Q4,10,Information Technology,520,Business Applications,6320,Professional Services,8500.0,
+2026-10-01,2026,Q4,10,Finance,610,Accounting,6010,Salaries & Wages,46600.0,
+2026-10-01,2026,Q4,10,Finance,610,Accounting,6020,Benefits & Payroll Taxes,10800.0,
+2026-10-01,2026,Q4,10,Finance,610,Accounting,6220,Supplies,900.0,
+2026-10-01,2026,Q4,10,Finance,610,Accounting,6310,Software & Cloud,3400.0,
+2026-10-01,2026,Q4,10,Finance,610,Accounting,6320,Professional Services,11200.0,
+2026-10-01,2026,Q4,10,Finance,620,FP&A,6010,Salaries & Wages,28500.0,
+2026-10-01,2026,Q4,10,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6500.0,
+2026-10-01,2026,Q4,10,Finance,620,FP&A,6310,Software & Cloud,2300.0,
+2026-10-01,2026,Q4,10,Finance,620,FP&A,6420,Travel & Meals,800.0,
+2026-10-01,2026,Q4,10,Human Resources,710,HR Operations,6010,Salaries & Wages,29800.0,
+2026-10-01,2026,Q4,10,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,6900.0,
+2026-10-01,2026,Q4,10,Human Resources,710,HR Operations,6310,Software & Cloud,2700.0,
+2026-10-01,2026,Q4,10,Human Resources,710,HR Operations,6320,Professional Services,3200.0,
+2026-10-01,2026,Q4,10,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15500.0,
+2026-10-01,2026,Q4,10,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3600.0,
+2026-10-01,2026,Q4,10,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,18900.0,
+2026-10-01,2026,Q4,10,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1400.0,
+2026-10-01,2026,Q4,10,Facilities,810,Facilities,6010,Salaries & Wages,18100.0,
+2026-10-01,2026,Q4,10,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4100.0,
+2026-10-01,2026,Q4,10,Facilities,810,Facilities,6110,Rent & Utilities,21300.0,
+2026-10-01,2026,Q4,10,Facilities,810,Facilities,6120,Equipment & Maintenance,11100.0,
+2026-10-01,2026,Q4,10,Facilities,810,Facilities,6220,Supplies,2900.0,
+2026-10-01,2026,Q4,10,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,
+2026-11-01,2026,Q4,11,Sales,110,Contractor Sales,6010,Salaries & Wages,127600.0,
+2026-11-01,2026,Q4,11,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,28400.0,
+2026-11-01,2026,Q4,11,Sales,110,Contractor Sales,6220,Supplies,1500.0,
+2026-11-01,2026,Q4,11,Sales,110,Contractor Sales,6310,Software & Cloud,3800.0,
+2026-11-01,2026,Q4,11,Sales,110,Contractor Sales,6420,Travel & Meals,15400.0,
+2026-11-01,2026,Q4,11,Sales,120,Retail Counters,6010,Salaries & Wages,96600.0,
+2026-11-01,2026,Q4,11,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,21600.0,
+2026-11-01,2026,Q4,11,Sales,120,Retail Counters,6030,Overtime & Temp Labor,3200.0,
+2026-11-01,2026,Q4,11,Sales,120,Retail Counters,6220,Supplies,4200.0,
+2026-11-01,2026,Q4,11,Sales,120,Retail Counters,6420,Travel & Meals,2200.0,
+2026-11-01,2026,Q4,11,Marketing,210,Brand & Advertising,6010,Salaries & Wages,26700.0,
+2026-11-01,2026,Q4,11,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,5900.0,
+2026-11-01,2026,Q4,11,Marketing,210,Brand & Advertising,6320,Professional Services,4600.0,
+2026-11-01,2026,Q4,11,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,36700.0,
+2026-11-01,2026,Q4,11,Marketing,210,Brand & Advertising,6420,Travel & Meals,3400.0,
+2026-11-01,2026,Q4,11,Marketing,220,Digital Marketing,6010,Salaries & Wages,24600.0,
+2026-11-01,2026,Q4,11,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5400.0,
+2026-11-01,2026,Q4,11,Marketing,220,Digital Marketing,6310,Software & Cloud,5800.0,
+2026-11-01,2026,Q4,11,Marketing,220,Digital Marketing,6410,Advertising & Promotion,27600.0,
+2026-11-01,2026,Q4,11,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,117300.0,
+2026-11-01,2026,Q4,11,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,27200.0,
+2026-11-01,2026,Q4,11,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,11700.0,
+2026-11-01,2026,Q4,11,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,40200.0,
+2026-11-01,2026,Q4,11,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,12400.0,
+2026-11-01,2026,Q4,11,Operations,310,Baltimore Warehouse,6220,Supplies,7000.0,
+2026-11-01,2026,Q4,11,Operations,320,Richmond Warehouse,6010,Salaries & Wages,81100.0,
+2026-11-01,2026,Q4,11,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,18800.0,
+2026-11-01,2026,Q4,11,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,7800.0,
+2026-11-01,2026,Q4,11,Operations,320,Richmond Warehouse,6110,Rent & Utilities,27600.0,
+2026-11-01,2026,Q4,11,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,8400.0,
+2026-11-01,2026,Q4,11,Operations,320,Richmond Warehouse,6220,Supplies,4700.0,
+2026-11-01,2026,Q4,11,Operations,330,Fleet & Delivery,6010,Salaries & Wages,76800.0,
+2026-11-01,2026,Q4,11,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,17900.0,
+2026-11-01,2026,Q4,11,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,5100.0,
+2026-11-01,2026,Q4,11,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,16000.0,
+2026-11-01,2026,Q4,11,Operations,330,Fleet & Delivery,6210,Fuel & Freight,60300.0,
+2026-11-01,2026,Q4,11,Customer Service,410,Customer Service,6010,Salaries & Wages,53500.0,
+2026-11-01,2026,Q4,11,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,11900.0,
+2026-11-01,2026,Q4,11,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,2200.0,
+2026-11-01,2026,Q4,11,Customer Service,410,Customer Service,6220,Supplies,1000.0,
+2026-11-01,2026,Q4,11,Customer Service,410,Customer Service,6310,Software & Cloud,4300.0,
+2026-11-01,2026,Q4,11,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,37100.0,
+2026-11-01,2026,Q4,11,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,8300.0,
+2026-11-01,2026,Q4,11,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5700.0,
+2026-11-01,2026,Q4,11,Information Technology,510,IT Infrastructure,6310,Software & Cloud,33500.0,
+2026-11-01,2026,Q4,11,Information Technology,520,Business Applications,6010,Salaries & Wages,34100.0,
+2026-11-01,2026,Q4,11,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,7600.0,
+2026-11-01,2026,Q4,11,Information Technology,520,Business Applications,6310,Software & Cloud,28600.0,
+2026-11-01,2026,Q4,11,Information Technology,520,Business Applications,6320,Professional Services,8500.0,
+2026-11-01,2026,Q4,11,Finance,610,Accounting,6010,Salaries & Wages,46600.0,
+2026-11-01,2026,Q4,11,Finance,610,Accounting,6020,Benefits & Payroll Taxes,10400.0,
+2026-11-01,2026,Q4,11,Finance,610,Accounting,6220,Supplies,800.0,
+2026-11-01,2026,Q4,11,Finance,610,Accounting,6310,Software & Cloud,3400.0,
+2026-11-01,2026,Q4,11,Finance,610,Accounting,6320,Professional Services,11200.0,
+2026-11-01,2026,Q4,11,Finance,620,FP&A,6010,Salaries & Wages,28500.0,
+2026-11-01,2026,Q4,11,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6300.0,
+2026-11-01,2026,Q4,11,Finance,620,FP&A,6310,Software & Cloud,2300.0,
+2026-11-01,2026,Q4,11,Finance,620,FP&A,6420,Travel & Meals,700.0,
+2026-11-01,2026,Q4,11,Human Resources,710,HR Operations,6010,Salaries & Wages,29800.0,
+2026-11-01,2026,Q4,11,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,6600.0,
+2026-11-01,2026,Q4,11,Human Resources,710,HR Operations,6310,Software & Cloud,2700.0,
+2026-11-01,2026,Q4,11,Human Resources,710,HR Operations,6320,Professional Services,3200.0,
+2026-11-01,2026,Q4,11,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15500.0,
+2026-11-01,2026,Q4,11,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3400.0,
+2026-11-01,2026,Q4,11,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,15400.0,
+2026-11-01,2026,Q4,11,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1300.0,
+2026-11-01,2026,Q4,11,Facilities,810,Facilities,6010,Salaries & Wages,18100.0,
+2026-11-01,2026,Q4,11,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4000.0,
+2026-11-01,2026,Q4,11,Facilities,810,Facilities,6110,Rent & Utilities,21300.0,
+2026-11-01,2026,Q4,11,Facilities,810,Facilities,6120,Equipment & Maintenance,10100.0,
+2026-11-01,2026,Q4,11,Facilities,810,Facilities,6220,Supplies,2700.0,
+2026-11-01,2026,Q4,11,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,
+2026-12-01,2026,Q4,12,Sales,110,Contractor Sales,6010,Salaries & Wages,127600.0,
+2026-12-01,2026,Q4,12,Sales,110,Contractor Sales,6020,Benefits & Payroll Taxes,28100.0,
+2026-12-01,2026,Q4,12,Sales,110,Contractor Sales,6220,Supplies,1400.0,
+2026-12-01,2026,Q4,12,Sales,110,Contractor Sales,6310,Software & Cloud,3800.0,
+2026-12-01,2026,Q4,12,Sales,110,Contractor Sales,6420,Travel & Meals,12600.0,
+2026-12-01,2026,Q4,12,Sales,120,Retail Counters,6010,Salaries & Wages,96600.0,
+2026-12-01,2026,Q4,12,Sales,120,Retail Counters,6020,Benefits & Payroll Taxes,21300.0,
+2026-12-01,2026,Q4,12,Sales,120,Retail Counters,6030,Overtime & Temp Labor,2800.0,
+2026-12-01,2026,Q4,12,Sales,120,Retail Counters,6220,Supplies,4100.0,
+2026-12-01,2026,Q4,12,Sales,120,Retail Counters,6420,Travel & Meals,1800.0,
+2026-12-01,2026,Q4,12,Marketing,210,Brand & Advertising,6010,Salaries & Wages,26700.0,
+2026-12-01,2026,Q4,12,Marketing,210,Brand & Advertising,6020,Benefits & Payroll Taxes,5900.0,
+2026-12-01,2026,Q4,12,Marketing,210,Brand & Advertising,6320,Professional Services,6200.0,
+2026-12-01,2026,Q4,12,Marketing,210,Brand & Advertising,6410,Advertising & Promotion,23000.0,
+2026-12-01,2026,Q4,12,Marketing,210,Brand & Advertising,6420,Travel & Meals,2800.0,
+2026-12-01,2026,Q4,12,Marketing,220,Digital Marketing,6010,Salaries & Wages,24600.0,
+2026-12-01,2026,Q4,12,Marketing,220,Digital Marketing,6020,Benefits & Payroll Taxes,5400.0,
+2026-12-01,2026,Q4,12,Marketing,220,Digital Marketing,6310,Software & Cloud,5800.0,
+2026-12-01,2026,Q4,12,Marketing,220,Digital Marketing,6410,Advertising & Promotion,17200.0,
+2026-12-01,2026,Q4,12,Operations,310,Baltimore Warehouse,6010,Salaries & Wages,117300.0,
+2026-12-01,2026,Q4,12,Operations,310,Baltimore Warehouse,6020,Benefits & Payroll Taxes,26900.0,
+2026-12-01,2026,Q4,12,Operations,310,Baltimore Warehouse,6030,Overtime & Temp Labor,10300.0,
+2026-12-01,2026,Q4,12,Operations,310,Baltimore Warehouse,6110,Rent & Utilities,41900.0,
+2026-12-01,2026,Q4,12,Operations,310,Baltimore Warehouse,6120,Equipment & Maintenance,11100.0,
+2026-12-01,2026,Q4,12,Operations,310,Baltimore Warehouse,6220,Supplies,6700.0,
+2026-12-01,2026,Q4,12,Operations,320,Richmond Warehouse,6010,Salaries & Wages,81100.0,
+2026-12-01,2026,Q4,12,Operations,320,Richmond Warehouse,6020,Benefits & Payroll Taxes,18600.0,
+2026-12-01,2026,Q4,12,Operations,320,Richmond Warehouse,6030,Overtime & Temp Labor,6900.0,
+2026-12-01,2026,Q4,12,Operations,320,Richmond Warehouse,6110,Rent & Utilities,28800.0,
+2026-12-01,2026,Q4,12,Operations,320,Richmond Warehouse,6120,Equipment & Maintenance,7600.0,
+2026-12-01,2026,Q4,12,Operations,320,Richmond Warehouse,6220,Supplies,4500.0,
+2026-12-01,2026,Q4,12,Operations,330,Fleet & Delivery,6010,Salaries & Wages,76800.0,
+2026-12-01,2026,Q4,12,Operations,330,Fleet & Delivery,6020,Benefits & Payroll Taxes,17700.0,
+2026-12-01,2026,Q4,12,Operations,330,Fleet & Delivery,6030,Overtime & Temp Labor,4500.0,
+2026-12-01,2026,Q4,12,Operations,330,Fleet & Delivery,6120,Equipment & Maintenance,14400.0,
+2026-12-01,2026,Q4,12,Operations,330,Fleet & Delivery,6210,Fuel & Freight,56200.0,
+2026-12-01,2026,Q4,12,Customer Service,410,Customer Service,6010,Salaries & Wages,53500.0,
+2026-12-01,2026,Q4,12,Customer Service,410,Customer Service,6020,Benefits & Payroll Taxes,11800.0,
+2026-12-01,2026,Q4,12,Customer Service,410,Customer Service,6030,Overtime & Temp Labor,2000.0,
+2026-12-01,2026,Q4,12,Customer Service,410,Customer Service,6220,Supplies,900.0,
+2026-12-01,2026,Q4,12,Customer Service,410,Customer Service,6310,Software & Cloud,4300.0,
+2026-12-01,2026,Q4,12,Information Technology,510,IT Infrastructure,6010,Salaries & Wages,37100.0,
+2026-12-01,2026,Q4,12,Information Technology,510,IT Infrastructure,6020,Benefits & Payroll Taxes,8200.0,
+2026-12-01,2026,Q4,12,Information Technology,510,IT Infrastructure,6120,Equipment & Maintenance,5100.0,
+2026-12-01,2026,Q4,12,Information Technology,510,IT Infrastructure,6310,Software & Cloud,33500.0,
+2026-12-01,2026,Q4,12,Information Technology,520,Business Applications,6010,Salaries & Wages,34100.0,
+2026-12-01,2026,Q4,12,Information Technology,520,Business Applications,6020,Benefits & Payroll Taxes,7500.0,
+2026-12-01,2026,Q4,12,Information Technology,520,Business Applications,6310,Software & Cloud,28600.0,
+2026-12-01,2026,Q4,12,Information Technology,520,Business Applications,6320,Professional Services,11300.0,
+2026-12-01,2026,Q4,12,Finance,610,Accounting,6010,Salaries & Wages,46600.0,
+2026-12-01,2026,Q4,12,Finance,610,Accounting,6020,Benefits & Payroll Taxes,10300.0,
+2026-12-01,2026,Q4,12,Finance,610,Accounting,6220,Supplies,800.0,
+2026-12-01,2026,Q4,12,Finance,610,Accounting,6310,Software & Cloud,3400.0,
+2026-12-01,2026,Q4,12,Finance,610,Accounting,6320,Professional Services,14900.0,
+2026-12-01,2026,Q4,12,Finance,620,FP&A,6010,Salaries & Wages,28500.0,
+2026-12-01,2026,Q4,12,Finance,620,FP&A,6020,Benefits & Payroll Taxes,6300.0,
+2026-12-01,2026,Q4,12,Finance,620,FP&A,6310,Software & Cloud,2300.0,
+2026-12-01,2026,Q4,12,Finance,620,FP&A,6420,Travel & Meals,600.0,
+2026-12-01,2026,Q4,12,Human Resources,710,HR Operations,6010,Salaries & Wages,29800.0,
+2026-12-01,2026,Q4,12,Human Resources,710,HR Operations,6020,Benefits & Payroll Taxes,6600.0,
+2026-12-01,2026,Q4,12,Human Resources,710,HR Operations,6310,Software & Cloud,2700.0,
+2026-12-01,2026,Q4,12,Human Resources,710,HR Operations,6320,Professional Services,4300.0,
+2026-12-01,2026,Q4,12,Human Resources,720,Recruiting & Training,6010,Salaries & Wages,15500.0,
+2026-12-01,2026,Q4,12,Human Resources,720,Recruiting & Training,6020,Benefits & Payroll Taxes,3400.0,
+2026-12-01,2026,Q4,12,Human Resources,720,Recruiting & Training,6040,Recruiting & Training,13700.0,
+2026-12-01,2026,Q4,12,Human Resources,720,Recruiting & Training,6420,Travel & Meals,1100.0,
+2026-12-01,2026,Q4,12,Facilities,810,Facilities,6010,Salaries & Wages,18100.0,
+2026-12-01,2026,Q4,12,Facilities,810,Facilities,6020,Benefits & Payroll Taxes,4000.0,
+2026-12-01,2026,Q4,12,Facilities,810,Facilities,6110,Rent & Utilities,22200.0,
+2026-12-01,2026,Q4,12,Facilities,810,Facilities,6120,Equipment & Maintenance,9100.0,
+2026-12-01,2026,Q4,12,Facilities,810,Facilities,6220,Supplies,2700.0,
+2026-12-01,2026,Q4,12,Information Technology,510,IT Infrastructure,6320,Professional Services,0.0,

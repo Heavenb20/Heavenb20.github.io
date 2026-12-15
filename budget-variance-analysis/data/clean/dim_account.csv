@@ -1,0 +1,13 @@
+gl_account,category,category_group
+6010,Salaries & Wages,People
+6020,Benefits & Payroll Taxes,People
+6030,Overtime & Temp Labor,People
+6040,Recruiting & Training,People
+6110,Rent & Utilities,Facilities & Equipment
+6120,Equipment & Maintenance,Facilities & Equipment
+6210,Fuel & Freight,Operating
+6220,Supplies,Operating
+6310,Software & Cloud,Technology & Services
+6320,Professional Services,Technology & Services
+6410,Advertising & Promotion,Sales & Marketing
+6420,Travel & Meals,Sales & Marketing

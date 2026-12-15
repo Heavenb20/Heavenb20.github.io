@@ -1,0 +1,21 @@
+test,method,months_tested,wape_pct,bias_pct
+2025 after Mar,Budget as is,9,1.28,-0.16
+2025 after Mar,Average month so far,9,5.56,0.75
+2025 after Mar,Year to date vs. budget,9,1.1,-0.1
+2025 after Mar,Last 3 months vs. budget,9,1.1,-0.1
+2025 after Jun,Budget as is,6,1.19,-0.51
+2025 after Jun,Average month so far,6,4.36,3.2
+2025 after Jun,Year to date vs. budget,6,1.02,-0.6
+2025 after Jun,Last 3 months vs. budget,6,1.21,-0.85
+2025 after Sep,Budget as is,3,1.22,-0.37
+2025 after Sep,Average month so far,3,4.21,3.87
+2025 after Sep,Year to date vs. budget,3,0.89,-0.25
+2025 after Sep,Last 3 months vs. budget,3,0.97,0.23
+2026 after Mar,Budget as is,6,4.53,-2.14
+2026 after Mar,Average month so far,6,8.15,-4.01
+2026 after Mar,Year to date vs. budget,6,4.4,-3.57
+2026 after Mar,Last 3 months vs. budget,6,4.4,-3.57
+2026 after Jun,Budget as is,3,3.73,-2.82
+2026 after Jun,Average month so far,3,5.55,0.05
+2026 after Jun,Year to date vs. budget,3,3.36,-3.04
+2026 after Jun,Last 3 months vs. budget,3,2.98,-2.56

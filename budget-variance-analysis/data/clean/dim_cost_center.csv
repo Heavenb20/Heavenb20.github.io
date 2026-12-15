@@ -1,0 +1,16 @@
+cost_center,cost_center_name,department
+110,Contractor Sales,Sales
+120,Retail Counters,Sales
+210,Brand & Advertising,Marketing
+220,Digital Marketing,Marketing
+310,Baltimore Warehouse,Operations
+320,Richmond Warehouse,Operations
+330,Fleet & Delivery,Operations
+410,Customer Service,Customer Service
+510,IT Infrastructure,Information Technology
+520,Business Applications,Information Technology
+610,Accounting,Finance
+620,FP&A,Finance
+710,HR Operations,Human Resources
+720,Recruiting & Training,Human Resources
+810,Facilities,Facilities
